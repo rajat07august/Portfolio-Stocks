@@ -283,6 +283,13 @@
       "verdict": "S2 · LAGGING"
      },
      {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
       "name": "NIFTY TOTAL MARKET",
       "kind": "broad",
       "stage": "S1",
@@ -373,6 +380,13 @@
       "verdict": "BETWEEN STAGES"
      },
      {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
       "name": "NIFTY TOTAL MARKET",
       "kind": "broad",
       "stage": "S1",
@@ -415,6 +429,13 @@
       "stage": "TRANS",
       "sub": null,
       "verdict": "BETWEEN STAGES"
+     },
+     {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -462,6 +483,13 @@
       "stage": "TRANS",
       "sub": null,
       "verdict": "BETWEEN STAGES"
+     },
+     {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -518,6 +546,13 @@
       "verdict": "BETWEEN STAGES"
      },
      {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
       "name": "NIFTY TOTAL MARKET",
       "kind": "broad",
       "stage": "S1",
@@ -563,6 +598,13 @@
       "stage": "TRANS",
       "sub": null,
       "verdict": "BETWEEN STAGES"
+     },
+     {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -727,6 +769,13 @@
       "verdict": "S2 · LAGGING"
      },
      {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
       "name": "NIFTY TOTAL MARKET",
       "kind": "broad",
       "stage": "S1",
@@ -807,6 +856,13 @@
       "verdict": "BETWEEN STAGES"
      },
      {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
       "name": "NIFTY TOTAL MARKET",
       "kind": "broad",
       "stage": "S1",
@@ -866,6 +922,13 @@
      },
      {
       "name": "NIFTY SMALLCAP 250",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
+      "name": "NIFTY SMALLCAP 500",
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
@@ -990,6 +1053,13 @@
       "verdict": "BETWEEN STAGES"
      },
      {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
       "name": "NIFTY TOTAL MARKET",
       "kind": "broad",
       "stage": "S1",
@@ -1076,6 +1146,13 @@
       "verdict": "BETWEEN STAGES"
      },
      {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
       "name": "NIFTY TOTAL MARKET",
       "kind": "broad",
       "stage": "S1",
@@ -1118,6 +1195,13 @@
       "stage": "TRANS",
       "sub": null,
       "verdict": "BETWEEN STAGES"
+     },
+     {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -1192,6 +1276,13 @@
       "verdict": "S2 · LAGGING"
      },
      {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
       "name": "NIFTY TOTAL MARKET",
       "kind": "broad",
       "stage": "S1",
@@ -1246,6 +1337,13 @@
       "verdict": "BETWEEN STAGES"
      },
      {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
       "name": "NIFTY TOTAL MARKET",
       "kind": "broad",
       "stage": "S1",
@@ -1291,6 +1389,13 @@
       "stage": "TRANS",
       "sub": null,
       "verdict": "BETWEEN STAGES"
+     },
+     {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -1359,6 +1464,13 @@
      },
      {
       "name": "NIFTY SMALLCAP 250",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
+      "name": "NIFTY SMALLCAP 500",
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
@@ -1441,6 +1553,13 @@
      },
      {
       "name": "NIFTY SMALLCAP 250",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
+      "name": "NIFTY SMALLCAP 500",
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
@@ -1902,6 +2021,13 @@
       "verdict": "S2 · LAGGING"
      },
      {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
       "name": "NIFTY TOTAL MARKET",
       "kind": "broad",
       "stage": "S1",
@@ -2230,6 +2356,13 @@
       "verdict": "BETWEEN STAGES"
      },
      {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
       "name": "NIFTY TOTAL MARKET",
       "kind": "broad",
       "stage": "S1",
@@ -2333,6 +2466,13 @@
       "stage": "TRANS",
       "sub": null,
       "verdict": "BETWEEN STAGES"
+     },
+     {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -2574,6 +2714,13 @@
       "verdict": "S2 · LAGGING"
      },
      {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
+     },
+     {
       "name": "NIFTY TOTAL MARKET",
       "kind": "broad",
       "stage": "S1",
@@ -2626,6 +2773,13 @@
       "stage": "TRANS",
       "sub": null,
       "verdict": "BETWEEN STAGES"
+     },
+     {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -2760,6 +2914,13 @@
       "stage": "TRANS",
       "sub": null,
       "verdict": "BETWEEN STAGES"
+     },
+     {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
