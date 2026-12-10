@@ -609,6 +609,19 @@ FY28 revenue ~₹1,450cr, PAT margin 8.5% → **PAT ~₹123cr** at **18x** → *
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹511**.*
+
+| Scenario | Probability | Value per share | From ₹511 |
+|---|---|---|---|
+| Bear | 20% | ₹228 | **-55%** |
+| Base | 55% | ₹557 | **+9%** |
+| Bull | 25% | ₹918 | **+80%** |
+| **Weighted** | | | **+14%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 1. **🔴 The unexplained 6.47pp promoter holding decline.** Verified against two independent sources; explained by neither the filings nor the earnings call. If it turns out to be a promoter sale, the "total control, over 50%" narrative is broken and the multiple should compress. **The single most important unknown on this stock.**

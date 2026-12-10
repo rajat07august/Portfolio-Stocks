@@ -479,6 +479,19 @@ The economics turn on two things. **First, tonnage capability:** very few Indian
 **⚠️ And a note on what this downgrade is not.** **It is not a view that the business is worse.** *The execution here remains, on the evidence, the best on this watchlist: volumes beating guidance, four straight quarters above 30% margin, 114% cash conversion, ICRA AA, zero dilution, and a management team that declines to raise guidance after beating it and declines to buy growth that would dilute ROCE.* **A holder who bought materially lower has a genuinely excellent asset. A buyer at ₹2,212 is paying for FY29 in FY27 money.**
 
 ---
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,867**.*
+
+| Scenario | Probability | Value per share | From ₹1,867 |
+|---|---|---|---|
+| Bear | 20% | ₹1,261 | **-32%** |
+| Base | 55% | ₹2,069 | **+11%** |
+| Bull | 25% | ₹2,971 | **+59%** |
+| **Weighted** | | | **+14%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — CV cycle downturn.** *(v1: 37% CV exposure.)*

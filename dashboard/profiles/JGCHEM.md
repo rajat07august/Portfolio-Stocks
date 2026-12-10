@@ -484,6 +484,19 @@ Management: *"ours is a business which requires about 100 days of working capita
 
 **Conviction: HELD at MEDIUM.**
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 10-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹516**.*
+
+| Scenario | Probability | Value per share | From ₹516 |
+|---|---|---|---|
+| Bear | 20% | ₹304 | **-41%** |
+| Base | 55% | ₹676 | **+31%** |
+| Bull | 25% | ₹1,070 | **+107%** |
+| **Weighted** | | | **+36%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **1. 🔴 The zinc cycle turns.** The pass-through model protects the spread, not the inventory. **A fast LME fall converts ~2 months of stock into losses** — Jun-2023 quarter OPM 3.2%, FY24 PAT −44%. Q1FY27 was helped by rising zinc; that tailwind reverses mechanically.

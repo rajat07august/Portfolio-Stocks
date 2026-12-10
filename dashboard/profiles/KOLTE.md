@@ -637,6 +637,19 @@ v1's Source Appendix claimed *"ValuePickr — Kolte-Patil thread: **Active discu
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on Aug-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹472**.*
+
+| Scenario | Probability | Value per share | From ₹472 |
+|---|---|---|---|
+| Bear | 20% | ₹186 | **-61%** |
+| Base | 55% | ₹631 | **+34%** |
+| Bull | 25% | ₹868 | **+84%** |
+| **Weighted** | | | **+27%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The disclosure blackout.** **Four consecutive quarters with no earnings call**, each formally declined — Q3FY26 (5-Feb-2026), Q4FY26 (22-May-2026), Q1FY27 (10-Aug-2026). **Last call: August 2025.** In that period the company reported a loss year, received fraud-provision tax notices, changed control, and saw its float halve. **No guidance can be verified and no management claim can be tested.** *⭐ Signal: whether a Q2FY27 call is held. It is the single highest-value observation available on this name.*

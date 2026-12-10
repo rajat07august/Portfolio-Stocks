@@ -515,6 +515,19 @@ CFO: *"**every year we take this QIP resolution from the AGM**… an **enabling 
 
 **Conviction: HELD at MEDIUM-HIGH.** *Upgrade path unchanged: a year of 30%+ growth with OCF conversion above 65%.*
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 10-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,661**.*
+
+| Scenario | Probability | Value per share | From ₹1,661 |
+|---|---|---|---|
+| Bear | 25% | ₹863 | **-48%** |
+| Base | 50% | ₹1,686 | **+2%** |
+| Bull | 25% | ₹2,508 | **+51%** |
+| **Weighted** | | | **+1%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The starting multiple.** 76.1x on a 14.0% ROE, 9.9x book, after +112% in a year and 5% off an all-time high. **The base case requires a de-rating to 50x and still returns only 15% over two years.**

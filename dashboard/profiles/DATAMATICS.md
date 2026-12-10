@@ -588,6 +588,19 @@ It recorded *"FY27 outlook (implicit from concalls): continued 15% revenue growt
 
 **Conviction: HELD at MEDIUM-HIGH; Under Watch lifted.** *Not upgraded: the H trigger needs growth above 15% with margin held, and the 15% is a three-year target that leans on acquisitions for a fifth of it. Next test: whether Q3 holds 10%+ organic as the TNQ base laps.*
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 10-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹718**.*
+
+| Scenario | Probability | Value per share | From ₹718 |
+|---|---|---|---|
+| Bear | 20% | ₹508 | **-29%** |
+| Base | 55% | ₹981 | **+37%** |
+| Bull | 25% | ₹1,481 | **+106%** |
+| **Weighted** | | | **+41%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The CEO's own two named risks: in-house automation and captives.** Asked what could go wrong in FY27, Kanodia named two, unprompted:

@@ -431,6 +431,19 @@ Across **472 NSE filings**, the last earnings-call filing is 29-May-2025; before
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹447**.*
+
+| Scenario | Probability | Value per share | From ₹447 |
+|---|---|---|---|
+| Bear | 25% | ₹293 | **-34%** |
+| Base | 50% | ₹528 | **+18%** |
+| Bull | 25% | ₹855 | **+91%** |
+| **Weighted** | | | **+23%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The operating business is shrinking, not ramping.** FY26 revenue −6.9%, operating profit −30.5%, against guidance of +10–15%. Three-year sales CAGR −9%, profit CAGR −22%. **Watch:** whether Q2FY27 converts revenue growth into *operating* profit growth.

@@ -492,6 +492,19 @@ FY26's effective rate was **2.7%** (₹106cr on ₹3,875cr of PBT) against 26.6%
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on Aug-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹230**.*
+
+| Scenario | Probability | Value per share | From ₹230 |
+|---|---|---|---|
+| Bear | 25% | ₹176 | **-23%** |
+| Base | 50% | ₹294 | **+28%** |
+| Bull | 25% | ₹432 | **+88%** |
+| **Weighted** | | | **+30%** |
+
+Values unchanged. The official transcript (see §4) says FY27 under-recovery will exceed FY26's — a reason the base case is not raised despite the coal windfall.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 Further government divestment.** 72.20% → 69.47% already, with a **75% ceiling** still far above the current level. **A supply overhang caps a re-rating, and the bull case is almost entirely a re-rating.** **Watch:** any OFS announcement.

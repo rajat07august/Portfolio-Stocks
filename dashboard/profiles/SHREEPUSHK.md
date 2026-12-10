@@ -547,6 +547,19 @@ Plus ₹9.33cr for 30,000 m² of adjoining land at Lote Parshuram, bought at auc
 
 **Conviction: HELD at MEDIUM-LOW, now Under Watch.** The quarter is a genuine positive and the stock is held, but the print raises the question the profile cared about most: **does cash follow?** **Cut to SPECULATIVE if:** FY27 CFO is negative, or net debt exceeds ₹150cr at Mar-27, or receivables stay above ₹300cr while revenue falls in H2. **Upgrade to MEDIUM if:** receivables are collected in H2 and net debt falls below ₹50cr, Unit 6 is capitalised by Mar-27, and the warrants convert on schedule.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 5-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹458**.*
+
+| Scenario | Probability | Value per share | From ₹458 |
+|---|---|---|---|
+| Bear | 25% | ₹284 | **-38%** |
+| Base | 50% | ₹601 | **+31%** |
+| Bull | 25% | ₹1,008 | **+120%** |
+| **Weighted** | | | **+36%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **1. 🔴 Units 5 and 6 do not start — or start and run at low load.** Seven timetables in 21 months, three different stated causes. At ₹100/kg sulphur and ₹100/kg ammonia, **a new NPK plant is a working-capital sink** — the CMD's own words: *"once it's started, if I stop later this will involve lot of working capital… at the three times price."*

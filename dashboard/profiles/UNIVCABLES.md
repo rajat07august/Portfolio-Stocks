@@ -498,6 +498,19 @@ The same 93,57,737 promoter-group shares voted against, as in Sep-2025 and Oct-2
 
 **Conviction: HELD at MEDIUM-LOW.**
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 10-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,134**.*
+
+| Scenario | Probability | Value per share | From ₹1,134 |
+|---|---|---|---|
+| Bear | 20% | ₹830 | **-27%** |
+| Base | 55% | ₹1,744 | **+54%** |
+| Bull | 25% | ₹2,738 | **+141%** |
+| **Weighted** | | | **+60%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 1. **🔴 Cash never catches up with growth.** CFO was 36% of operating profit in FY26 and free cash flow −₹206cr. EPC is funded with bank debt by design. If receivables keep pace with revenue, every year of 25% growth adds ~₹150–200cr of borrowings.

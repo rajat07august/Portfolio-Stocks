@@ -520,6 +520,19 @@ Asked how margins vary by product tier, Rajesh Aggarwal gave the structure on th
 > **What restores MH:** March-2027 debtors below ₹550cr (≈ the FY26 level of 83 days) with FY27 operating cash above ₹150cr.
 
 ---
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹534**.*
+
+| Scenario | Probability | Value per share | From ₹534 |
+|---|---|---|---|
+| Bear | 20% | ₹359 | **-33%** |
+| Base | 55% | ₹851 | **+59%** |
+| Bull | 25% | ₹1,330 | **+149%** |
+| **Weighted** | | | **+63%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **🔴 Risk 1 — 🆕 Sales returns after a weak kharif (NEW — 24-Aug-2026, and it goes straight to the top).**

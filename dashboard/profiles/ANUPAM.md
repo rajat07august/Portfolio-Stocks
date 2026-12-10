@@ -525,6 +525,19 @@ This is **custom synthesis and CDMO** — a customer (a global agrochemical, pha
 > **Conviction: HELD at MEDIUM-LOW.**
 
 ---
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,418**.*
+
+| Scenario | Probability | Value per share | From ₹1,418 |
+|---|---|---|---|
+| Bear | 25% | ₹455 | **-68%** |
+| Base | 50% | ₹1,190 | **-16%** |
+| Bull | 25% | ₹1,736 | **+22%** |
+| **Weighted** | | | **-19%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **🔴 Risk 1 — Bliss GVS integration.** Anupam has never operated a formulations business. **Bliss was at ~30% capacity utilisation**, with a complex product mix across therapy areas and emerging-market presence Anupam does not know. **If integration fails operationally or culturally, ₹300cr of NCD debt sits on the balance sheet with no revenue offset.**

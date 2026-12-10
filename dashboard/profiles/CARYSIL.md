@@ -525,6 +525,19 @@ International subsidiaries — **Carysil Products Ltd (UK), Carysil Surfaces Ltd
 
 **Conviction: HIGH → MEDIUM-HIGH (Under Watch — commissioning concentration).** *Re-upgrade test: Q3 quartz volume growth in the mid-teens with margin back above 20% after the October price increase.*
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 10-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹860**.*
+
+| Scenario | Probability | Value per share | From ₹860 |
+|---|---|---|---|
+| Bear | 20% | ₹813 | **-5%** |
+| Base | 55% | ₹1,577 | **+83%** |
+| Bull | 25% | ₹2,266 | **+163%** |
+| **Weighted** | | | **+86%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **🔴 Risk 1 — Commissioning concentration.** Three of four expansions commission in the same **March-2027** window; only stainless steel has landed. **FY28 is the year the entire capital programme converts to revenue.** Nothing has slipped and Parekh reaffirmed the date — **but nothing has arrived either.** **Signal to watch: any date drift at Q2 or Q3FY27.**

@@ -497,6 +497,19 @@ Nitta Gelatin India takes **crushed animal bone** and turns it into three produc
 **Why not High.** **The profit growth is a spread the company neither created nor can forecast; a 47% import-entitlement cut is untested until November; two regulatory threads hang off the same dependency; environmental compliance has already closed one subsidiary and a second site's consent is pending; the growth leg has no date; and there is no earnings call at which any of it can be probed.**
 
 ---
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,660**.*
+
+| Scenario | Probability | Value per share | From ₹1,660 |
+|---|---|---|---|
+| Bear | 20% | ₹923 | **-44%** |
+| Base | 55% | ₹1,813 | **+9%** |
+| Bull | 25% | ₹2,868 | **+73%** |
+| **Weighted** | | | **+14%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **🔴 Risk 1 — The SION / Duty Drawback margin hit, untested until Q2FY27.** **A 47% cut to the duty-free gel-bone entitlement per tonne of gelatin**, with the switch to Duty Drawback starting **July 2026**. **Management declared *"no significant financial bearing"* on 31-Jul — three weeks after its own Annual Report said Advance Authorisation *"has cost advantage as well."***

@@ -472,6 +472,19 @@ The initiation described **topic 959** as *"693 posts, active"* and *"one of the
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹2,138**.*
+
+| Scenario | Probability | Value per share | From ₹2,138 |
+|---|---|---|---|
+| Bear | 20% | ₹1,544 | **-28%** |
+| Base | 55% | ₹3,655 | **+71%** |
+| Bull | 25% | ₹5,614 | **+163%** |
+| **Weighted** | | | **+74%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — AI disintermediates the production layer.** The central bear case, and it is not frivolous. Typesetting, composition and XML tagging are precisely the tasks large language models compress fastest. MPS's answer is to move up-stack into verification, integrity and outcomes — but that is a race, not a moat, until it is finished. *Signal to watch: revenue per employee, and whether Research Solutions growth holds above 13%.*

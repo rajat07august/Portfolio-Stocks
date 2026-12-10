@@ -612,6 +612,19 @@ Asked directly whether it sits in the margin, he confirmed: *"No, it is included
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹5,392**.*
+
+| Scenario | Probability | Value per share | From ₹5,392 |
+|---|---|---|---|
+| Bear | 20% | ₹1,908 | **-65%** |
+| Base | 55% | ₹3,926 | **-27%** |
+| Bull | 25% | ₹5,865 | **+9%** |
+| **Weighted** | | | **-26%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The multiple is the risk.** **63.9x on 11.5% ROE.** A de-rate to Sundram/Endurance's 42x on unchanged FY28 earnings of ₹490cr gives **₹20,580cr, −13.5%, with nothing having gone wrong operationally.**

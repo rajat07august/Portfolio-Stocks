@@ -532,6 +532,19 @@ An analyst (Jayalaxmi Gupta) asked why *"certain balance sheet numbers for your 
 
 **Conviction: MEDIUM-HIGH, valuation watch lifted.** **Upgrade to HIGH on:** the cash conversion cycle back under 90 days for two quarters, **and** an order book above ~3x quarterly revenue (≈₹4,000cr+). **Downgrade on:** a quarter with revenue down QoQ and inventory up, or margin below 13%.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 4-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹4,453**.*
+
+| Scenario | Probability | Value per share | From ₹4,453 |
+|---|---|---|---|
+| Bear | 20% | ₹2,170 | **-51%** |
+| Base | 50% | ₹5,550 | **+25%** |
+| Bull | 30% | ₹8,500 | **+91%** |
+| **Weighted** | | | **+29%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **🔴 Risk 1 — Valuation is the dominant risk, and it is not the same as business risk.** 122x trailing, 127x on the post-QIP count, ~54x on the *fully-converted* visible pipeline. **The bear case requires nothing to go wrong operationally — only for growth to normalise.** **Signal to watch: nothing. This one is a decision, not an observation.**

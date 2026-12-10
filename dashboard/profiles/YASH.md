@@ -601,6 +601,19 @@ They look like ribbed ceramic cones on top of a substation transformer. **They a
 
 **Conviction: HELD at HIGH (Under Watch).** The operating record is the best in the sector and every scorecard item was met or beaten. **The watch now has three legs: ~62x trailing, a type test not yet passed, and a promoter family that has sold ₹42cr into the rise.** *That last point is a fact about what they did, not a conclusion about why.*
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 5-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,363**.*
+
+| Scenario | Probability | Value per share | From ₹1,363 |
+|---|---|---|---|
+| Bear | 20% | ₹529 | **-61%** |
+| Base | 55% | ₹1,422 | **+4%** |
+| Bull | 25% | ₹2,349 | **+72%** |
+| **Weighted** | | | **+8%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **🔴 Risk 1 — The greenfield type test.** *This is the single point of failure in the thesis and it deserves the top slot.* Commercial RIP core production requires *"internal trials and then… **the type test**"*, roughly **three to four months after trial production ends at Q2FY27.** **The margin uplift from localisation, the 550 kV range and the export unlock all depend on it.**

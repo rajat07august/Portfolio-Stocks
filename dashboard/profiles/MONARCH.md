@@ -705,6 +705,19 @@ Debt/Equity: ₹37cr / ₹971cr = **0.04x** — essentially debt-free.
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹317**.*
+
+| Scenario | Probability | Value per share | From ₹317 |
+|---|---|---|---|
+| Bear | 20% | ₹182 | **-43%** |
+| Base | 55% | ₹465 | **+47%** |
+| Bull | 25% | ₹758 | **+139%** |
+| **Weighted** | | | **+52%** |
+
+Values unchanged. **The 1:5 split is approved but not yet ex: price and values are both pre-split; divide both by 5 when it goes ex.**
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — Capital market volatility hurting broking + IB.**

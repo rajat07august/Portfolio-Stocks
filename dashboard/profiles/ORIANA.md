@@ -511,6 +511,19 @@ Weighted return: **~85% over 2 years** — very attractive.
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹190**.*
+
+| Scenario | Probability | Value per share | From ₹190 |
+|---|---|---|---|
+| Bear | 20% | ₹88 | **-54%** |
+| Base | 55% | ₹274 | **+44%** |
+| Bull | 25% | ₹448 | **+136%** |
+| **Weighted** | | | **+48%** |
+
+Values unchanged. **The Risk-11 watch trigger fired on 10-Dec (guarantees ₹1,640cr); a cut to MEDIUM is recommended to Rajat — these scenarios do not yet reflect it.**
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — Policy changes (elections + state-level).**

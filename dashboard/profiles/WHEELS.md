@@ -639,6 +639,19 @@ Deck, verbatim: ***"Capex of FY27 is estimated to be in the region of Rs 400 to 
 
 **Conviction: HELD at MEDIUM-HIGH (Under Watch) — for Rajat's decision.** **My recommendation is MH → M (Under Watch):** two triggers have fired on their wording, the segment the upgrade rested on went backwards, and the price has outrun every case the upgrade was written against. Against that: ICRA's upgrade, a candid call, and a quarter that was strong on everything except margin. **Replacement trigger worth writing whichever way it goes:** *Q3FY27 consolidated OPM below 8% after the cost benefit management says lands in Q3.*
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 4-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹2,296**.*
+
+| Scenario | Probability | Value per share | From ₹2,296 |
+|---|---|---|---|
+| Bear | 17% | ₹817 | **-64%** |
+| Base | 55% | ₹1,650 | **-28%** |
+| Bull | 28% | ₹2,570 | **+12%** |
+| **Weighted** | | | **-23%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — The CV/tractor cycle turns.** Management names it as *the* FY27 swing factor. Q4FY26: *"Now with this **West Asia crisis**, how much growth will actually happen this year in India and how will it be next year, will actually determine how we grow, because **we are very much a derived demand**."* And on customers: *"if you look at Tata's or Mahindra's… they've been **very guarded** about the growth in the coming year."*

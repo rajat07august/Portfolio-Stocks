@@ -563,6 +563,19 @@ Last quarter an analyst had to raise it (*"I noticed no dividend this time"*), p
 
 > **⤴ Rajat decided 18-Nov-2026: keep at HIGH and wait for Q3.** Q3FY27 rule: the net-debt trigger is treated as fired if Q3 net debt is above ₹750cr or above 0.8x TTM EBITDA.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹223**.*
+
+| Scenario | Probability | Value per share | From ₹223 |
+|---|---|---|---|
+| Bear | 20% | ₹201 | **-10%** |
+| Base | 55% | ₹374 | **+68%** |
+| Bull | 25% | ₹504 | **+126%** |
+| **Weighted** | | | **+67%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — Merger execution: delay, renegotiation, or failure at a regulatory gate.**

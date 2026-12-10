@@ -507,6 +507,19 @@ The initiation listed *"Chairman: Nadir Godrej"* and *"Astec CEO (historical, as
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹564**.*
+
+| Scenario | Probability | Value per share | From ₹564 |
+|---|---|---|---|
+| Bear | 25% | ₹314 | **-44%** |
+| Base | 50% | ₹704 | **+25%** |
+| Bull | 25% | ₹1,099 | **+95%** |
+| **Weighted** | | | **+25%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **🆕 Risk A — 🔴 A ₹41.12cr GST demand is outstanding (added 19-Sep-2026).** Show-cause cum demand notice of 28-Jul-2025 (filed 1-Aug-2025): export refunds for Apr-2019 – Mar-2022 alleged wrongly paid because inputs were imported duty-free under Advance Authorization; interest and penalty sought; the company will contest.

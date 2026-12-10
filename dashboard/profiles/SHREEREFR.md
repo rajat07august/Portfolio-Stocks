@@ -457,6 +457,19 @@ A naval vessel is a sealed steel box full of people, electronics and machinery, 
 
 **Conviction: HELD at MEDIUM-LOW, now Under Watch.** **One more trigger — most likely FY27 operating cash — moves it to SPECULATIVE.**
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 4-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹279**.*
+
+| Scenario | Probability | Value per share | From ₹279 |
+|---|---|---|---|
+| Bear | 35% | ₹126 | **-55%** |
+| Base | 45% | ₹415 | **+49%** |
+| Bull | 20% | ₹924 | **+231%** |
+| **Weighted** | | | **+49%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The margin trend is the wrong way and it has been for two years.** **OPM 31% (FY24) → 27% (FY25) → 21.4% (FY26)**, with FY26 growing revenue 55% and EBITDA only 22%. **Guidance of 20–24% accepts the compressed level.** *If winning larger naval orders means bidding harder, the mix shift that drove growth is also what is killing the margin — and that trade continues.*

@@ -544,6 +544,19 @@ Called *"the single most important number on DEEP"* on 28-Jul; **it is a composi
 
 **Conviction: HELD at HIGH.** *Next tests: Q3's PEC contribution, any further ECL on Dolphin, and the Prabha loan in the H1 balance sheet notes or the Q3 call.*
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 10-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹622**.*
+
+| Scenario | Probability | Value per share | From ₹622 |
+|---|---|---|---|
+| Bear | 20% | ₹375 | **-40%** |
+| Base | 55% | ₹756 | **+22%** |
+| Bull | 25% | ₹1,219 | **+96%** |
+| **Weighted** | | | **+28%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 Standalone stagnation.** The core onshore business has been **flat at ~₹175cr for five quarters** while subsidiaries carried all the growth. **Management guides recovery to 18–20% from Q2FY27.** *⭐ If it does not arrive, the thesis is materially different from the one written here — the moat and the growth would be in different places.*

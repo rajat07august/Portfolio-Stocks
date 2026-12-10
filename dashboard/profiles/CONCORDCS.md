@@ -339,6 +339,19 @@ Weighted return: **~55% over 2 years = ~24% CAGR.** Attractive setup.
 
 **Conviction: HELD at HIGH.** The half beat every number the profile was waiting for. **What would cut it to MH** *(set now)*: FY27 revenue below ₹330cr (i.e. H2 not larger than H1), **or** FY27 receivables above ₹180cr, **or** no Kavach approved-vendor status by the H1FY28 results.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹2,560**.*
+
+| Scenario | Probability | Value per share | From ₹2,560 |
+|---|---|---|---|
+| Bear | 25% | ₹1,563 | **-39%** |
+| Base | 50% | ₹3,846 | **+50%** |
+| Bull | 25% | ₹6,010 | **+135%** |
+| **Weighted** | | | **+49%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — Order book conversion delays.** Government order execution often slow.

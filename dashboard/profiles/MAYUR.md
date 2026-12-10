@@ -586,6 +586,19 @@ Analysts and management discuss a **"25% plus"** margin on the Q1FY27 call while
 
 **Conviction: HELD at HIGH (Under Watch); one trigger flagged for Rajat.**
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 10-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹669**.*
+
+| Scenario | Probability | Value per share | From ₹669 |
+|---|---|---|---|
+| Bear | 20% | ₹509 | **-24%** |
+| Base | 55% | ₹979 | **+46%** |
+| Bull | 25% | ₹1,382 | **+107%** |
+| **Weighted** | | | **+47%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 US tariffs on the export book.** ~42% of standalone revenue is dollar-priced exports into the US auto chain; **top five export OEMs are likely 60%+ of it.** This is simultaneously the source of the margin expansion and the entire target surface. **The most concentrated risk in the profile, and it is outside management's control.**

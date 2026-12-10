@@ -581,6 +581,19 @@ FY28 revenue ~₹1,300cr, PAT margin 6.0% → **PAT ~₹78cr** at **15x** → **
 
 **Conviction: HELD at MEDIUM.** **Watch:** whether production starts before December, and Q3 volume.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 4-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹337**.*
+
+| Scenario | Probability | Value per share | From ₹337 |
+|---|---|---|---|
+| Bear | 20% | ₹241 | **-28%** |
+| Base | 55% | ₹584 | **+73%** |
+| Bull | 25% | ₹943 | **+180%** |
+| **Weighted** | | | **+80%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 1. **🔴 Volume growth never recovers.** The single biggest risk. If 5-6% is the real run-rate rather than a base/deferral artefact, then the 18-20% guidance is an aluminium illusion and the stock is not cheap at 24.7x — it is fairly priced for a 6% grower.

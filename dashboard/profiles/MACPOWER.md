@@ -534,6 +534,19 @@ The threads reinforce each other, and one of them is load-bearing.
 
 **Conviction: HELD at MEDIUM.** *Next test: whether the plant date holds, and whether H2 margin reaches 17%.*
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 4-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹2,637**.*
+
+| Scenario | Probability | Value per share | From ₹2,637 |
+|---|---|---|---|
+| Bear | 20% | ₹924 | **-65%** |
+| Base | 55% | ₹2,331 | **-12%** |
+| Bull | 25% | ₹4,000 | **+52%** |
+| **Weighted** | | | **-6%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **1. 🔴 The FY28 capacity cliff.** The existing plant is good for ~₹500cr on management's own arithmetic and FY27 guidance takes it to ~₹450cr. **There is no room for FY28 without the new plant.** The company's record on delivering land-based capacity on time is the 60-acre plan: ~two years late, four separate timetables, still pending.

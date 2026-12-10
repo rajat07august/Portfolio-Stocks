@@ -688,6 +688,19 @@ Full refreshed trading metrics, the promoter block-deal price context, and the r
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,693**.*
+
+| Scenario | Probability | Value per share | From ₹1,693 |
+|---|---|---|---|
+| Bear | 20% | ₹298 | **-82%** |
+| Base | 55% | ₹1,117 | **-34%** |
+| Bull | 25% | ₹1,911 | **+13%** |
+| **Weighted** | | | **-32%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — Boeing T-7 program delay or cancellation.** Boeing T-7 has faced multiple US Air Force delays. If the program slips further or is downscoped, Rossell's US$ 200M anchor becomes US$ 100M. Signal: Boeing quarterly updates on T-7 production ramp; US Air Force budget hearings.

@@ -480,6 +480,19 @@ When a state distribution utility decides that its overhead 11kV network in a co
 
 **Conviction: HELD at HIGH (Under Watch).** *Next test: FY27 operating cash flow, and whether unbilled revenue converts.*
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 10-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹777**.*
+
+| Scenario | Probability | Value per share | From ₹777 |
+|---|---|---|---|
+| Bear | 20% | ₹506 | **-35%** |
+| Base | 55% | ₹1,740 | **+124%** |
+| Bull | 25% | ₹2,844 | **+266%** |
+| **Weighted** | | | **+128%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The cash never comes, and this is the whole thesis.** **CFO −₹16cr then −₹41cr; CFO/OP 11% → 4%; FCF −₹43cr.** *A 48.6% return on capital that does not produce distributable cash is an accounting return.*

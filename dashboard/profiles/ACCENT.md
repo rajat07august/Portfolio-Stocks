@@ -503,6 +503,19 @@ Reg 30: environment clearance and power-line approval pending. Call: CTO/licence
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 15-Oct-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹557**.*
+
+| Scenario | Probability | Value per share | From ₹557 |
+|---|---|---|---|
+| Bear | 20% | ₹360 | **-35%** |
+| Base | 55% | ₹840 | **+51%** |
+| Bull | 25% | ₹1,307 | **+135%** |
+| **Weighted** | | | **+55%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — Unit III further delays.** ⚠️ **MATERIALIZED, repeatedly.** Four dates missed (Sep–Oct 2025 → Nov 2025 → Apr 2026 → end-Jun 2026); no revenue to 30-Sep-2026; ₹77.8cr of CWIP classed overdue by the company itself.

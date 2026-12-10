@@ -608,6 +608,19 @@ CMP **₹1,687** · Mcap **₹5,078cr** · trailing P/E **28.6x** · P/B **5.4x*
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,643**.*
+
+| Scenario | Probability | Value per share | From ₹1,643 |
+|---|---|---|---|
+| Bear | 20% | ₹1,348 | **-18%** |
+| Base | 55% | ₹2,074 | **+26%** |
+| Bull | 25% | ₹2,861 | **+74%** |
+| **Weighted** | | | **+29%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The corporate bond market keeps shrinking, and the mix keeps cheapening.** Issuance fell 3.2% in FY26 and **29.3% YoY in Q1FY27**; bank credit accelerated to +18.6%. Bond ratings carry better fees than bank-loan ratings, per management. **This is not a forecast — it is already happening.** Offsetting it: surveillance revenue on 5,200+ rated entities is an annuity that cushions the swing.

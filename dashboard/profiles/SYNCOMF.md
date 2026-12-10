@@ -450,6 +450,19 @@ The threads do not reinforce each other the way they would in a compounder:
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹28.31**.*
+
+| Scenario | Probability | Value per share | From ₹28.31 |
+|---|---|---|---|
+| Bear | 20% | ₹8 | **-71%** |
+| Base | 55% | ₹19 | **-32%** |
+| Bull | 25% | ₹29 | **+2%** |
+| **Weighted** | | | **-32%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 1. **🔴 Export concentration (undisclosed).** 83% of revenue goes to undisclosed buyers in undisclosed countries. A doubling in one year suggests a few large accounts *(my inference)*. Loss of one could cut revenue by a third.

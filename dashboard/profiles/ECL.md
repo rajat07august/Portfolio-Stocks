@@ -478,6 +478,19 @@ FY26 operating cash flow **₹1,147cr — 337% of operating profit** — with �
 
 **Weighted ≈ +13% over two years** *(0.50 × 13 + 0.20 × 69 − 0.30 × 25)*, plus ~1.4% a year in dividends. **The floor is the balance sheet (0.67x book, net debt ₹750cr); the upside is a JJM wave that has now been promised for three consecutive halves.**
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 25-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹62.02**.*
+
+| Scenario | Probability | Value per share | From ₹62.02 |
+|---|---|---|---|
+| Bear | 30% | ₹48 | **-23%** |
+| Base | 50% | ₹73 | **+18%** |
+| Bull | 20% | ₹109 | **+76%** |
+| **Weighted** | | | **+17%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 H2FY27 does not deliver.** The whole year is staked on it, and **it is the same H2 that failed to arrive last year.** **Watch:** Q2FY27 volumes against Q1's 1.20 lakh tonnes.

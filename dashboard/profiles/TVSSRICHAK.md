@@ -426,6 +426,19 @@ FY26 actual capex was **₹106.09 Cr**; the approved pipeline is **₹430 Cr**.
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹4,461**.*
+
+| Scenario | Probability | Value per share | From ₹4,461 |
+|---|---|---|---|
+| Bear | 20% | ₹2,815 | **-37%** |
+| Base | 55% | ₹4,165 | **-7%** |
+| Bull | 25% | ₹7,676 | **+72%** |
+| **Weighted** | | | **+7%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risks (the case against):**

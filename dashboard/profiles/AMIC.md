@@ -623,6 +623,19 @@ From the notes to the consolidated results and the revised auditor's report:
 **A permanent CFO appointed; H1FY27 revenue above ₹110cr with margin held above 28%; the cash cycle back below 120 days; and a first disclosed defence or aerospace qualification.** ***That combination would mean the plant is working and the back office has caught up — which is precisely the two-part condition this stock now needs to meet.***
 
 ---
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹2,234**.*
+
+| Scenario | Probability | Value per share | From ₹2,234 |
+|---|---|---|---|
+| Bear | 20% | ₹537 | **-76%** |
+| Base | 55% | ₹1,732 | **-22%** |
+| Bull | 25% | ₹3,196 | **+43%** |
+| **Weighted** | | | **-17%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The multiple.** **79.9x on earnings that fell 20%, 9.9x book, zero dividend, on BSE-SME.** A de-rate to Happy Forgings' 66.5x on unchanged FY26 earnings is **−17% with nothing having happened.** **A de-rate to M M Forgings' 27x is −66%.**

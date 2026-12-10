@@ -506,6 +506,19 @@ It also takes **turnkey (LSTK) work**, where it takes responsibility for procure
 
 **Conviction: HELD at MEDIUM.** **The 31-Aug downgrade was "on price and pipeline, not on quality"; the pipeline half has now reversed.** If Q3 brings a second ₹2,000cr+ inflow quarter, the upgrade test is met on fundamentals at any price.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 4-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹318**.*
+
+| Scenario | Probability | Value per share | From ₹318 |
+|---|---|---|---|
+| Bear | 15% | ₹162 | **-49%** |
+| Base | 50% | ₹272 | **-14%** |
+| Bull | 35% | ₹391 | **+23%** |
+| **Weighted** | | | **-7%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 Order inflow, which is now the whole question.** **₹514cr in Q1 against an ₹8,000cr full-year target — 6.4% of the target in 25% of the year.** *And the ₹8,000cr was already flat on FY26's ₹7,979cr, which was itself down 2.9% on FY25. **This is a third consecutive year of no growth in intake, and the first in which the order book has actually fallen.***

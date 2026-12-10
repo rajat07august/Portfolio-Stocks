@@ -489,6 +489,19 @@ Screener P/E 56.4x, ROCE 8.1%, ROE 5.3%; market cap ₹6,625cr; promoter 35.66% 
 **🟢 Upgrade to MEDIUM-HIGH on:** **an earnings call held with the CDMO customer profile and mandate duration disclosed; two consecutive quarters above 13% EBITDA margin; positive FY27 free cash flow; and a second CDMO mandate announced.** ***The first of those four is the one that unlocks the rest — without a call, everything else is self-reported.***
 
 ---
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹82.88**.*
+
+| Scenario | Probability | Value per share | From ₹82.88 |
+|---|---|---|---|
+| Bear | 25% | ₹43 | **-48%** |
+| Base | 50% | ₹125 | **+51%** |
+| Bull | 25% | ₹210 | **+153%** |
+| **Weighted** | | | **+52%** |
+
+Values unchanged. The base case assumes the ₹825cr CDMO order is renewed before it runs out by Q4 (official transcript); without that, the bear case is the relevant one.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 It may be a CMO, not a CDMO — and the multiple depends on which.** ***This is the sharpest challenge to the thesis and it comes from ValuePickr, not from any analyst.*** **A CDMO does development *and* manufacturing: process chemistry, route optimisation, scale-up — sticky, high-margin, hard to move. A CMO just manufactures someone else's defined process, and is far more replaceable.** **The peer multiples in §6 — Laurus at 92x, Divi's at 84x, Neuland at 60x — are CDMO multiples.** *If Morepen's ₹825cr mandate is contract manufacturing of a defined molecule, the correct comparison set is cheaper and the re-rating is partly mislabelled. **The company uses "CDMO" throughout; nobody has been able to ask it to define the development content.***

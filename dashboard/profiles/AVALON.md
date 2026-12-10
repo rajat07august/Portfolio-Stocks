@@ -552,6 +552,19 @@ The initiation's Source Appendix claimed *"ValuePickr — Avalon thread: **Activ
 
 **Weighted ≈ −5% over two years** *(0.50 × −2 + 0.25 × 37 − 0.25 × 53)*. **The business is doing what it said; the price already paid for it, and the cash has not followed the profit for four years running.**
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 25-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹2,167**.*
+
+| Scenario | Probability | Value per share | From ₹2,167 |
+|---|---|---|---|
+| Bear | 25% | ₹785 | **-64%** |
+| Base | 50% | ₹1,644 | **-24%** |
+| Bull | 25% | ₹2,287 | **+6%** |
+| **Weighted** | | | **-27%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The multiple.** 109x earnings, 20.2x book, a fresh all-time high, and no dividend. **A de-rating to 45x on unchanged earnings loses ~54%.** This is not a tail risk; it is the dominant term in the return distribution.

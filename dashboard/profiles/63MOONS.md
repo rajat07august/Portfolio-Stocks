@@ -405,6 +405,19 @@ The threads do not yet reinforce each other; they compete for the same cash.
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,003**.*
+
+| Scenario | Probability | Value per share | From ₹1,003 |
+|---|---|---|---|
+| Bear | 20% | ₹270 | **-73%** |
+| Base | 55% | ₹670 | **-33%** |
+| Bull | 25% | ₹1,362 | **+36%** |
+| **Weighted** | | | **-24%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 1. **🟢 Recoveries are faster and larger than assumed.** The Supreme Court committee has lifted the corporate veil on defaulters; attached assets are put at ~₹6,000cr. If even half converts within three years, the bull case is conservative. *This is the main way this profile is wrong.*

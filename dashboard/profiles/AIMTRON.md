@@ -358,6 +358,19 @@ Weighted return: **~85% over 2 years = ~36% CAGR.** Very attractive if execution
 
 **Conviction: HELD at HIGH — now Under Watch.** The operating half is excellent (revenue +83%, cash flow turned, AIC fixed). **The disclosure half is not:** a release whose text contradicted its table and was revised the same day; a CFO reading the superseded number two days later; ₹46.9cr of loans to an undisclosed party; a mislabelled ₹59.7cr cash-flow line; and a stated plan to merge promoter-owned companies into the listed entity. **Cut to MH at H2FY27 if any of:** the H1 long-term loans prove to be to a promoter-group entity, or remain undisclosed in the H2 accounts · another results release has to be revised · H2 EBITDA (ex other income) falls below 20% — *my rules, set now*.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,886**.*
+
+| Scenario | Probability | Value per share | From ₹1,886 |
+|---|---|---|---|
+| Bear | 15% | ₹1,221 | **-35%** |
+| Base | 55% | ₹2,230 | **+18%** |
+| Bull | 30% | ₹3,099 | **+64%** |
+| **Weighted** | | | **+24%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — AIC integration issues.** 2-month acquisition; execution risk high.

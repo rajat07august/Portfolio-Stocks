@@ -558,6 +558,19 @@ Note 7 of the FY26 results: **s.115VP(3) approval effective ten years from AY202
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹723**.*
+
+| Scenario | Probability | Value per share | From ₹723 |
+|---|---|---|---|
+| Bear | 20% | ₹213 | **-71%** |
+| Base | 55% | ₹567 | **-22%** |
+| Bull | 25% | ₹997 | **+38%** |
+| **Weighted** | | | **-17%** |
+
+Values and probabilities unchanged; no filing in the window changed the inputs (see the dated note at the top of this profile).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The order book is shrinking while growth is guided at 30%.** ₹1,500cr → ₹1,400cr, pipeline ₹3,000cr → ₹2,000cr, ₹77.5cr converted in ten weeks. **Watch:** the ~5-Sep-2026 window management themselves set.
