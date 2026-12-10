@@ -120,6 +120,18 @@ Screener P/E 140x, ROCE 10.2%, ROE 6.7%; market cap ₹8,191cr; promoter 41.50%;
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🔴 Ransomware.** On **9-Dec the company disclosed a cybersecurity incident involving a ransomware attack that impacted certain IT assets**; the assets were isolated, outside cybersecurity experts engaged, and *"the Company's business continues to operate without disruption."* Disclosed "as a matter of good governance". No cost, data-loss or customer statement yet.
+
+**An old matter closed.** **1-Dec: RBI compounded a FEMA contravention at JKM Erla Automotive (WOS) for ₹72.05 lakh** — no valuation certificate was obtained when Eisenwerk Erla GmbH's shares moved to JEAL under the 2022 German protective-shield restructuring.
+
+**Read:** for an Airbus/Boeing/defence supplier the exposure is customer trust and data, not just downtime; watch for a follow-up. **Conviction: HELD at MEDIUM.** Stock ₹14,149 (9-Dec), near its ₹14,939 high, ~153x trailing.
+
+---
+
 ## 1. Business in Plain English
 
 **Dynamatic makes three unrelated things across three continents, and the market has been trying to figure out how to price the sum for two decades.**
@@ -224,6 +236,7 @@ Screener P/E 140x, ROCE 10.2%, ROE 6.7%; market cap ₹8,191cr; promoter 41.50%;
 | Dynauton / unmanned systems | Apr-2026 | **MoU with Aerodata AG** — no value, timeline or funding disclosed | 🕐 |
 | Management continuity | May-2026 | **Malhoutra re-appointed CEO & MD for five years** to Sep-2031 | ✅ |
 | **Investor disclosure** | — | **No earnings call since Feb-2024** across 672 filings — **but the best earnings presentation in this refresh cycle**, with a full constant-currency reconciliation | 🟡 **Split** |
+| *(10-Dec)* Prompt disclosure of adverse events | — | **Ransomware disclosed the same day; FEMA compounding disclosed** | ✅ |
 
 **Verdict on management:** *Dr. Malhoutra is technically qualified and has been a stable steward for four decades, and the two things flagged at initiation — the UK Hydraulics restructuring and interest coverage — **both delivered this quarter**. A 910bps segment margin move is a substantial operational win, not an accounting one.* **But five-year delivery has been mediocre relative to the opportunity:** *1% ten-year revenue CAGR, margins down 220bps while peers expanded, ROE of 6.62%. And Metallurgy has been in "restructuring" long enough that at some point restructuring becomes the strategy rather than a transition.*
 > **The disclosure picture is genuinely peculiar and deserves its own sentence.** *This is a company that has not held an earnings call in two and a half years — yet publishes a constant-currency reconciliation quantifying exactly how much of its own headline growth was the rupee, voluntarily, on a dedicated slide. **Most companies would not, and several in this batch did not.*** *What management has not addressed is the underlying growth problem — and there is no forum in which to ask.* **Trust him to preserve, not to compound aggressively.**
@@ -469,6 +482,19 @@ v1 recorded **"Net Debt ₹4,614 Cr"**; **the deck reports in ₹ million, so th
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹14,149**.*
+
+| Scenario | Probability | Value per share | From ₹14,149 |
+|---|---|---|---|
+| Bear | 25% | ₹3,915 | **-72%** |
+| Base | 50% | ₹9,880 | **-30%** |
+| Bull | 25% | ₹17,510 | **+24%** |
+| **Weighted** | | | **-27%** |
+
+Values unchanged. At ₹14,149 the price is above the base case and close to the bull case.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The reported growth is mostly currency.** **14.5% reported, 3.9% constant currency**; ₹39.3cr of a ₹53.9cr increase was FX (EUR +13.9%, GBP +11.8%, USD +10.9%). **With 8 facilities across India, the UK and Germany, a reversing rupee turns this tailwind into a headwind on a business whose ten-year revenue CAGR is 1%.** *EBITDA is far less affected — the margin story survives the adjustment even though the growth story does not.*
@@ -534,6 +560,8 @@ v1 recorded **"Net Debt ₹4,614 Cr"**; **the deck reports in ₹ million, so th
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (18-Nov-2026 fold-in, filings only — no call held):** results and investor presentation 6-Nov (constant-currency figures from the deck's table); investor-meet notice 7-Nov (physical meeting 19-Nov); Screener consolidated 18-Nov-2026 (intraday).
 

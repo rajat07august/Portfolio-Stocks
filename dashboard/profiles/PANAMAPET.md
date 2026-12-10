@@ -115,6 +115,16 @@ The only filing since the profile was written is the SEBI PIT trading-window clo
 </details>
 <!-- FACTORS:END -->
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟢 A buyback from the windfall.** **3-Dec: the Board approved an open-market buyback of up to ₹105cr at a maximum ₹570 a share** — 9.89% / 7.32% of standalone / consolidated paid-up capital plus free reserves at 31-Mar-2026. At the maximum price up to 18,42,105 shares (3.05% of equity); minimum spend ₹78.75cr, at least ₹42cr in the first half of the period. **Promoters cannot participate.** Public announcement 7-Dec; shareholder letter 8-Dec.
+
+**Read:** this answers one of the three things the profile said were missing — **"a stated use of the cash."** Calls and volume disclosure are still absent. The crude-shock windfall is fading (Brent −18.6% over three months to 10-Dec), which is the inventory-loss direction for Q3. **Conviction: HELD at MEDIUM-LOW.** Stock ₹445 (9-Dec), 22% below the buyback cap.
+
+---
+
 ## 1. Business in Plain English
 
 Panama Petrochem takes **base oil** (the clean, heavy fraction a refinery sells to lubricant makers) and **turns it into about 80 specialised oils and waxes**, each tuned to one industry's specification:
@@ -246,6 +256,8 @@ The Rayani family, a Mumbai-based Khoja/Ismaili business family *(community is m
 | Hold earnings calls (quarterly practice 2021–23) | — | **Last call 9-Nov-2023.** One meet cancelled (22-Feb-2024); no call through the best quarter in company history | 🔴 |
 | *(4-Nov-2026)* Q2FY27 disclosure | Q2FY27 | **Results only — no call, no press release, no deck, no explanatory notes beyond the five boilerplate ones; the filing is a scan** (rendered to read) | 🔴 **Still dark** |
 | *(4-Nov-2026)* ICRA's FY27 "softness" | FY27 | **H1 PAT ₹552cr against ₹212.5cr for all of FY26** | 🔴 **Wrong direction, again — upward** |
+| *(10-Dec)* A stated use of the windfall cash | — | **₹105cr open-market buyback ≤₹570, promoters excluded (3-Dec)** | ✅ |
+| *(10-Dec)* Hold an earnings call | — | **None** | 🔴 |
 
 ### One-line verdict on management
 
@@ -527,6 +539,19 @@ The Rayani family, a Mumbai-based Khoja/Ismaili business family *(community is m
 
 **Conviction: HELD at MEDIUM-LOW.** The windfall is larger and longer than modelled, but **the things that would make it a business rather than a weather report — calls, volumes, a stated use of the cash — are still absent.** *Next test: Q3 gross margin as crude eases, and whether receivables come back.*
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 4-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹445**.*
+
+| Scenario | Probability | Value per share | From ₹445 |
+|---|---|---|---|
+| Bear | 20% | ₹294 | **-34%** |
+| Base | 55% | ₹512 | **+15%** |
+| Bull | 25% | ₹726 | **+63%** |
+| **Weighted** | | | **+17%** |
+
+Values unchanged; the buyback reduces the share count by up to ~3% (not re-modelled).
+
 ## 7. What Could Prove Us Wrong
 
 **1. 🔴 The windfall reverses.** Three months of inventory is a double-edged sword. **A fast crude fall marks down stock just as the fixed-price half of the contract book lags.** The FY22 cycle faded over three years; a sharp Hormuz resolution could reverse this one within a quarter. The ~₹95cr of stock Panol built in Q1 is the immediate exposure.
@@ -560,6 +585,8 @@ The Rayani family, a Mumbai-based Khoja/Ismaili business family *(community is m
 **9. 🟡 Gulf concentration cuts both ways.** Panol is ~36% of revenue and was the biggest windfall winner. **A prolonged regional conflict that shuts rather than merely disrupts the Ras Al Khaimah plant or its shipping** would convert the advantage into a stranded asset, and the ₹160cr parent guarantee sits behind it.
 
 **10. 🟡 Capital allocation after a windfall.** The first visible use of FY27-scale cash was a ₹41.6cr Bandra office. **Watch the next ₹100cr.**
+
+> ✅ **TRACKING WELL (10-Dec-2026):** ₹105cr open-market buyback at up to ₹570, promoters excluded.
 
 > 🟡 **4-Nov-2026:** H1 uses visible in the cash flow — ₹98.8cr into bank deposits, ₹37.3cr of investments (unnamed), ₹40.8cr capex, loans and advances +₹49.3cr. **Nothing non-core identified, but the investments and loans are not itemised.**
 
@@ -615,6 +642,8 @@ No published broker initiation identified. The 2022–23 calls drew mostly indiv
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (4-Nov-2026 refresh):** results filing 4-Nov-2026 (scan; pages 10–13 rendered and read). No call, press release or deck exists.
 

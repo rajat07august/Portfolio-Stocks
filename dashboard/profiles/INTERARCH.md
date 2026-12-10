@@ -133,6 +133,18 @@ Screener P/E 21.0x, ROCE 23.7%, ROE 16.8%; market cap ₹2,869cr; promoter 59.44
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟡 The QIP is done, and the split is in effect.** **4-Dec: QIP closed — 58,33,333 shares at ₹300 (4.82% below the ₹315.20 floor), ₹175cr.** Shares 8,40,85,160 → 8,99,18,493; the new shares are 6.5% of the enlarged equity *(my arithmetic)*. Allottees over 5%: Magnum Equity ex-Top-100 L/S (22.9%), HDFC Infrastructure Fund (14.3%), SBI Conservative Hybrid and SBI LT Advantage V (11.4% each), Subhkam Ventures (10.9%), Bajaj Life (10.3%), Astorne Capital (5.7%), Bandhan Small Cap and Nuvama (5.1% each). **The 1:5 split (₹10 → ₹2) is in effect (new ISIN, 26-Nov).** Investor-meet intimation 7-Dec.
+
+**⚠️ Per-share figures written in this profile before 30-Nov-2026 are pre-split — divide by 5.** The dashboard, its price history and the board are post-split from 10-Dec; the scenarios below are ÷5.
+
+**Read:** growth capital from strong institutions at a small discount, raised while the income-tax assessment is still open — the Under Watch trigger (an assessment order, or action against a KMP/SMP) has not fired. **Conviction: HELD at MEDIUM-HIGH (Under Watch).** Stock ₹303 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 Interarch designs, engineers, manufactures and erects **pre-engineered steel buildings (PEB)** — factories, warehouses, data centres, semiconductor fabs — and is now moving into **heavy steel structures** for larger and more complex industrial projects.
@@ -276,6 +288,7 @@ The 30-second snapshot:
 | *(18-Nov)* QIP | Mar/Aug-2026 | *"done all the formalities… we can launch at a 72-hour notice"*; timing left to the banker, *"sooner than later"* | 🕐 **Ready, not launched** |
 | *(18-Nov)* 🆕 Capacity path | First stated | +100,000 t usable by Mar-2028; another +100,000 t by Jun–Jul 2029 → **~400,000 t** | 🆕 |
 | *(18-Nov)* 🆕 Pricing terms | — | **~35–40% of the book variable-price; no fixed-price orders taken in the last 2–3 months** | 🆕 **Steel risk moving to customers** |
+| *(10-Dec)* QIP | approved Mar-2026 (ask raised to ₹250cr) | **₹175cr raised at ₹300 (post-split), 4-Dec; 6.5% dilution** | ✅ |
 
 **Verdict on management.**
 
@@ -595,6 +608,19 @@ The initiation carried FY26 volume (1,62,000 t) and Q1FY27 volume (38,499 t) as 
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (÷5 for the split, 10-Dec) (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹303**.*
+
+| Scenario | Probability | Value per share | From ₹303 |
+|---|---|---|---|
+| Bear | 20% | ₹199 | **-34%** |
+| Base | 55% | ₹419 | **+38%** |
+| Bull | 25% | ₹696 | **+130%** |
+| **Weighted** | | | **+47%** |
+
+Values ÷5 for the split; the QIP's 6.9% more shares and ₹175cr of cash roughly offset and are not re-modelled.
+
 ## 7. What Could Prove Us Wrong
 
 **🆕 Risk 13 — 🔴 Income-tax search assessment (added 19-Sep-2026; omitted at initiation).** Search 18-22 Aug 2025; block-return notice (Section 158BC) 29-Jan-2026 to the company and certain KMPs/SMPs for 1-Apr-2019 to 17-Oct-2025; Section 142(1) notice 15-Sep-2026 with documents due 29-Sep-2026. **The company says no tax demand, penalty or adverse order has been passed. The outcome of the search has never been disclosed.** *Watch:* any assessment order determining undisclosed income; any action against a KMP or SMP; the 29-Sep response. Severity order: this outranks Risk 1 until quantified.
@@ -683,6 +709,8 @@ The initiation carried FY26 volume (1,62,000 t) and Q1FY27 volume (38,499 t) as 
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (18-Nov-2026 Tier-A):** results 4-Nov (images) and the text re-filing of 11-Nov (**cash-flow page rendered and read**); deck 6-Nov (PEB/HSS split verified by summing to revenue); press release 5-Nov; Kheda Phase 2 commercial production 6-Nov; **official transcript of the 6-Nov call (filed 11-Nov), read in full**; Screener standalone 18-Nov-2026 (intraday); ValuePickr #181206.
 

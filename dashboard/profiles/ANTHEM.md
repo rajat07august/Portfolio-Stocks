@@ -113,6 +113,16 @@ Screener P/E 88.2x, ROCE 30.4%, ROE 22.3%; market cap ₹52,306cr; promoter 71.4
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟡 Promoter-group selling.** On **8-Dec three promoter-group holders each sold 50,00,000 shares (0.89%)** — Keerthi Trust and Swara Trust (trustee K Ravindra Chandrappa) and S Vijayalakshmi — **together 1.5 crore shares, 2.66%, ~₹1,515cr at ~₹1,010** *(my arithmetic)*; Reg 29(2) letters filed 9-Dec. Each held 57,04,868 shares before. Promoter holding ~71.4% → ~68.7% *(my arithmetic)*. **StockScans' bulk-deal table shows each seller selling 1 crore shares — twice the letters and more than each held — so it double-counts (as with AXISCADES); the letters are used.** It names **SBI Mutual Fund** as buyer of 1.80 crore shares at ₹1,010 (quantity unverified). Investor-meet intimation 8-Dec.
+
+**Read:** a founder-linked secondary sale into a large domestic fund — supply, not a business signal. None of the business triggers (Q2 recovery, top-3 concentration) moves. **Conviction: HELD at MEDIUM-LOW.** Stock ₹1,042 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 **Anthem is a contract laboratory and factory for other people's drugs.** A biotech in Boston or Basel invents a molecule. It does not own a plant, does not employ 1,100 scientists, and does not want to. It hands the molecule to Anthem, which works out how to make it at gram scale, then kilo scale, then tonne scale — and if the drug is approved, manufactures the active ingredient commercially for as long as the drug sells.
@@ -257,6 +267,7 @@ Disclosed in the DRHP, RHP and Prospectus (page 237), and put to public sharehol
 | *(10-Nov)* EBITDA margin (incl. other income) | Q2FY27 call | Q2 50.6%, H1 46.2%; CFO: FY26's ~43% *"is definitely sustainable"*, *"I do not want to say that about a 50% number"* | ✅ / 🕐 |
 | *(10-Nov)* Unit 4 Phase 1 capex ~₹1,200cr over two years | May-2026, reaffirmed 4-Nov | *"we continue to have that guidance"*; Phase 2 (equal size) only after board approval | 🕐 |
 | *(10-Nov)* Catch-up after a weak Q1 | Q1FY27 | Q2 revenue +7.9% YoY, +42% QoQ; *"Quarter three, there will be catch-up. Quarter four also"* | 🟡 **One quarter of two** |
+| *(10-Dec)* Promoter-group stake | — | **2.66% sold 8-Dec to institutions (~₹1,515cr)** | 🟡 **Supply** |
 
 **🟡 On the refusal to guide — it cuts both ways, and I will not pretend otherwise.** The CFO's own account of FY26 is unusually straight: *"when we started last year, we said that we'll be delivering about 20%, but then course-corrected and then we delivered about 15% revenue growth. While we had said 20% on revenues… whatever was the shortfall on revenues, we more than made up with respect to our EBITDA and PAT."* **A management that misses a number and says so in those words is being honest.** But the consequence is that **there is now no FY27 revenue number on record to hold anyone to** — and when an analyst asked directly on the Q1FY27 call whether the 20% target still stood, the answer was *"We are not giving a guidance of any particular percentage."* **Per §0A: with no guidance on record, I will not substitute a judgement for one. What can be said is that the company declines to be measured on the line that has disappointed.**
 
@@ -497,6 +508,19 @@ Anthem has sanctioned **up to ₹550cr** of financial assistance to Neoanthem, o
 
 **Conviction: HELD at MEDIUM-LOW.** *Still a price judgement, not a business one. Next test: Q3 has to deliver most of a ~+28% H2.*
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 10-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,042**.*
+
+| Scenario | Probability | Value per share | From ₹1,042 |
+|---|---|---|---|
+| Bear | 20% | ₹326 | **-69%** |
+| Base | 55% | ₹853 | **-18%** |
+| Bull | 25% | ₹1,327 | **+27%** |
+| **Weighted** | | | **-17%** |
+
+Values unchanged; the weighted return is negative at this price, as before.
+
 ## 7. What Could Prove Us Wrong
 
 1. **🔴 Customer concentration — the risk that contains all the others.** Top 3 = 56.71%. Anthem does not name them, does not disclose molecule-level concentration, and does not publish a rupee order book. **A single account moving to dual-source could take 10–20% off revenue in a year.** Falling from 61.18% is genuine progress and does not change the order of magnitude.
@@ -572,6 +596,8 @@ A separate post (#233, 16-May-2026) claims Anthem also supplies into **Rinvoq** 
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (10-Nov-2026 refresh):** press release and deck 3-Nov; consolidated results 3-Nov (cash-flow statement rendered and read); **official transcript of the 4-Nov call (filed 6-Nov), read in full**; ValuePickr search; Screener 10-Nov-2026 close.
 

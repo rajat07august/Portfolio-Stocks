@@ -123,6 +123,22 @@ Screener P/E 56.3x, ROCE 17.1%, ROE 12.5%; market cap ₹15,634cr; promoter 44.0
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟢 USFDA closes the formulation-plant inspection.** **2-Dec: Establishment Inspection Report received for Unit II (Valthera formulation facility)** — the September inspection, which ended with one minor procedural observation, is now "closed".
+
+**Read:** clears the formulations plant for US filings — the growth leg beyond fermentation APIs. A box ticked, not a new number — the ML cut of 4-Nov rested on gross margin, which this does not touch. **Conviction: HELD at MEDIUM-LOW.** Stock ₹572 (9-Dec).
+
+**Scorecard additions** *(this profile has no delivery table; kept here)*
+
+| Guidance / milestone | When | Actual | Verdict |
+|---|---|---|---|
+| *(10-Dec)* USFDA clearance of the formulation plant | after the Sep-2026 inspection | **EIR received 2-Dec; inspection closed** | ✅ |
+
+---
+
 ## 1. Business in Plain English
 
 When a patient receives a kidney or liver transplant, they take immunosuppressant drugs — tacrolimus, mycophenolate, cyclosporine — every day for the rest of their life, or the body rejects the organ. Those molecules cannot be made by ordinary chemistry. They are grown, in giant fermentation vessels, by microorganisms, then extracted and purified to pharmaceutical standard.
@@ -512,6 +528,19 @@ The initiation recorded topic 123381 as *"13 posts and dormant since 22-Dec-2025
 
 **Conviction: ⤴ MEDIUM → MEDIUM-LOW, on the profile's own trigger.** ***Stated plainly because it cuts the other way on price:*** **the weighted return rose because the stock fell, but the trigger measures the moat — a fermentation business's gross margin — and it moved the wrong way for a stated, non-transient-sounding reason (raw materials and mix).** **Re-upgrade to MEDIUM on:** gross margin back above 78% for a quarter with revenue growth still >18%.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 4-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹572**.*
+
+| Scenario | Probability | Value per share | From ₹572 |
+|---|---|---|---|
+| Bear | 25% | ₹402 | **-30%** |
+| Base | 55% | ₹803 | **+40%** |
+| Bull | 20% | ₹1,171 | **+105%** |
+| **Weighted** | | | **+36%** |
+
+Values unchanged.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — Chinese scale and pricing.** The permanent structural threat. *"For every product of Concord, there are 2-3 Chinese manufacturers"* who are *"extremely aggressive when it comes to pricing and they have huge scale."* An entire generation of Indian fermentation companies died of exactly this. *Signal: gross margin, currently 78.9% and rising — the first place erosion would appear.*
@@ -533,6 +562,8 @@ The initiation recorded topic 123381 as *"13 posts and dormant since 22-Dec-2025
 > ⚠️ **ACCUMULATING (Q2FY27):** injectables ~5% utilised, formulations ~21%; the two dilute EBITDA by ~4 points (33.8% reported vs ~37–38% ex).
 
 **Risk 8 — Regulatory dependency is absolute.** The **CDSCO written-confirmation delay cost roughly three months of European supply — a third of the year.** A single administrative approval halted a whole region. That vulnerability has not been removed, only resolved for now.
+
+> ✅ **10-Dec-2026:** USFDA EIR for the Valthera formulation plant (2-Dec).
 
 **Risk 9 — Promoter holding at 44.08%.** Low for a family-run Indian pharma business. No selling in seven quarters, which is reassuring, but the low base offers less alignment cushion than a 60–70% holding.
 
@@ -606,6 +637,8 @@ The initiation recorded topic 123381 as *"13 posts and dormant since 22-Dec-2025
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (4-Nov-2026 refresh):** results and deck 27-Oct; **official transcript of the 28-Oct call (filed 3-Nov), read**; postal-ballot scrutinizer report 26-Oct; bonus record-date notice 27-Oct; ValuePickr topic 123381 #17–18.
 

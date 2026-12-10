@@ -122,6 +122,16 @@ Filings: FY26 annual report (2-Sep), final-dividend tax notice, Ms. Ranjana Mait
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟡 Two lawsuits disclosed.** **27-Nov: former CHRO Sukriti Shukla sued the company, MD & CEO Randeep Narang and Executive Chairman Digambar Bagde in the Bombay High Court** over her 16-May-2025 termination: 8,200 ESOPs (₹3.82cr for suit valuation), ~₹1.65cr of pay and dues at 18%, and **₹25.5cr damages**; referred to mediation on 26-Nov. **The disclosure was late** — the company says it was evaluating the quantum. **28-Nov: Goodrich Logistics filed a commercial arbitration application seeking a sole arbitrator over service orders; claim ₹60.67cr.** The company puts the expected implication of both at nil.
+
+**Read:** small against a ~₹5,600cr market cap and contested; the late disclosure and the naming of both top executives are the governance points. The Q3 tests (nine-month intake ≥₹6,000cr, operating cash) are unaffected. **Conviction: HELD at MEDIUM (Under Watch).** Stock ₹417 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 Transrail builds the high-voltage skeleton of the power grid — **and, unusually, it manufactures the bones itself.**
@@ -248,6 +258,7 @@ It is a turnkey EPC contractor winning contracts to erect transmission lines up 
 | *(18-Nov)* QIP timing | Enabling resolution | *"not finalized… It will take at least 6-odd months more"*, timing tied to need | 🕐 **Deferred** |
 | *(18-Nov)* 🆕 Solar IPP (49% of ~990 MWac SPV) | 21-Oct board | Project ~₹3,900cr, debt *"already closed"*; **Transrail equity ~₹500cr "over the next year or so"**, mostly internal accruals; ~400 MW by Mar/Apr-2027, full by Mar-2028; T&D stays *"85%, 90%"* | 🆕 **First numbers given** |
 | *(18-Nov)* 🆕 Promoter pledge | Not previously disclosed in this profile | An analyst asked; *"a normal 2% to 3% pledge only for some borrowings… for a short-term purpose"*, to be released in *"6 to 9 months"* | 🆕 **Stated on the call; no pledge filing found in the feeds swept** |
+| *(10-Dec)* Timely litigation disclosure | — | **Ex-CHRO suit disclosed after the interim-relief hearing; ₹60.7cr arbitration disclosed** | 🟡 **Late on one** |
 
 **Verdict on management:** *The initiation read — a founder-led, professionally run EPC that beat its maiden-year guidance and repaired its balance sheet while growing — survives this quarter, but with less margin for error.* **What impresses: they did not move the goalposts.** *Faced with a 5% revenue quarter against a 20% annual guide, management reaffirmed all three FY27 numbers, gave a specific quarterly run-rate they are willing to be held to, and supplied a checkable historical precedent. They answered the hostile questions — net debt, QIP, related-party loan, buyback — with figures rather than deflection, and the one thing they declined to detail (the QIP plan) they explicitly deferred to the next call.* **What concerns: three consecutive quarters where order intake has run below the pace implied by guidance, an order book that has stopped growing, and working capital moving the wrong way in the same quarter a ₹600cr raise was approved for "long-term working capital." Those are the same variable seen from three angles.** ***This is now a show-me quarter, and management has told us exactly what to measure.***
 
@@ -522,6 +533,19 @@ CFO Khandelwal, pressed by Kartikay Agrawal: *"It is **INR80 crores** loan, and 
 
 **Conviction: HELD at MEDIUM.** **What would cut it to ML at Q3FY27** *(my rule, set now so it can be tested)*: nine-month order intake below ₹6,000cr, **or** operating cash turning negative for the nine months, **or** no Reg 30 confirmation of the Burberry repayment by the Q3 results. **What would restore MH:** nine-month intake ≥ ₹7,500cr with Q3 revenue ≥ ₹2,150cr.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹417**.*
+
+| Scenario | Probability | Value per share | From ₹417 |
+|---|---|---|---|
+| Bear | 25% | ₹299 | **-28%** |
+| Base | 50% | ₹610 | **+46%** |
+| Bull | 25% | ₹898 | **+115%** |
+| **Weighted** | | | **+45%** |
+
+Values unchanged.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 Order inflow.** *Ranked fifth at initiation; it is now first.* **Q1FY27 intake ₹1,034cr + ~₹400cr L1 against a maintained ₹10,000cr+ guide, implying ~₹9,000cr across nine months. The order book FELL, ₹16,361cr → ₹16,035cr.** Management's answer is the **₹20,000cr of bids quoted in Q1 converting at 10-15% in Q2–Q3**, credible for EPC lead times (*"there is a lag between the bidding and the order award… 3 to 5 months"*) — **but this is now two consecutive periods of intake below the guided pace, after FY26 missed at ₹8,520cr against ₹10,000cr.**
@@ -555,6 +579,8 @@ CFO Khandelwal, pressed by Kartikay Agrawal: *"It is **INR80 crores** loan, and 
 **Risk 11 — 🟡 Competition intensity.** Road-EPC and Chinese firms entering T&D. **Management insists it will not chase revenue over margin — bid discipline will be tested.**
 
 **Risk 12 — ⚪ Related-party and governance items.** **Burberry ₹80cr (repayment contracted before Sep-2026)** and a **₹67cr contingent liability.** *The ValuePickr thread also raised RHP legal disclosures — "criminal litigations, tax proceedings, history of non-compliance" — which tie to that contingent liability and warrant a closer RHP read at a future review.*
+
+> ⚠️ **ACCUMULATING (10-Dec-2026):** two suits (ex-CHRO, ₹25.5cr damages; Goodrich Logistics, ₹60.67cr) — the first disclosed late. Company: nil impact.
 
 > ⚠️ **TWO OPEN ITEMS (18-Nov-2026):** (a) the Burberry ₹80cr repayment, contracted *"before September 2026"*, was not mentioned in the Q2 release, deck or call; (b) **a 2–3% promoter pledge "for some borrowings… for a short-term purpose"**, to be released in 6–9 months, was disclosed only when an analyst asked. No pledge disclosure was found in the NSE announcements or SAST feeds swept; to verify on the next sweep.
 
@@ -608,6 +634,8 @@ CFO Khandelwal, pressed by Kartikay Agrawal: *"It is **INR80 crores** loan, and 
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (18-Nov-2026 Tier-A):** results, deck and press release 3-Nov; **official transcript of the 4-Nov call (filed 11-Nov), read in full**; Screener consolidated 18-Nov-2026 (intraday); NSE SAST feed (no pledge entry); ValuePickr #180374. The machine transcript started on 4-Nov was not used.
 

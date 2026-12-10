@@ -141,6 +141,16 @@ Screener P/E 112x, ROCE 26.5%; market cap ₹21,937cr; promoter 74.04%; 52-week 
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟢 A ₹2,314cr MoU with Adani Energy Solutions.** **2-Dec: MoU for conductors and related equipment for AESL's TBCB and other transmission projects — basic value ~₹2,314.38cr (₹2,730.97cr with GST), executed over three years against purchase orders issued from time to time.** About 51,187 km (~68,541 MT) of AL-59 Zebra and Moose conductor for South Olpad HVDC, South Kalamb Part A, Pendurthi–Vizag, Vizag DC, Satara, Dholera, Pirpainti, Tiroda and Akola. **Prices float with aluminium and USD/INR; the value is at base indices.** **Outstanding orders ~₹5,250cr before → ~₹7,564cr ex-GST.** It is over and above AESL orders under execution, including the ₹708cr HVDC order (logged 25-Nov).
+
+**Read:** three years of conductor visibility from the largest private transmission developer, with pass-through pricing that protects margin rather than adding to it. **But it is an MoU, not a purchase order, and it deepens the Adani concentration:** the MoU and the HVDC order together are ≥₹3,022cr, ~40% of the stated book *(my sum)*. **Conviction: HELD at MEDIUM-LOW.** Stock ₹395 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 **Diamond Power makes the cables and conductors that carry electricity from where it is generated to where it is used** — and it makes almost all of the value chain itself, at one site.
@@ -297,6 +307,8 @@ Screener P/E 112x, ROCE 26.5%; market cap ₹21,937cr; promoter 74.04%; 52-week 
 | *(10-Nov)* Export order book ₹500cr before year-end | Q1FY27 call | A Middle-East distributor appointed; *"in financial year 2027-28, a large contribution shall come from export"* — **no export order disclosed** | 🔴 **Pushed to FY28** |
 | *(10-Nov)* 6th CCV line; polymer complex | Q1FY27 / 22-Oct | 6th CCV **ordered**; polymer complex ₹170cr (Phase 1 ₹78cr, 66,500 t, all captive) on stream by Dec-2027; ~₹366cr across six or seven margin projects | 🕐 |
 | *(10-Nov)* Adani share of revenue to ~20% | Q2 call | Adani <30% of Q2 revenue; **43% of the order book** | 🟡 |
+| *(10-Dec)* Adani share of revenue to ~20% | Q2 call | **Adani MoU ₹2,314cr (2-Dec) + ₹708cr HVDC order: ≥₹3,022cr, ~40% of the ~₹7,564cr book (my sum)** | 🔴 **Concentration rising** |
+| *(10-Dec)* Order book | — | **~₹7,564cr ex-GST (company, 2-Dec)** | 🟢 |
 
 **Verdict on management.** ***On the things that were broken, this team has fixed a remarkable amount in one quarter: a criminal case, an audit qualification, a listing breach, and a negative net worth — four separate existential-category problems, all resolved between May and July 2026.*** **They have also commissioned three production lines on schedule and started an investor-communication programme where none existed.**
 
@@ -566,6 +578,19 @@ Contribution margin fell to **16.9% from 18.7%** — higher LME aluminium inflat
 
 **Conviction: HELD at MEDIUM-LOW.** *Next test: Q3 revenue above ₹1,100cr and the H2 working-capital release management implies.*
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 10-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹395**.*
+
+| Scenario | Probability | Value per share | From ₹395 |
+|---|---|---|---|
+| Bear | 25% | ₹109 | **-72%** |
+| Base | 50% | ₹364 | **-8%** |
+| Bull | 25% | ₹640 | **+62%** |
+| **Weighted** | | | **-7%** |
+
+Values unchanged; the MoU is not modelled until purchase orders flow.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The guidance step-up may not happen.** **₹690cr in Q1 against ₹1,203–1,270cr a quarter needed.** *The whole valuation rests on this. The monsoon explanation is specific and quantified, and the seasonality claim is checkable against history — but the last two quarters were flat, and Q2FY27 in November is the first honest test.*
@@ -585,10 +610,14 @@ Contribution margin fell to **16.9% from 18.7%** — higher LME aluminium inflat
 
 **Risk 5 — 🔴 Metal price transmission.** *"aluminum was $3,800 [in May]. And by the end of June, it came down to $3,000."* **Management says contracts are *"completely back-to-back"* on metal and polymer pass-through — but also that *"a portion of our order book is executed at prices agreed before this input moved, so the pass-through… reaches us with a lag."*** *Both are true; the lag is the risk, and it cuts both ways.*
 
+> ✅ **TRACKING WELL (10-Dec-2026):** the Adani MoU prices float with aluminium and USD/INR.
+
 **Risk 6 — 🟡 Promoter alignment and the ₹350cr repayment.** **22% of the QIP went to repaying an unsecured promoter loan.** *And the promoter still holds ₹1,900cr of face-value bonds — economically worth ₹47cr today, but a claim that sits ahead of equity in any adverse scenario.*
 **⚠️ Watch: promoter holding is 74.04%, four points above the 25% public floor. There is limited headroom before another compliance-driven placement becomes necessary if the promoter ever needs to be diluted further.**
 
 **Risk 7 — 🟡 Order-book concentration, improving but historically the central concern.** **The sharpest post on the ValuePickr thread, written when the thesis was first formed, was exactly this:** *"concentration of orderbook towards a single entity which can lead to lower negotiation power for Diamond. It almost operates as a proxy player for that client."* ***The Q1FY27 disclosure partly answers it — 670 active customers, 200+ in the order book, 12 product lines, and named orders from four different counterparties. But no customer-concentration percentage was disclosed and none was asked for.***
+
+> ⚠️ **ACCUMULATING (10-Dec-2026):** the ₹2,314cr Adani MoU takes Adani to ~40% of the stated book *(my sum)* — and an MoU converts only as purchase orders are issued.
 
 > ⤴ **UPDATE (Q2 call):** Adani 43% of the order book, under 30% of Q2 revenue; target ~20% over time.
 
@@ -645,6 +674,8 @@ Contribution margin fell to **16.9% from 18.7%** — higher LME aluminium inflat
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (10-Nov-2026 refresh):** results and image-only investor deck 3-Nov (P&L, balance sheet and funds-flow slides rendered and read); **official transcript of the 4-Nov call (filed 7-Nov), read in full**; ValuePickr topic 360; Screener 10-Nov-2026 close.
 

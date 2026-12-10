@@ -121,6 +121,18 @@ Screener P/E 76.4x, ROCE 19.5%, ROE 19.6%; market cap ₹2,404cr; 52-week range 
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟢 Two multi-year auto orders.** **27-Nov: nomination letter from a US auto-components maker, ₹24.5cr over five years. 4-Dec: order from an India-based auto-components maker, ₹70.8cr over 4.5 years** (machined parts). About ₹21cr a year together *(my arithmetic)*.
+
+**🟢 The promoter is buying.** Sanjeev Verma bought in the market — about 24,240 shares (~₹1.96cr) around 25-Nov, 3,400 (₹25.8 lakh) on 30-Nov and 3,400 (₹26.6 lakh) on 3-Dec (Reg 7(2) filings; trading window open). **~₹2.5cr in ten days.**
+
+**Read:** multi-year supply contracts and steady promoter buying — the opposite of the selling elsewhere on the list. The cash-conversion and dilution risks are unchanged. **Conviction: HELD at MEDIUM.** Stock ₹795 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 Where Happy Forgings and Sansera do precision forging and machining, **OBSC Perfection is a multi-process precision manufacturer** — CNC machining, turning, grinding, specialty coatings, heat treatment and assembly — for automotive and non-automotive customers. **Younger and much smaller than the big players, growing far faster, and deliberately shifting from single-process (CNC only) to multi-process capability.**
@@ -237,6 +249,8 @@ Where Happy Forgings and Sansera do precision forging and machining, **OBSC Perf
 | Defence scale-up | Q4FY25 (₹130cr book / 10 yrs) | **3 of 7 DPSUs registered; first prototype orders named; AS 9100 audit done** | ✅ **Progressing** |
 | **No further dilution** | initiation Risk 3 | **₹43.3cr (FY26) + ₹86.5cr (Aug-26) at a 23.9% discount; promoters not participating; holding 73.50% → ~66%** | 🔴 **Materialised twice** |
 | **Financial-reporting compliance** | — | **NSE format queries in two consecutive years on the same defects**; **diluted EPS > basic in every annual column** | 🔴 |
+| *(10-Dec)* New orders after the flat book | — | **₹24.5cr (US, 5 yrs) + ₹70.8cr (India, 4.5 yrs)** | 🟢 |
+| *(10-Dec)* Promoter alignment | — | **Promoter bought ~₹2.5cr in the market (25-Nov → 3-Dec)** | ✅ |
 
 **Verdict on management:** *The operating half of the initiation verdict — "beat FY26 guidance meaningfully; bet on the Leekha family and Verma to execute" — stands, and I would strengthen it.* **The FY26 beat was real, the capability build from single-process CNC to casting/forging/stamping is real, the Tenneco nomination and DPSU registrations are real, and Saksham Leekha answers questions directly, declines to guide when he cannot, and does not oversell.** ***The gap is everything financial-function.*** *Cash conversion has deteriorated for four straight years to 6%; the CFO cannot say when it turns; equity is being sold at a discount annually; the exchange has queried the results format twice; and the published EPS table is internally inconsistent.* **This is a strong operating team with a finance and disclosure function that has not scaled with the business — a common and often temporary condition in a company compounding at 50%, but exactly the condition a 65x multiple gives you no protection against.**
 
@@ -537,6 +551,19 @@ The initiation recorded *"Screener CMP/valuation data missing (recent listing)"*
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹795**.*
+
+| Scenario | Probability | Value per share | From ₹795 |
+|---|---|---|---|
+| Bear | 25% | ₹305 | **-62%** |
+| Base | 50% | ₹950 | **+19%** |
+| Bull | 25% | ₹1,404 | **+77%** |
+| **Weighted** | | | **+13%** |
+
+Values unchanged.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The business consumes more cash than it generates, by management's own account.** **CFO/OP 6% in FY26, FCF −₹79cr, −₹119cr cumulative over five years.** The CFO, asked when free cash flow turns positive: ***"tough to say."***
@@ -556,6 +583,8 @@ The initiation recorded *"Screener CMP/valuation data missing (recent listing)"*
 **Risk 7 — 🟡 An unanswered public question on cost structure.** *Employee cost at 4-5% of revenue for a precision-machining business, with job-work charges buried inside a combined "Consumption & Mfg Expenses" caption at 65.5% of revenue.* **Nothing improper is established — but the question was raised three months ago, the numbers support the premise, the company holds one call a year, and it was not asked.**
 
 **Risk 8 — 🟡 The order book has gone flat** at ₹1,200cr+ after +71% in FY26 — **book-to-bill near 1.0x.** *Not a problem yet; it is the number that tells you whether FY28 looks like FY27.*
+
+> 🟢 **10-Dec-2026:** ₹95cr of multi-year orders added (27-Nov, 4-Dec).
 
 **Risk 9 — 🟡 One call a year.** **There is no quarterly forum**, which is why an open question can sit unanswered for three months.
 
@@ -606,6 +635,8 @@ The initiation recorded *"Screener CMP/valuation data missing (recent listing)"*
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 H1FY27 (18-Nov-2026 fold-in, filings only — no call held):** results, press release and deck 31-Oct; order filings 8, 13, 17-Oct; licence/approval filing 14-Oct; **NSE clarification notice 16-Nov (Regulation 33, response awaited)**; Screener standalone 18-Nov-2026 (intraday).
 

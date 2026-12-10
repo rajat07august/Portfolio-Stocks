@@ -110,6 +110,18 @@ Swept both NSE and BSE: zero announcements.
 </details>
 <!-- FACTORS:END -->
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟡 The investment platform, signed.** **9-Dec: WABAG signed the shareholders' agreement (UN Water Conference, Abu Dhabi) for a municipal water and wastewater infrastructure investment platform with IFC, Norfund and WaterEquity — targeted equity US$100m+, for PPP treatment, reuse and wastewater projects in India and select overseas markets.** WABAG takes **up to 26%, up to US$26.52m in tranches** (~₹245cr at ₹92/$, my arithmetic), and is the **exclusive technical partner for EPC and long-term O&M** of the platform's projects (related-party once the platform invests).
+
+**⚪ Bahrain JV buyout.** **7-Dec: Board approved buying the other 50% of WABAG Belhasa JV W.L.L. from Belhasa Projects for ≤US$18,500 → 99% subsidiary**; JV turnover ₹31.8cr FY26 (AMAS STP DBO, BAPCO 24 MLD O&M); completion by 31-Jan-2027, subject to Bahrain MOIC approval. 3-Dec ESOP allotment; 4-Dec investor meet.
+
+**Read:** a pipeline of EPC + O&M work financed largely by others' equity — the asset-light route into PPP. The costs are WABAG's equity commitment and related-party flows to watch. **The Norfund platform was one of the late promises in Risk 4: delivered, late. Conviction: HELD at MEDIUM-LOW.** Stock ₹1,860 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 WABAG designs, builds and runs **water and wastewater treatment plants** — sewage treatment, drinking-water treatment, seawater desalination, industrial effluent and zero-liquid-discharge systems, and recycled water for refineries. It is India's largest pure-play water-treatment company and claims to rank **top three globally** in both desalination and private water operation *(management; not independently verified)*.
@@ -239,6 +251,7 @@ Indirect-tax matters under dispute rose to **₹227.9cr (FY25 ₹101.1cr)**; inc
 | *(18-Nov)* **Indosol ₹1,000cr desal** | Nov-2024 | Land partly reallocated after the change of government in Andhra; *"they have managed… to get 90% of the land"* | 🟡 **A reason, not a restart** |
 | *(18-Nov)* Al Haer STP commissioning | — | **Q4FY27**; civil 80–85% done; Ras Tanura hydro-testing by end-November | 🕐 |
 | *(18-Nov)* 🆕 Wriddhi 2.0 (five-year plan) | — | To be unveiled at the May-2027 investor meet | 🆕 |
+| *(10-Dec)* Norfund / multilateral investment platform | promised ~18 months earlier | **SHA signed 9-Dec with IFC, Norfund, WaterEquity; WABAG ≤26% / ≤US$26.52m; exclusive EPC + O&M** | ✅ **Late** |
 
 ### One-line verdict on management
 
@@ -476,6 +489,19 @@ The Wriddhi strategy is a chain, and every link has held: **filter for payment s
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,860**.*
+
+| Scenario | Probability | Value per share | From ₹1,860 |
+|---|---|---|---|
+| Bear | 20% | ₹1,190 | **-36%** |
+| Base | 55% | ₹2,240 | **+20%** |
+| Bull | 25% | ₹3,190 | **+72%** |
+| **Weighted** | | | **+22%** |
+
+Values unchanged; the platform's EPC + O&M flow is not modelled.
+
 ## 7. What Could Prove Us Wrong
 
 **1. 🔴 Forex reverses.** Q1FY27's ₹36.8cr gain was ~31% of PAT. **A flat rupee removes it; a rising rupee turns it into a loss** — as in Q1FY26 (−₹13.6cr). The natural hedge covers much of the exposure, but the size of the gains shows it does not cover all of it.
@@ -491,6 +517,8 @@ The Wriddhi strategy is a chain, and every link has held: **filter for payment s
 > ✅ **TRACKING WELL (H1FY27):** operating cash ₹225cr, ~1.1x PAT; NWC 104 → 101 days.
 
 **4. 🔴 Promises arrive late.** Norfund platform (18 months), Hadda (9 months preferred), Indosol (stalled ~2 years), Senegal (4 quarters late), Kuwait (10 months L1-to-LoA). **None is fatal; the pattern is the risk.**
+
+> ✅ **10-Dec-2026:** the Norfund platform arrived (SHA 9-Dec, with IFC and WaterEquity) — late, as the risk says, but delivered.
 
 > ⚠️ **STILL LATE (Q2 call):** Norfund and Hadda were not mentioned; Indosol's delay is now explained (land reallocation, 90% recovered).
 
@@ -557,6 +585,8 @@ Covered by JM Financial, ICICI Securities, Centrum, B&K, YES Securities, IIFL, S
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (18-Nov-2026 Tier-A):** results 5-Nov; RIL Jamnagar order 27-Oct; **official transcript of the 6-Nov call (filed 16-Nov) — prepared remarks in full, Q&A on Middle East, pipeline, order mix and Indosol**; Screener consolidated 18-Nov-2026 (intraday); ValuePickr #1243.
 

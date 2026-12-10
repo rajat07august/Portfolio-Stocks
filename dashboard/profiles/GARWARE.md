@@ -132,6 +132,22 @@ Screener P/E 40.3x, ROCE 18.1%, ROE 13.5%; 52-week range ₹2,691–7,990. Jun-2
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟡 Succession done, CFO seat filled.** **1-Dec: Dr. Shashikant B. Garware resigned as CMD and director (letter cites advanced age) and was named Chairman Emeritus; Monika Garware is Chairman & Managing Director with immediate effect.** **26-Nov: Anand H. Sharma appointed CFO (KMP); interim CFO Prashant L. Pai ceases** — the permanent-CFO gap open since May is closed. An independent-director change the same day.
+
+**🟡 Anti-dumping route alive.** **26-Nov: the Bombay High Court (Aurangabad bench) ordered provisional assessment of imports of "the subject product" pending its decision**, recognising a prima facie case and putting importers on notice that anti-dumping duty may be imposed per the DGTR recommendation. No financial figure given.
+
+**⚪ A small insider-code breach.** 5-Dec report: 19 shares bought (2-Dec, ₹1.45 lakh) and sold (3-Dec, ₹1.44 lakh) in Monika Garware's PMS account (Xponent Tribe LLP) — a contra-trade; the scrip is now on the PMS's restricted list; to the Audit Committee.
+
+**Factor read:** PTA −15.8% and MEG −10.9% over three months to 10-Dec — Q3 film input costs below Q2's peak.
+
+**Conviction: HELD at MEDIUM (Under Watch).** Stock ₹7,154 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 Garware Hi-Tech Films makes **the film you look through without noticing** — the tinted layer on a car window, the near-invisible urethane skin protecting a bonnet from stone chips, the coating on an office window that keeps heat out and light in.
@@ -267,6 +283,9 @@ Two product families do most of the work:
 | *(5-Nov)* SCF line ₹191cr | Multi-quarter | H1FY28 (June 2027), ₹450–500cr potential; PPF adds ~₹250cr; **₹3,500cr at full use** | 🕐 **Consistent** |
 | *(5-Nov)* FY28 | Q2FY27 | *"targeting ₹3,000 plus"*; margin *"28, 28.5 for sure"* | 🕐 **New** |
 | *(5-Nov)* **Permanent CFO** | Open since 15-May-2026 | **Still interim; no CFO on the call; not asked** | 🔴 **Open** |
+| *(10-Dec)* **Permanent CFO** | Open since 15-May-2026 | **Anand H. Sharma appointed 26-Nov** | ✅ **Closed** |
+| *(10-Dec)* Orderly succession | — | **Founder to Chairman Emeritus; Monika Garware CMD (1-Dec)** | ✅ |
+| *(10-Dec)* Anti-dumping protection | — | **HC ad-interim order: provisional assessment of imports (26-Nov)** | 🕐 |
 
 **Verdict on management.** **The operating record is strong and the disclosure on this call was good** — Joshi answered a hostile-adjacent question about margin quality with a specific denial rather than a deflection, gave utilisation numbers for both PPF lines including the one running at only 60%, volunteered the Jebel Ali shipping loss, and quantified the TPU margin benefit and the SCF line's peak revenue.
 
@@ -540,6 +559,19 @@ Two product families do most of the work:
 **🟢 Upgrade trigger, unchanged and now sharper:** **a Q2 print holding ≥26% operating margin *excluding the tariff refund*, with a permanent CFO named and the duty notified.** *That combination would put FY28 PAT above ₹600cr and justify revisiting MH → H.*
 
 ---
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 5-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹7,154**.*
+
+| Scenario | Probability | Value per share | From ₹7,154 |
+|---|---|---|---|
+| Bear | 23% | ₹4,707 | **-34%** |
+| Base | 55% | ₹7,888 | **+10%** |
+| Bull | 22% | ₹11,207 | **+57%** |
+| **Weighted** | | | **+10%** |
+
+Values unchanged.
+
 ## 7. What Could Prove Us Wrong
 
 **🔴 Risk 1 — Tariff escalation (US + Middle East).**
@@ -557,6 +589,8 @@ Two product families do most of the work:
 
 **⚠️ Risk 4 — Competition from Chinese speciality-film players.**
 
+> 🟢 **10-Dec-2026:** the Bombay HC's ad-interim order (26-Nov) puts importers on notice of possible anti-dumping duty.
+
 > 🔴 **WORSENED (5-Nov-2026):** the Finance Ministry *"did not approve"* the duty recommended by Commerce; *"we are taking some necessary steps"*.
 > **🟢 IMPROVING (22-Aug-2026)** — **DGTR has recommended an antidumping duty on TPU-based paint protection film imports from China.** Management: *"an important step towards creating a more level playing field for domestic manufacturers."* **A recommendation is not a customs notification, and the gap between the two is where this risk still lives.**
 
@@ -568,6 +602,8 @@ Two product families do most of the work:
 **Risk 6 — Sun Control Films regulatory changes.** *(No update. SCF is ~50% of revenue; automotive tint regulation is a standing jurisdictional risk.)*
 
 **Risk 7 — Second-generation transition risks.**
+
+> ⚠️ **MATERIALIZED, in an orderly way (10-Dec-2026):** the founder stepped down on 1-Dec; Monika Garware is CMD. The first act on her watch was a 19-share PMS contra-trade reported under the insider code — trivial in money, poor in optics.
 > **🔴 MATERIALLY ELEVATED, AND FOR THE SADDEST REASON (12-Aug-2026, unchanged 22-Aug)** — **Joint Managing Director Mrs. Sarita Garware Ramsay, in the role since 2002, died on 9-Jul-2026**; the company called it *"an irreparable loss."* **Ms. Monika Garware was re-appointed Vice Chairperson & Joint MD for five years from 1-Nov-2026.** **Signal to watch: whether executive responsibilities are formally redistributed and disclosed.**
 
 **🔴 Risk 8 — Valuation.**
@@ -579,6 +615,8 @@ Two product families do most of the work:
 > **✅ BETTER THAN THE RISK IMPLIES (22-Aug-2026)** — **₹700cr+ of expansion has been funded entirely internally: FCF positive in all five of the last five years, financing outflows for four, debt-free with ₹850cr of cash.** *This is the least worrying reinvestment programme on the watchlist.*
 
 **🔴 Risk 10 — No permanent CFO through a major capex programme.**
+
+> ✅ **RESOLVED (10-Dec-2026):** Anand H. Sharma appointed CFO on 26-Nov.
 
 > 🔴 **SIX MONTHS OPEN (5-Nov-2026):** interim CFO Prashant L. Pai has not appeared on a call. **⤴ This profile earlier called Deepak Joshi "CFO" in its header; he is Director, Sales and Marketing, which makes the gap plainer: the person who answers every financial question is not a finance officer.**
 > **🔴 OPEN, AND NOW ALSO UNEXAMINED (22-Aug-2026)** — CFO **Abhishek Agarwal resigned 15-May-2026**; **interim CFO Prashant L. Pai appointed 6-Aug**, *"till the time a new Chief Financial Officer is appointed by the Board."* **Term-swept the full Q1FY27 transcript: the word "CFO" appears ZERO times.** Not one analyst asked. **Signal to watch: a permanent appointment by the Q2FY27 results date — the existing downgrade trigger.**
@@ -654,6 +692,8 @@ Two product families do most of the work:
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (5-Nov-2026 rewrite):** **official transcript of the 23-Oct call (filed 26-Oct, read in full; `Fetched Concalls/GRWRHITECH/GARWARE_Transcript_2026-10.pdf`)**; deck, press release, results 22-Oct; MPCB filing 22-Oct; ValuePickr topic 11215; Screener 5-Nov-2026.
 

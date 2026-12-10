@@ -115,6 +115,16 @@ Screener P/E 130x, ROCE 11.9%, ROE 9.1%; market cap ₹18,020cr; promoter 55.84%
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🔴 The Managing Director left.** On **3-Dec Muralikrishna Bhupatiraju resigned as MD and from the Board with immediate effect, "for pursuing other interests"**; the Board appointed **Ashok Gentyala** as Additional Director and Whole-time Director for five years, subject to shareholders. **This comes two weeks after the 18-Nov bulk sale of 5.42% (₹800cr) by Rakesh Chopdar, Chairman & CEO**, which took him below half the company. Investor-meet intimations on 3-Dec and 7-Dec. No operating disclosure in the window.
+
+**Read:** the operating case (margins, plant ramp) is untouched by anything filed; the governance case has two adverse events in a fortnight, and the profile has no trigger that covers either. **Conviction: HELD at MEDIUM-LOW — flagged for Rajat on governance.** Stock ₹2,710 (9-Dec), +1.5% since 27-Nov.
+
+---
+
 ## 1. Business in Plain English
 
 Azad makes **very small, very precise pieces of metal that go inside things that must not fail** — gas turbines that generate electricity, jet engines that fly aircraft, nuclear-plant turbines, oil-and-gas control systems, mission-critical defence hardware.
@@ -235,6 +245,7 @@ Chopdar on why the structure matters: *"Operating dedicated plants represent the
 | *(18-Nov)* **The effective tax rate** — re-scored | — | **Explained:** Q1 carried a ₹4.3cr one-time deferred-tax credit on moving to the new regime; Q2 rate **25%**, *"our normal rate"* | ✅ **Answered** |
 | *(18-Nov)* **Order book** | Q3FY26 | *"close to over INR6,500 crores"* — and now described as *"not… an order backlog… a set of contracts"* (demand guidance over five to seven years) | 🔴 **Flat a third quarter; redefined** |
 | *(18-Nov)* Rolls-Royce / P&W / Safran aero airfoils | Multi-year | Deliveries *"from the next fiscal onwards"* | 🕐 |
+| *(10-Dec)* Management bench below the founder | — | **MD resigned 3-Dec ("other interests"); Whole-time Director appointed** | 🔴 **Thinner** |
 
 **Verdict on management:** *On engineering and customer strategy, among the best on this watchlist. Securing dedicated plants from Mitsubishi, GE, Siemens and Baker Hughes is the deepest customer lock-in this industry offers, and delivering India's first indigenous turbojet engine end-to-end — metallurgy included — is a credential very few companies anywhere possess. Guidance was met and margins expanded while four plants were commissioned simultaneously.* **On capital and cash the record is weak and unaddressed.** *Five years, one of them with positive operating cash flow; −₹1,199cr of cumulative free cash flow; an inventory cycle that doubled in twelve months; and a working-capital plan that leans on bill discounting rather than collection. The CFO answers these questions honestly and precisely, which is worth a lot — **but honesty about a problem is not the same as fixing it.** And two disclosures went backwards this quarter without anyone on the call pressing: **the tax rate fell from 30% to 10% unexplained, and the order book — quantified in every prior call — was not given a number at all.***
 
@@ -486,6 +497,19 @@ Revenue **+26.8%** standalone, EBITDA **+32.1%**, margin **36.1% → 37.6%**. **
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹2,710**.*
+
+| Scenario | Probability | Value per share | From ₹2,710 |
+|---|---|---|---|
+| Bear | 25% | ₹1,215 | **-55%** |
+| Base | 50% | ₹2,380 | **-12%** |
+| Bull | 25% | ₹4,085 | **+51%** |
+| **Weighted** | | | **-7%** |
+
+Values unchanged; the price is above the base case, so the weighted return stays negative.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 Valuation.** 126x trailing, ~108x forward, 11.5x book, no dividend, at an all-time high. **The base case requires a de-rating to 70x and still loses money.**
@@ -566,6 +590,8 @@ Revenue **+26.8%** standalone, EBITDA **+32.1%**, margin **36.1% → 37.6%**. **
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (18-Nov-2026 Tier-A):** results and deck 6-Nov; **official transcript of the 7-Nov call (filed 14-Nov) — prepared remarks in full, Q&A on orders, contracts, cash and aero programmes**; Screener consolidated 18-Nov-2026 (intraday); ValuePickr #147652.
 

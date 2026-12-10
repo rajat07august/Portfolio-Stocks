@@ -123,6 +123,22 @@ Screener P/E 112x, ROCE 11.2%, ROE 8.0%; market cap ₹8,100cr; promoter 79.82%;
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟡 A new venture in surface engineering.** **26-Nov: wholly owned subsidiaries Hobel Bellows and Innomech signed definitive agreements to take 75.98% of Aurai Technologies** (incorporated 17-Jun-2026, no financials yet; founder Nayan Chirala keeps 24.02%). **Total commitment ~₹45cr: ~₹16.21cr equity from Unimech's subsidiaries, the rest debt** (Hobel may lend). Surface engineering and metal finishing; completion in about seven months; not a related party. Investor-meet intimations 4-Dec.
+
+**Read:** an adjacent capability for aero tooling, built from scratch rather than bought — small, execution-dependent, and more capital into the year in which gross block is already guided to double. **Conviction: HELD at MEDIUM-LOW.** Stock ₹1,955 (9-Dec).
+
+**Scorecard additions** *(this profile has no delivery table; kept here)*
+
+| Guidance / milestone | When | Actual | Verdict |
+|---|---|---|---|
+| *(10-Dec)* Surface-engineering capability | — | **75.98% of Aurai via Hobel/Innomech; ~₹45cr incl. debt (26-Nov)** | 🕐 |
+
+---
+
 ## 1. Business in Plain English
 
 When Safran, GE or Rolls-Royce assemble a jet engine — or when an MRO shop tears one down for overhaul — they cannot do it by hand. Each engine needs **hundreds of bespoke steel fixtures, cradles, slings, stands and calibration jigs**, each machined to aerospace tolerance, each specific to one engine programme, each requiring a paper trail that satisfies a regulator.
@@ -544,6 +560,19 @@ Management's reply: *"Kamlesh, I do understand your concern. So this has been on
 
 **Conviction: HELD at MEDIUM-LOW.** **Upgrade to MEDIUM** if the price reaches the ~₹1,240–1,420 zone where the base case is flat, or if two more quarters of ~₹120cr+ revenue lift FY28 PAT toward ₹200cr. **Downgrade** on another undisclosed senior departure or the working-capital guide breaching 160 days.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 4-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,955**.*
+
+| Scenario | Probability | Value per share | From ₹1,955 |
+|---|---|---|---|
+| Bear | 20% | ₹600 | **-69%** |
+| Base | 55% | ₹1,420 | **-27%** |
+| Bull | 25% | ₹2,280 | **+17%** |
+| **Weighted** | | | **-25%** |
+
+Values unchanged.
+
 ## 7. What Could Prove Us Wrong
 
 *Written from a starting position of scepticism about the price. Risks 1-9 are what could make the bear case real; Risks 10-12 are what could make me wrong about the price.*
@@ -575,6 +604,8 @@ Management's reply: *"Kamlesh, I do understand your concern. So this has been on
 > ⚠️ **ON TRACK TO MATERIALISE:** *"working capital days to gradually move towards the 150 to 160-day range by end of FY27."*
 
 **⚠️ Risk 8 — Gross block is guided to roughly double in FY27, largely on a JV with no revenue.** The Saudi Kanoo JV takes a **USD 10m infusion** and is not yet operational. Meanwhile depreciation is already +136% YoY in FY26 and ROCE is 11.2%. **Doubling the asset base before the last expansion has been filled — utilisation is 58% — is how a good margin becomes a mediocre return.** **Signal to watch: ROCE trajectory; whether the JV produces revenue in FY27 as implied.**
+
+> ⚠️ **ACCUMULATING (10-Dec-2026):** a further ~₹45cr commitment (₹16cr equity + debt) for the Aurai surface-engineering venture.
 
 **⚠️ Risk 9 — Guidance framing has consistently favoured the flattering basis** (§3.5): a 35% margin floor replaced then described as *"broadly in line"*; a revenue commitment declared met on a gross-of-concessions basis the statements do not use; a long-range target that stopped being mentioned. **None is improper; the direction is consistent.** **Signal to watch: whether any future commitment is reported on the same basis it was made.**
 
@@ -619,6 +650,8 @@ Management's reply: *"Kamlesh, I do understand your concern. So this has been on
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (4-Nov-2026 refresh):** results, press release, deck 27-Oct; **official transcript of the 28-Oct call (filed 31-Oct), read**; Honeywell LTA (26-Oct), Hobel share transfer (27/29-Oct), SMP cessation (27-Oct), CARE monitoring report, Reg 32 statement.
 

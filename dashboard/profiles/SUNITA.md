@@ -130,6 +130,23 @@ Screener P/E 106x, ROCE 10.1%, ROE 10.8%; promoter 62.75% (Mar-2026; was 72.98% 
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟡 A cancelled call, then a fund-raise board meeting.** **2-Dec: the H1FY27 earnings call set for 4-Dec was cancelled "due to unforeseen circumstances"**, new date to follow. **5-Dec: the Board meets on Friday 11-Dec-2026 to consider raising funds** by FPO, rights, ADR/GDR/FCCB, QIP, debt, preferential issue or other routes; trading window closed. 25-Nov: investor meet and an aerospace & defence conference.
+
+**Read:** at a SPECULATIVE name whose order-book claims are thin on verifiable detail, the sequence — call off, money-raising on — is the wrong way round. **The 11-Dec outcome (instrument, price, allottees) decides whether this is growth capital or a warning; check it next sweep. Conviction: HELD at SPECULATIVE.** Stock ₹982 (9-Dec).
+
+**Scorecard additions** *(this profile has no delivery table; kept here)*
+
+| Guidance / milestone | When | Actual | Verdict |
+|---|---|---|---|
+| *(10-Dec)* Hold the H1 earnings call | 4-Dec-2026 | **Cancelled 2-Dec; no new date** | 🔴 |
+| *(10-Dec)* Fund-raise | — | **Board meets 11-Dec to consider it** | 🕐 |
+
+---
+
 ## 1. Business in Plain English
 
 Sunita Tools is a **small-cap SME precision machining company** — CNC machining, grinding, mould base manufacturing, and steel plate machining — with facilities in **Vasai (Maharashtra)**, **Ahmedabad**, and **Coimbatore** (recently acquired). Younger, smaller, and more entrepreneurial than the mid-large auto components players, targeting the precision engineering + aerospace + mould-based industries.
@@ -273,15 +290,23 @@ Weighted return: ~10-15% over 2 years — but with very wide error bars given SM
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+CMP **₹982**. **No price scenarios exist for this name** (the profile never set them; see §6). 
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — Small size + customer concentration.**
 **Risk 2 — Combined MD + CFO role (SME governance).**
 **Risk 3 — Extreme illiquidity (1,733 shareholders).**
 **Risk 4 — Continued promoter dilution.**
+
+> ⚠️ **ACCUMULATING (10-Dec-2026):** a fund-raise board meeting is set for 11-Dec.
 **Risk 5 — Multi-acquisition integration failures.**
 **Risk 6 — Working capital pressure with fast expansion.**
 **Risk 7 — Very limited concall disclosure history.**
+
+> ⚠️ **MATERIALIZED (10-Dec-2026):** the H1 call was cancelled on 2-Dec.
 **Risk 8 — Aerospace order execution risk.**
 **Risk 9 — Gulf distribution slow ramp.**
 **Risk 10 — First-time promoter learning curve.**
@@ -301,6 +326,8 @@ Weighted return: ~10-15% over 2 years — but with very wide error bars given SM
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 H1FY27 (18-Nov-2026 fold-in, filings only — BSE leg via Chrome):** results and investor release 13-Nov; Ordnance Factory qualification/PO release 2-Nov; Bulgarian JV filing 26-Oct; Screener consolidated 18-Nov-2026 (intraday: CMP ₹956, market cap ₹601cr, P/E 64.6x).
 

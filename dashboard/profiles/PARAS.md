@@ -108,6 +108,20 @@ Screener P/E 120x, ROCE 17.2%, ROE 12.4%; market cap ₹11,062cr; promoter 53.20
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟡 Airbus picks PARAS for drones in India.** **3-Dec Teaming Agreement with Aerovel, Airbus Helicopters and Airbus India: PARAS is the exclusive Indian commercial and industrial partner for Airbus' uncrewed systems (U030 Flexrotor, Capa X, Aliaca, VSR700, U145) and prime contractor for upcoming MoD and MHA tenders, for 36 months.** Transfer of technology starts with local assembly of the U030 Flexrotor (25 kg tactical VTOL, 12–14 h endurance), targeting up to 60% indigenisation; a demonstration unit comes to India. **No order value: it is the right to bid.** (The 4-Dec revised release only corrected the attribution of the Airbus quote.)
+
+**🔴 The related-party vote was close.** **4-Dec postal ballot: material RPTs with subsidiary Paras Anti-Drone Technologies passed with 54.67% for overall — institutions 54.25% for and 45.75% against** (67% of institutional shares voted; promoters, being interested, did not vote).
+
+**⚪** Sold its 47.5% in associate Krasny Paras for ₹52.25 lakh (0.12% of FY26 revenue).
+
+**Read:** a credible platform for the drone tenders, nothing won yet; and nearly half the institutional vote opposed a promoter-interested transaction. **Conviction: HELD at MEDIUM-LOW.** Stock ₹1,524 (9-Dec), ~118x.
+
+---
+
 ## 1. Business in Plain English
 
 Every defence platform — submarine, warship, tank, fighter jet, drone, missile — has three families of critical subsystems: **optics** (seeing at long range), **electromagnetic protection** (shielding electronics from jamming), and **precision mechanical components** (pointing, positioning, gimballing).
@@ -245,6 +259,8 @@ Every defence platform — submarine, warship, tank, fighter jet, drone, missile
 | **Cash conversion** | FY26 **CFO/OP 48%**, FCF **−₹10cr**, WC days **273**, CCC **435** | 🔴 **Persistent** |
 | **No further dilution** | **Promoter flat at 53.20% for three quarters** — but a ₹6,200cr project is now on the table | 🕐 **Watch** |
 | **Investor disclosure** | **No earnings call, no deck, no order book** — **but six private institutional meetings in ten weeks** | 🔴 **Asymmetric** |
+| *(10-Dec)* Partnerships turning into orders | **Airbus UAS teaming (36 months, exclusive); no order value** | 🕐 |
+| *(10-Dec)* Shareholder support for related-party deals | **Passed 4-Dec; 45.75% of institutional votes against** | 🔴 |
 
 **Verdict on management:** *Founders are credible technologists with a genuine 30-year record, and the quarter was good: 37.6% growth, Optics up 62%, a marquee BEL order, and an exclusive India licence on a well-timed counter-drone technology.* **But the rate of new-venture creation — 8 subsidiaries, 4+ JVs, quantum, hydrogen drones, OSAT, avionics, semiconductors, drones — is faster than what a ₹500cr revenue company can staff and fund cleanly. Multiple bets mean multiple execution risks.**
 > **And one item belongs squarely in the management assessment.** ***PARAS holds no earnings calls at all*** *— across 424 NSE filings the only transcript-type disclosure is from 7-Oct-2022 —* ***but it met analysts and institutions privately on 22-May, 3-Jun, 10-Jun, 18-Jun, 25-Jun and 4-Aug 2026.*** *Roughly monthly private access for institutions; no call, no results deck and no order-book disclosure for everyone else.* **The gap between what institutions know about this company and what a public shareholder can verify is the widest on this watchlist.**
@@ -500,6 +516,19 @@ FII **5.06% → 8.29%**, DII **1.24% → 3.04%**, public **40.52% → 35.46%**, 
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,524**.*
+
+| Scenario | Probability | Value per share | From ₹1,524 |
+|---|---|---|---|
+| Bear | 25% | ₹508 | **-67%** |
+| Base | 50% | ₹1,128 | **-26%** |
+| Bull | 25% | ₹2,083 | **+37%** |
+| **Weighted** | | | **-20%** |
+
+Values unchanged. The Airbus partnership is not in any scenario until a tender is won.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 Valuation.** **112x trailing, 14.2x book, on a 12.6% ROE**, up 95% in a year. **The base case loses money on 35% compound growth.**
@@ -567,6 +596,8 @@ FII **5.06% → 8.29%**, DII **1.24% → 3.04%**, public **40.52% → 35.46%**, 
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (18-Nov-2026 fold-in, filings only — no call):** results 29-Oct; postal-ballot notice and corrigendum 3-Nov (material RPT with Paras Anti-Drone Technologies); investor-meet notices 2 and 12-Nov; NSE shareholding master (Sep-2026); Screener consolidated 18-Nov-2026 (intraday).
 

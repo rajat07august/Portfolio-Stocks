@@ -145,6 +145,18 @@ Screener P/E 61.4x, ROCE 10.7%, ROE 9.3%; market cap ₹5,032cr; promoter 65.13%
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟢 Orders keep coming.** **30-Nov: two POs from an international power EPC for large-bore HRSG piping on two overseas projects, US$3.33m (~₹30cr)**, FOB deliveries July–August 2027. **3-Dec: DEE Fabricom (WOS) won its second-largest order — 15 wind towers (140 m hub) for a 155 MWAC Madhya Pradesh project, ~₹74cr ex-GST**, ex-works February–June 2027; LD 0.5%/week capped at 5%.
+
+**November update (8-Dec):** opening book ₹2,586.43cr + inflow ₹184.50cr − executed ₹97.11cr = **closing ₹2,673.82cr**. **FY27 inflow to date ₹1,511.55cr; executed (invoiced) ₹781.65cr.** No L1 orders noted for December. Malwa tariff ~₹5.437/kWh in FY27 (APTEL appeal pending); the power division bills at ₹7.47 under a High Court stay. Invoiced ≠ Ind AS revenue. Media: Equirus initiated 'Long', TP ₹630 (2-Dec).
+
+**Read:** inflow is on track — **76% of the ₹2,000cr FY27 guide with four months left**. Execution is not: **₹782cr invoiced in eight months against a ₹1,500cr revenue guide; November billed ₹97cr against the ~₹167cr a month the 25-Nov arithmetic required.** **Conviction: HELD at MEDIUM.** Stock ₹548 (9-Dec), +25% since 27-Nov.
+
+---
+
 ## 1. Business in Plain English
 
 DEE Development Engineers makes **the pipes that carry steam, oil and gas at pressures and temperatures that would destroy ordinary pipe** — and, more precisely, it makes the *bends, headers and fabricated spools* that connect them.
@@ -276,6 +288,8 @@ When a power plant, refinery or LNG terminal is built, someone has to take thous
 | *(25-Nov)* Interest falls after ₹224.5cr repayment | Q1FY27 | ₹17.2cr → **₹15.3cr**; ₹225cr repaid | ✅ |
 | *(25-Nov)* GE HRSG PO | Feb-2026 LOI | **Still no PO**; "within a month or two"; no execution in FY27 | 🔴 **Slipping** |
 | *(25-Nov)* Nuclear JV | Q1FY27 | "Advanced"; closure by FY27-end | 🕐 |
+| *(10-Dec)* FY27 order inflow ₹2,000cr | FY27 | **₹1,512cr by 30-Nov (76%)** | ✅ **On track** |
+| *(10-Dec)* H2 billing ~₹167cr a month (my arithmetic, 25-Nov) | Nov-26 → Mar-27 | **November ₹97cr invoiced** | 🔴 **Behind** |
 
 **Verdict on management.** **Bansal is direct to the point of exposure — he commits to numbers in language most CEOs avoid** (*"100% without any doubt"*, *"the bare minimum numbers which must be there"*, *"Plan is for that only, sir, to exceed that guidance"*). **That is admirable and it is also the thing to hold him to**, because Q1 sits 210bps below the margin commitment and needs a revenue run-rate the company has never achieved.
 
@@ -557,6 +571,19 @@ CFO Brham Yadav, on the ₹300cr: *"we have **293 crores net amount available** 
 
 **Weighted ≈ +13% over two years** *(0.50 × 16 + 0.25 × 65 − 0.25 × 45)*. *PAT from EBITDA less ~₹110cr of depreciation + interest net of other income and 25% tax — my construction.* **The miss lowered the conviction; it did not lower the earnings path much, because margin carried it.**
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 25-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹548**.*
+
+| Scenario | Probability | Value per share | From ₹548 |
+|---|---|---|---|
+| Bear | 25% | ₹280 | **-49%** |
+| Base | 50% | ₹595 | **+9%** |
+| Bull | 25% | ₹850 | **+55%** |
+| **Weighted** | | | **+6%** |
+
+Values unchanged. At ₹548 the price is a little below the base case.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — Non-core power / PPA segment losses persist.**
@@ -587,6 +614,8 @@ CFO Brham Yadav, on the ₹300cr: *"we have **293 crores net amount available** 
 > **🔄 REFRAMED — the live margin variable is job-work mix, not steel price.** **~30% of the order book is job work**, carrying no material cost but a different margin structure. Management: *"the material cost for power sector jobs is higher compared to your oil and gas… However, the conversion cost remains much lower in case of power sector jobs."* **🆕 And Thailand compounds it — *"from this Thailand facility, we just do the job work part and not material plus the job work"*, with gross margin *"falling slightly"* on mix.** **As the book tilts toward power and Thailand, gross margin falls while EBITDA margin can still rise — which is exactly what Q1FY27 did. Do not read the gross line without the mix.**
 
 **🔴 Risk 9 — The FY27 guidance requires three consecutive record quarters.** ₹1,500cr less Q1's ₹294.5cr leaves **₹1,205cr over three quarters — ~₹402cr each, against a best-ever ₹361.6cr.** **🆕 Management has hardened the language rather than softened it:** *"the Rs. 1,500 crores which we are saying is the **bare minimum** numbers which must be there on our top-line"*, and asked whether it could be exceeded, *"**Plan is for that only, sir, to exceed that guidance.**"* Bansal also notes *"Q1 is the weakest quarter"*, which is true and supported by history. **But the arithmetic is demanding and Q1 does not yet evidence it.**
+
+> ⚠️ **ACCUMULATING (10-Dec-2026):** November invoiced ₹97cr; FY27 to date ₹782cr against ₹1,500cr guided — December onward must average ~₹180cr a month *(my arithmetic)*.
 
 > ⚠️ **ACCUMULATING (25-Nov-2026):** ₹1,500cr now needs ~₹913cr in H2 — about ₹167cr a month from November against ~₹80cr in October. Management: *"we are sure"*.
 
@@ -647,6 +676,8 @@ CFO Brham Yadav, on the ₹300cr: *"we have **293 crores net amount available** 
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (25-Nov-2026 refresh):** results + deck 14-Nov; **official transcript of the 18-Nov call, filed 20-Nov, read in full** (cover letter mis-dated to the Q1 call); StockScans call summary checked against it (three mismatches noted in §4).
 

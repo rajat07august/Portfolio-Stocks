@@ -108,6 +108,18 @@ Swept **BSE** (543920 — CFF is not NSE-listed): zero announcements.
 </details>
 <!-- FACTORS:END -->
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🔴 The order book shrank while the price ran.** The Q2/H1 investor deck (30-Nov) gives **₹493.01cr of executable orders at 30-Sep-2026**, against **₹551cr at 3-Jul** — down 10.5% in a quarter in which ~₹118cr was billed, so Q2 inflow was roughly ₹60cr *(my arithmetic)*. Over the same fortnight the stock went **₹977 → ₹1,403 (+44%)**, to within 3% of its 52-week high, at ~75x trailing earnings. **BSE asked for an explanation (4-Dec); the CFO replied that there is no pending price-sensitive information and the move is "purely market driven" (5-Dec).**
+
+**The cash half is good.** First Ind AS results: H1 revenue **₹123.28cr (+18.4%)**, EBITDA incl. other income ₹39.61cr, PAT **₹26.15cr (+39.1%)**; **operating cash +₹50.59cr**; cash ₹87.98cr (₹43.55cr in March). Q1 revenue was ₹5.22cr and Q2 ₹118.06cr — this business bills in lumps. *Correction: the 18-Nov fold-in labelled Screener's 118 / 30 as H1; those are Q2. H1 is 123.28 / 26.15.*
+
+**Read:** cash conversion — the profile's central worry — improved for one half; forward visibility — the bull case's support — fell. **Conviction: HELD at MEDIUM-LOW.** The 18-Nov "upgrade candidate" note needs a second good cash half *and* an order book that grows again.
+
+---
+
 ## 1. Business in Plain English
 
 CFF makes the **plumbing and sensory equipment inside Indian Navy submarines and warships** — the valves, pumps, fluid-control and platform systems that let a submarine dive, surface, trim and stay silent, plus, increasingly, **sonar**.
@@ -212,6 +224,8 @@ The company was incorporated on 16-Feb-2012 as **Flash Forge Fluid Control Pvt L
 | FPO objects: ₹72.60cr working capital, ₹8.33cr GCP | Prospectus (Jul-2025) | **Fully utilised by Mar-2026**, no deviation (Reg 32 statement) | ✅ — and the speed is the point (§4) |
 | "Order book ~3x revenue" | FY26 AR | 2.64x | 🟡 rounded up |
 | LFVDS: "twelve units are progressing" | FY26 AR | Deliveries not separately disclosed | 🕐 |
+| *(10-Dec)* Order book growing with execution | Q2 deck (30-Nov) | **₹493cr at 30-Sep vs ₹551cr at 3-Jul** | 🔴 **Down 10.5%** |
+| *(10-Dec)* Cash follows profit | H1FY27 | **Operating cash +₹50.6cr** (deck) | ✅ **First good half** |
 
 ### One-line verdict on management
 
@@ -419,6 +433,19 @@ The company was incorporated on 16-Feb-2012 as **Flash Forge Fluid Control Pvt L
 
 ---
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,403**. **Probabilities changed this refresh** (see the note).*
+
+| Scenario | Probability | Value per share | From ₹1,403 |
+|---|---|---|---|
+| Bear | 25% | ₹537 | **-62%** |
+| Base | 50% | ₹1,373 | **-2%** |
+| Bull | 25% | ₹2,145 | **+53%** |
+| **Weighted** | | | **-3%** |
+
+**Note:** probabilities moved 5 points from Base to Bear (20/55/25 → 25/50/25) because the order book fell; values unchanged. At ₹1,403 the price already sits above the base case.
+
 ## 7. What Could Prove Us Wrong
 
 **1. 🔴 The cash never arrives.** Four consecutive years of negative CFO totalling −₹65cr on ₹90cr of PAT; working-capital days 140 → 319. **If the model cannot fund itself at ₹200cr of revenue, it will not at ₹400cr** — and the gap will be filled by dilution.
@@ -444,6 +471,8 @@ The company was incorporated on 16-Feb-2012 as **Flash Forge Fluid Control Pvt L
 **9. 🟡 Governance maturity.** Until two days ago, corporate-governance regulations did not apply; the audit fee is ₹3 lakh; the CFO came from the promoter group company. **Main-board compliance is untested.**
 
 **10. 🟡 Liquidity.** BSE-only, 5,120 shareholders, 0.67% institutional, a 2.5x move in a year. Exit in a downturn will be harder than the chart suggests.
+
+> ⚠️ **MATERIALIZED as volatility (10-Dec-2026):** +44% in two weeks with no filing, a BSE price-movement query, and the order book falling at the same time.
 
 **11. 🟡 Unhedged euro exposure** on imported components (₹13.7cr payables at March 2026).
 
@@ -479,6 +508,8 @@ The company was incorporated on 16-Feb-2012 as **Flash Forge Fluid Control Pvt L
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 H1FY27 (18-Nov-2026 fold-in, filings only — BSE leg via Chrome):** results and statements 13-Nov (**cash-flow page rendered and read**); TKMS JV board outcome and press release 6–7 Nov; newspaper extract 15-Nov; Screener 18-Nov-2026 (intraday).
 

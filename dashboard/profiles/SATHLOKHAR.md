@@ -135,6 +135,16 @@ Market cap ₹1,073cr; ROCE 36.3%, ROE 30.3%; promoter 58.27% (after the Dec-202
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟢 The PEB factory is running.** **27-Nov: all approvals received; the new pre-engineered-building factory begins commercial operations from 27-Nov-2026** (trial production since 30-Aug). *(The 24-Nov ReNew ₹158cr order, the ₹1,372cr FY27 confirmed book — ₹501.51cr billed by Q2 — the ~₹26,285cr of bids and the 10.09-acre SIPCOT lease for a 1,200 MT shop were logged on 25-Nov.)*
+
+**Read:** owned PEB capacity is now in place, so PEB margin can start to show in H2. Working capital and funding remain the risks. **Conviction: HELD at MEDIUM-HIGH.** Stock ₹325 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 When a pharma company wants a new factory, a warehouse operator needs a distribution centre, or a data-centre developer wants a full campus built, they need an **integrated EPC contractor** that can do everything in-house — architecture, civil works, **Pre-Engineered Buildings (PEB)**, mechanical/electrical/plumbing, solar and interior fit-outs.
@@ -265,6 +275,7 @@ When a pharma company wants a new factory, a warehouse operator needs a distribu
 | *(4-Nov)* Order inflow | FY27 | **H1 inflow ₹624.7cr** (Q2 ₹352.7cr); order book ₹1,139cr at 30-Sep; bid pipeline ₹23,505cr | ✅ |
 | *(4-Nov)* Cash conversion | repeated | **H1 operating cash flow −₹102.1cr** on PBT ₹67.7cr; *"other current assets"* +₹117cr; management blames 3–4 weeks of bill certification by clients' PMCs | 🔴 **Not improving** |
 | *(4-Nov)* Equity raise | Q2 call | *"At this juncture, we do not have such plans"* — NCDs and bank lines considered instead | 🕐 |
+| *(10-Dec)* PEB factory in commercial operation | Q2/Q3 FY27 | **Commercial operations from 27-Nov-2026** | ✅ |
 
 **Verdict on management:** *Operationally exceptional and, on most axes, unusually open for an NSE-SME name — explicit written revenue guidance, a named order book updated within weeks, prompt and detailed disclosure of a personal legal matter that reflected badly on the promoter, and a call that drew substantive institutional questioning.* **Two things stand against that.** *The single most important working-capital number in the company — the current unbilled-revenue balance — was asked for on the call and deferred to email, from an airport. And the concentration of all four senior roles in one person now has a live legal proceeding attached to it. **Back the operator; watch the cash and the courtroom.***
 
@@ -540,6 +551,19 @@ Total income **₹206.19cr (+67.76%)**, EBITDA **₹31.35cr (+131.4%)** at **15.
 
 **Conviction: HELD at MEDIUM-HIGH.** The operating case is intact and the price has fallen. **What would change it:** **H2 operating cash flow negative again** (it would make the cash cycle structural, not seasonal) — I add that as a **downgrade trigger to MEDIUM**; and the NCLAT outcome, which remains the binary.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 4-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹325**.*
+
+| Scenario | Probability | Value per share | From ₹325 |
+|---|---|---|---|
+| Bear | 30% | ₹163 | **-50%** |
+| Base | 45% | ₹495 | **+52%** |
+| Bull | 25% | ₹1,023 | **+215%** |
+| **Weighted** | | | **+62%** |
+
+Values unchanged.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The promoter's legal status, at a company where one person holds all four senior roles.** NCLT admitted personal insolvency 9-Jun-2026; **NCLAT stayed it 8-Jul-2026; the appeal is undecided.** *No judgement is offered on Mr. Thiyagu's conduct — a twelve-year-old third-party guarantee contested on limitation is a long way from a finding.* **But the order is stayed, not vacated, and commencement carries director-disqualification consequences. Watch:** the next NCLAT hearing date and outcome, **and whether the company discloses a succession or delegation arrangement.**
@@ -562,6 +586,8 @@ Total income **₹206.19cr (+67.76%)**, EBITDA **₹31.35cr (+131.4%)** at **15.
 
 **Risk 6 — 🟡 PEB margin is not yet in the P&L.** **No owned capacity today**; production outsourced under job-work. Inauguration 30-Aug-2026, commercial production realistically **Nov–Dec 2026**, benefit *"1%-plus or 1.5%."* **Third-party PEB revenue should not be modelled at all.**
 
+> 🕐 **10-Dec-2026:** the factory is now running (27-Nov); H2 is the first chance to see PEB margin.
+
 **Risk 7 — 🟡 Bid conversion below the 10-12% historical rate.** Management now uses a *"conservative 10%"*.
 
 **Risk 8 — 🟡 Extreme SME illiquidity** — ~5,583 shareholders, negligible FII participation. **Severe exit risk on any position of size.**
@@ -575,6 +601,8 @@ Total income **₹206.19cr (+67.76%)**, EBITDA **₹31.35cr (+131.4%)** at **15.
 **Risk 12 — ⚪ Small size limits pricing power** in competitive tendering.
 
 **Risk 13 — ⚪ PEB facility commissioning slips** past the 60-working-day window.
+
+> ✅ **RESOLVED (10-Dec-2026):** commercial operations began 27-Nov.
 
 > ✅ **RESOLVED (Q2FY27):** PEB facility inaugurated; commercial ramp still to show in the P&L.
 
@@ -623,6 +651,8 @@ Total income **₹206.19cr (+67.76%)**, EBITDA **₹31.35cr (+131.4%)** at **15.
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (4-Nov-2026 refresh):** results, press release and deck 30-Oct (cash-flow page 8 rendered); **official Q2 transcript filed 2-Nov, read**; CARE monitoring report and Reg 32 statement 30-Oct; H1 performance update 2-Nov.
 

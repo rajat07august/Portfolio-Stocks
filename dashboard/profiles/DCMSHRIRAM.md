@@ -144,6 +144,16 @@ No company filing explains the fall. Reported P/E 11.3x on TTM; on the profile's
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟢 Calcium chloride fully on line.** **8-Dec: the second 133 TPD line of the calcium-chloride plant at Jhagadia (Bharuch) was commissioned** (line one on 30-Sep), using hydrochloric acid made from chlorine — a chlorine sink that helps chlor-alkali balancing. **26-Nov postal ballot: Salil Vishwanath proposed as LIC's non-executive nominee director.**
+
+**🔴 Factor read — caustic has collapsed:** caustic soda lye **−43.6% over three months to 10-Dec (−15.8% in the month; 44% below its high)**, flakes +2.2%; PVC flat. That is the chlor-alkali price leg weakening sharply into Q3 — the ECU risk below. **Conviction: HELD at MEDIUM (Under Watch).** Stock ₹890 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 DCM Shriram is a **diversified Indian industrial group** running six substantially unrelated businesses out of one listed entity: **chlor-alkali and vinyl chemicals**, **sugar and ethanol**, **fertiliser**, **agri-inputs and hybrid seeds**, **UPVC windows and doors**, and a small cement and fuel-retail tail.
@@ -294,6 +304,7 @@ The 30-second snapshot:
 | **Demerger application "in this financial year"** | FY27 | Q2 call: *"now we are in a pretty advanced stage. So, we hope to, you know, get it to the Board very soon."* **Not yet at the Board** | 🕐 **Still live** |
 | **ECU (the 1-Aug open question)** | Q2FY27 | **₹32,774/MT, +5.7% YoY, −8% QoQ** (deck; series now includes flakes). The feared ~16% fall did not happen | ✅ **Above ₹30,000** |
 | **Bioseed** | FY27 | **Q2 PBDIT −₹41cr vs −₹7cr** — El Niño, doubtful-debt provisions, Philippine seed discards | 🔴 **As the base case assumed** |
+| *(10-Dec)* Calcium chloride plant | Q2–Q3 FY27 | **Line 1 30-Sep; line 2 8-Dec (2 × 133 TPD)** | ✅ |
 
 **Verdict on management.**
 
@@ -771,6 +782,19 @@ The 16-Jul refresh set watch item #1 as *"Q1FY27 tax rate normalization — must
 
 **Conviction: HELD at MEDIUM (Under Watch).** The triggers did not fire and the balance sheet is better than guided. **What keeps it from MH is the chemicals margin**: the segment that carried the thesis earned 11.7% in Q2. **Triggers unchanged.** *Next test: Q3FY27 Chemicals margin, and whether the demerger reaches the Board.*
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 4-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹890**.*
+
+| Scenario | Probability | Value per share | From ₹890 |
+|---|---|---|---|
+| Bear | 20% | ₹625 | **-30%** |
+| Base | 55% | ₹981 | **+10%** |
+| Bull | 25% | ₹1,552 | **+74%** |
+| **Weighted** | | | **+18%** |
+
+Values unchanged.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The reported earnings are not the earnings.** Two consecutive quarters of prior-period tax credits — **−46% then −152%** — put ~₹600cr into a TTM P&L. **Any screen, any broker note, any decision anchored on 12.3x is anchored on fiction.** *The distortion persists until Q4FY27.*
@@ -778,6 +802,8 @@ The 16-Jul refresh set watch item #1 as *"Q1FY27 tax rate normalization — must
 > ⚠️ **ACCUMULATING (4-Nov-2026):** H1 reported PAT ₹799cr includes ₹474.3cr of tax adjustment and ₹79.4cr of exceptional gains; normal PAT ₹253cr. Reported P/E 10.7x.
 
 **Risk 2 — 🔴 ECU down ~16% since the quarter closed.** Q1 average **₹35,761/MT** against *"just below INR30,000"* now, for the segment that delivered +33% revenue and carried the quarter. **Disclosed nowhere in writing.** *⭐ The swing factor for Q2FY27.*
+
+> ⚠️ **ACCUMULATING (10-Dec-2026):** Tijori caustic lye −43.6% over three months to 10-Dec (44% below its high); flakes +2.2%. Q3 ECU is the test.
 
 > ✅ **RESOLVED (4-Nov-2026), mostly:** Q2 ECU ₹32,774, **−8% QoQ, +5.7% YoY** — caustic fell, chlorine rose (call). The 16% figure compared two different series (§5.5(d)).
 
@@ -796,6 +822,8 @@ The 16-Jul refresh set watch item #1 as *"Q1FY27 tax rate normalization — must
 > ⚠️ **MATERIALIZED (4-Nov-2026), and worse than written:** revenue +47% but **PBDIT −38%, margin 27.9% → 11.7%** (−12% even ex last year's ₹76cr incentive). *This is now the swing factor for the thesis.*
 
 **Risk 8 — 🟡 Execution density in Q2FY27.** Four commissionings land in one quarter — Fenesta extrusion, 68 MW Kota RE, AlCl₃ and CaCl₂ — with a salt-works acquisition in Q3 behind them. **Two are already in pre-commissioning trials, but slippage in any of them defers the chlorine economics.** ⚠️ *Update 1-Sep-2026: the Fenesta extrusion main plant is commissioned (surface-finish still pending) — one of four done; 68 MW Kota RE, AlCl₃ and CaCl₂ remain.*
+
+> ✅ **10-Dec-2026:** both calcium-chloride lines commissioned (30-Sep, 8-Dec).
 
 > ✅ **TRACKING WELL (4-Nov-2026):** Kota 68 MW fully commissioned, Fenesta extrusion phase I and aluminium chloride live; calcium chloride partly commissioned.
 
@@ -872,6 +900,8 @@ The 16-Jul refresh set watch item #1 as *"Q1FY27 tax rate normalization — must
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 **✅ Concall gate: CLOSED and verified.**
 - **🆕 Q2FY27 (call 28-Oct-2026)** — official transcript filed 3-Nov-2026 and read for the 4-Nov refresh; results, press release and deck of 26-Oct (deck slide 17 rendered for the ECU series); Board outcome of 26-Oct (capex, JV, dividend); ICRA letter 30-Oct; Reg 30 commissioning notice 29-Oct.

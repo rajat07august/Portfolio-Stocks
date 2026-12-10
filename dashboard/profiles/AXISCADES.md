@@ -120,6 +120,16 @@ Screener P/E 235x, ROCE 3.6%, ROE 4.1%; market cap ₹7,704cr; 52-week range ₹
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟡 The Akkodis sale slips to next March.** **27-Nov: AXISCADES, Akkodis Group AG and Akkodis India agreed to extend the long-stop date for the sale of the aerospace engineering-services business (the company, its German and French branches, Cades Studec, AXISCADES GmbH, UK, Canada and Inc) to 31-Mar-2027**, to allow the conditions precedent to be met (MFAs of 12-Jun-2026). **30-Nov: Ulosia Holding AG (WOS) incorporated "Akkodis AXISCADES Aerospace Engineering" in France**; a UK entity followed on 23-Nov.
+
+**Read:** the sale is alive but slower — the cash and the reshaped business are now a FY27-end event at the earliest. **Conviction: HELD at MEDIUM-LOW.** Stock ₹1,886 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 **AXISCADES is in the middle of turning itself into a different company, and the accounts currently contain both of them.**
@@ -278,6 +288,7 @@ Screener P/E 235x, ROCE 3.6%, ROE 4.1%; market cap ₹7,704cr; 52-week range ₹
 | *(25-Nov)* Cloud Wave by 30-Sep | 28-Aug | **Consolidated from 10-Sep** | ✅ |
 | *(25-Nov)* Proceeds reconciled | Q1FY27 (four figures) | **Bridge given: ₹2,275 gross / ₹1,686 guaranteed / ₹1,395 post-tax, dated** | ✅ **Reconciled** |
 | *(25-Nov)* Q2 "first normal quarter" | — | **Continuing PAT −₹48.1cr; Q3 now named the first normal quarter** | 🔴 **Pushed to Q3** |
+| *(10-Dec)* Akkodis transfer completion | original long-stop | **Extended to 31-Mar-2027 for CPs (27-Nov)** | 🔴 **Slipping** |
 
 **Verdict on management.** ***Credit where it is due, and it is substantial: this team said it would sell the services business and it sold it; said it would do so without dilution and has; said an aerospace acquisition would close this quarter and announced one fifteen days later; and has rebuilt the board with genuine aerospace and defence weight.*** **Execution on transactions has been good.**
 
@@ -595,9 +606,24 @@ Screener P/E 235x, ROCE 3.6%, ROE 4.1%; market cap ₹7,704cr; 52-week range ₹
 
 **Weighted ≈ −2% over two years** *(0.50 × −8 + 0.25 × 67 − 0.25 × 60)*. **Wide by construction: every outcome rests on transactions and a defence multiple, and the promoter has just sold a seventh of the company at ₹1,824.**
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 25-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,886**.*
+
+| Scenario | Probability | Value per share | From ₹1,886 |
+|---|---|---|---|
+| Bear | 25% | ₹748 | **-60%** |
+| Base | 50% | ₹1,717 | **-9%** |
+| Bull | 25% | ₹3,107 | **+65%** |
+| **Weighted** | | | **-3%** |
+
+Values unchanged.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 Transaction execution, and there are six live transactions at once.** **Two divestment phases, at least two acquisitions (one unannounced), three facility builds, and one unit exit — all inside four quarters.** *Any single slip is survivable; the correlation between them is the risk, because they share management bandwidth and the same cash pool.*
+
+> ⚠️ **ACCUMULATING (10-Dec-2026):** the Akkodis long-stop moved to 31-Mar-2027.
 
 > ⚠️ **PARTLY MATERIALIZED (25-Nov-2026):** Phase 1 closed a month late (30-Sep); Phase 2 slipped from 30-Nov to February; four more acquisitions 'could slip by one quarter or two'.
 > **⚠️ UPDATE 19-Sep-2026** — Cloud Wave closed early (10-Sep). **Phase 1 of the divestment has not been reported complete, 18 days after the 31-Aug target.** The acquisition was financed with 12.5% NCDs rather than divestment cash.
@@ -685,6 +711,8 @@ Screener P/E 235x, ROCE 3.6%, ROE 4.1%; market cap ₹7,704cr; 52-week range ₹
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (25-Nov-2026 refresh):** results + deck 13-Nov; **official transcript of the 16-Nov webinar, filed 20-Nov, read in full**; **NSE shareholding master (Sep-2026: promoter 44.82%)**; SEBI PIT and SAST disclosures for 30-Jun and 28–29-Sep (via StockScans); Jupiter Capital Reg 31 filing 23-Nov; subsidiary incorporation 24-Nov; StockScans call summary checked against the transcript (four mismatches noted in §4). **Correction: the 10-Nov and 18-Nov sweeps did not catch the September promoter sale.**
 

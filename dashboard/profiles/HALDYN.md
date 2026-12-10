@@ -109,6 +109,18 @@ Two AGM-related filings only. Price ₹142 → ₹143; Screener P/E 24.7x, ROCE 
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟢 The luxury-flacon JV is now 100% Haldyn.** **25-Nov: Board approved and signed an SPA to buy Heinz-Glas International's 43.20% of Haldyn Heinz Fine Glass (HHFG; high-end perfume and beauty flacons) — 79,37,500 shares at ₹56.88, ₹45.15cr cash. Completed 28-Nov.** HHFG turnover: FY26 ₹177.15cr, FY25 ₹152.94cr, FY24 ₹143.58cr. Implied value of 100% ~₹104.5cr — ~0.6x sales *(my arithmetic)*. Rationale (company): control, capacity utilisation across both plants, synergies.
+
+**🟢 A captive gas line.** **3-Dec: PNGRB accepted the proposal for a dedicated natural-gas pipeline from ONGC's Padra #136 well to the Gavasad plant**, provisional capacity up to 25,000 SCMD, for self-consumption of gas Haldyn has secured from ONGC. No timeline; gas price not disclosed.
+
+**Read:** a cheap buyout of the minority in a profitable premium business, and a fuel-cost lever for a furnace business — **the two things that set this company's margin (energy) and its quality (premium mix) both moved the right way.** All four downgrade triggers were clear at Q2. **Conviction: HELD at MEDIUM.** Stock ₹159 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 **Haldyn Glass makes the bottle, not what goes in it.**
@@ -240,6 +252,8 @@ It is a **container-glass manufacturer** — it melts sand, soda ash and cullet 
 | **Hold an earnings call** | — | **Never. Zero concall/analyst/presentation filings in all of 2026** | 🔴 **Structural** |
 | **BSE price-movement clarification** | sought 30-Apr-2026 | **Answered next day, 1-May: *"the movement in Company's share price is purely due to market conditions… the Company neither has any control nor has any knowledge of reasons"*** | 🟢 **Routine volatility query, answered promptly. Not a governance issue** |
 | **New labour code** | FY26 | **₹1.83cr exceptional charge taken** | 🟢 Provided for |
+| *(10-Dec)* Full ownership of the premium JV | — | **43.2% bought from Heinz-Glas for ₹45.15cr; 100% from 28-Nov** | ✅ |
+| *(10-Dec)* Energy cost control | — | **PNGRB nod for a captive ONGC gas pipeline (3-Dec); no timeline** | 🕐 |
 
 **Verdict on management.** ***On execution the record is good and is getting better: they built a large furnace expansion, spent two hard years filling it, and have now turned it into 21% revenue growth, 102% cash conversion, a halved working-capital cycle, falling debt and a 90% jump in quarterly profit.*** **They are investing in the right places — oxyfuel firing to cut the largest variable cost, captive renewable power at both parent and associate level, and a genuine product extension into coloured beer bottles.** **And the promoter has bought stock in five consecutive quarters.**
 
@@ -441,11 +455,26 @@ From the FY26 Directors' Report and MD&A — *the closest thing to management co
 **🟢 Upgrade to MEDIUM-HIGH on:** **two more quarters at 16%+ operating margin, borrowings below ₹80cr, and ROE through 14%** — ***or, more cheaply, simply a price back toward ₹110–115, where the base case works without needing the de-rate to be gentle.***
 
 ---
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 18-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹159**.*
+
+| Scenario | Probability | Value per share | From ₹159 |
+|---|---|---|---|
+| Bear | 20% | ₹71 | **-55%** |
+| Base | 55% | ₹172 | **+8%** |
+| Bull | 25% | ₹307 | **+93%** |
+| **Weighted** | | | **+17%** |
+
+Values unchanged; the HHFG buyout is not yet in the scenarios (my inference: modestly positive for the base case).
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 The multiple against the peer.** **24.9x versus AGI Greenpac's 13.2x, on an 11.4% ROE against 15.8%.** *A convergence to 16x on unchanged FY26 earnings is **₹400cr, −48%, with nothing going wrong operationally.***
 
 **Risk 2 — 🔴 Energy and soda ash set the margin, and neither is controllable.** *Glass melting is one of the most energy-intensive processes in manufacturing. **The oxyfuel system and the captive renewable stake are the mitigations, and both are small and early.***
+
+> 🟢 **10-Dec-2026:** PNGRB accepted a dedicated pipeline from an ONGC well (up to 25,000 SCMD). Partial control of the energy half, once built; price not disclosed.
 
 **Risk 3 — 🔴 Interest still consumes a third of profit.** **₹14cr against ₹25cr of PAT, on ₹116cr of borrowings.** *Deleveraging is the biggest earnings lever left — but it also means the equity is more cyclical than the operating business.*
 
@@ -455,6 +484,8 @@ From the FY26 Directors' Report and MD&A — *the closest thing to management co
 **⚠️ STRUCTURAL — this does not improve with time.**
 
 **Risk 6 — 🟡 A quarter of consolidated profit comes from an entity that reports no revenue here.** **HHFGPL, 56.80%-owned, equity-accounted on a disclosed substantive-rights argument.** *The treatment is legitimate. But if the JV partner relationship changes, both the accounting and the profit contribution change with it — and the shareholders' agreement that governs it is not public.*
+
+> ✅ **RESOLVED in structure (10-Dec-2026):** HHFG became a wholly owned subsidiary on 28-Nov (₹45.15cr for Heinz-Glas's 43.2%). Its accounting treatment from Q3 should be checked against the next results *(my inference: the minority share of its profit now accrues to Haldyn)*.
 
 **Risk 7 — 🟡 Other income at ₹13cr against ₹63cr of operating profit.** *A fifth of pre-tax profit, and the filings do not say what it is. In FY24 it was half.*
 
@@ -499,6 +530,8 @@ From the FY26 Directors' Report and MD&A — *the closest thing to management co
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (18-Nov-2026 fold-in, filings only):** results 5-Nov (BSE 515147; balance sheet and cash flow rendered at the 10-Nov sweep); Screener consolidated 18-Nov-2026 (intraday).
 

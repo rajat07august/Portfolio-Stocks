@@ -162,6 +162,16 @@ Screener P/E 27.6x (was 22.6x); ROCE 14.8%, ROE 11.0%; DII holding fell to 3.15%
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟢 November sales +34%.** **1-Dec monthly update: net turnover ₹586.37cr vs ₹438.13cr (+33.8%); gross ₹683.63cr (+35.4%). Value +34% on volume +10%.** Exports +88% in value (+11% volume), aluminium +55% (+15%), CVs +35% (+24%), 2/3-wheelers +50% (+22%), PV steel +18% (+6%), tractors −20%. Management expects December to be an all-time-high month on record export dispatches.
+
+**Read:** the value-over-volume shift the thesis counts on keeps showing up. **The stock fell 12% since 27-Nov (₹489 → ₹432) with no filing behind it** — which improves the re-priced return below. **Conviction: HELD at HIGH (Under Watch — valuation).**
+
+---
+
 ## 1. Business in Plain English
 
 Every vehicle on an Indian road rolls on four wheels that somebody had to stamp, weld, machine and paint. **SSWL makes those wheels** — roughly **207 lakh steel and 50 lakh aluminium wheels of installed capacity** — and sells to essentially every OEM in the country: passenger cars, trucks, tractors, two- and three-wheelers, off-the-road equipment.
@@ -296,6 +306,7 @@ The useful analogy is a **tyre-maker's quieter twin**. Tyres are a consumer bran
 | *(5-Nov)* Bhuj: knuckles commercial Q4FY27, alloy wheels *"early April"* | Q2FY27 | 🕐 **Unchanged in substance** — trial Q4FY27 has become commercial Q4FY27 for knuckles | 🕐 |
 | *(5-Nov)* EBITDA/wheel ₹404 *"should be sustainable"*; ₹450–500 *"why not"*, eventually | Q2FY27 | Testable from Q3. October was a record month | 🕐 **New, and a much bigger claim than ₹310** |
 | *(5-Nov)* Greenfield ROCE above 24% | Q2FY27 | An analyst's arithmetic gave 12–13%; the MD rejected it without giving numbers. The 24% itself is H1 annualised (deck); FY26 was 16% | 🕐 **Asserted, not shown** |
+| *(10-Dec)* Value growth ahead of volume | Nov-26 | **Turnover +34% on volume +10%; exports +88%** | ✅ |
 
 **Verdict on management:** *The most credible operator in this watchlist's auto-components cohort. They set a specific, checkable per-unit number and beat it, the margin gain came from a pass-through they flagged two years in advance rather than a commodity windfall, and they quantify their own failures — the ₹80cr of manpower-related lost sales was volunteered, not extracted. Three reservations: the one real miss (2025 export guidance) was on the variable they control least; the monthly releases are written in marketing language; and **the Deputy MD's operations bandwidth has not been visibly replaced** heading into the largest capex year in company history.*
 
@@ -654,6 +665,19 @@ Wheels India is independently managed, with an end-market mix (Q4FY26: CV 22%, c
 
 **Conviction: HELD at HIGH, now Under Watch on valuation.** No operating test has failed, and the largest stated risk turned out to be a misreading of mine. **But conviction here reflects business confidence, and the return on offer has shrunk to single digits a year** at 28.5x trailing. **Would cut it:** EBITDA/wheel below ₹350 for a full quarter with volumes holding, H2 CFO below 50% of EBITDA, or borrowings above ₹1,300cr by Mar-27. **Would lift the watch:** FY27 CFO above 60% of EBITDA with ₹400+ per wheel held through Q4.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 5-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹432**.*
+
+| Scenario | Probability | Value per share | From ₹432 |
+|---|---|---|---|
+| Bear | 25% | ₹229 | **-47%** |
+| Base | 50% | ₹583 | **+35%** |
+| Bull | 25% | ₹915 | **+112%** |
+| **Weighted** | | | **+34%** |
+
+Values unchanged; the 12% price fall lifts the weighted return — relevant to the Under Watch item, which is valuation.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🟡 Customer concentration is undisclosed.** **⤴ CORRECTED 5-Nov-2026** *(was: 🔴 Hyundai is 74% of business, "the largest single risk here" — a misread of the deck; see 5.5(d))*. SSWL supplies **73% of Hyundai's alloy-wheel buying**, 64% of Mahindra's and 57% of Kia's. That is depth at each customer, and a lost platform at any of them would still hurt, but **no filing read gives revenue by customer**. **Watch:** Hyundai's launch pipeline, any supplier-consolidation commentary, and the annual report's customer-concentration note if one exists.
@@ -676,6 +700,8 @@ Wheels India is independently managed, with an end-market mix (Q4FY26: CV 22%, c
 **Risk 5 — 🟡 Aluminium penetration stalls.** The single biggest thread. If PV alloy mix stalls near **45% against projections of 65–70% by 2030**, the premium mix engine slows materially.
 
 **Risk 6 — 🟡 Export recovery is two months old** and against a weak base, with Q1FY27 exports (₹127cr) annualising **below** the ~₹600cr FY27 guide. **Watch:** whether Q2FY27 exports hold *sequentially*, not just YoY.
+
+> ✅ **TRACKING WELL (10-Dec-2026):** November exports +88% in value; December guided as a record export month.
 
 > ✅ **TRACKING WELL (5-Nov-2026):** Q2 ₹187cr, sequentially up from ₹127cr; October exports +179% by value (monthly update).
 
@@ -742,6 +768,8 @@ Wheels India is independently managed, with an end-market mix (Q4FY26: CV 22%, c
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (5-Nov-2026 rewrite):** official transcript of the 26-Oct call (filed 30-Oct, read); Q2FY27 deck (p.24 rendered for the share-of-business correction; `Fetched Concalls/SSWL/SSWL_PPT_2026-10.pdf`); results; October update (2-Nov); Q1FY27 deck p.17 re-read; ValuePickr topic 3891; Screener 5-Nov-2026.
 

@@ -129,6 +129,16 @@ Screener P/E 19.2x, ROCE 20.5%, ROE 15.3%; market cap ₹15,718cr; 52-week range
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟢 The mining blocker is cleared.** **4-Dec (revised letter): the Collector (Mining), Kanker, approved dumping of overburden and mine refuse at the Ari Dongri iron-ore mine (letter of 3-Dec)**, after the 19-Nov forest permission to fell trees on 60.84 ha. The company: this *"will facilitate the restoration of normal mining operations"* and captive ore availability.
+
+**Read:** this was the blocker behind the captive-ore shortfall that drove the 25-Nov cut to M (FY27 mining guidance had been cut 3.4 → 2.5 MnT). It shows from Q4 at the earliest; **M stands until volumes do.** Factor read: iron ore −5.9% over three months, which also cheapens the market ore bought meanwhile. **Conviction: HELD at MEDIUM.** Stock ₹214 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 Godawari Power & Ispat is a **fully vertically-integrated iron and steel maker in Chhattisgarh** — it mines its own iron ore, makes pellets from that ore, converts pellets to sponge iron, sponge to billets, and billets to structural rolled products (rebars, TMT bars, angles) — plus captive power and ferroalloys alongside. Where most Indian steel makers buy inputs and add value at one stage, **GPIL owns the entire chain from the mine face to the finished bar.**
@@ -277,6 +287,7 @@ All three Whole-Time Director re-appointments were approved at the **7-Aug-2026 
 | *(25-Nov)* Beneficiation plant Q3FY27 | ongoing | **Still "targeted for Q3FY27"** | 🕐 |
 | *(25-Nov)* 100 MW solar Sep-2026 | Q1FY27 deck | **Delayed to Dec-2026** | 🔴 **Late** |
 | *(25-Nov)* BESS margin | AR: 12–13% | **"5%-7% only"** — AR figure unexplained | 🔴 **Revised down** |
+| *(10-Dec)* Ari Dongri permissions | promised for September | **Tree felling 19-Nov; dumping approval 3-Dec** | ✅ **Late** |
 
 **Verdict on management.**
 
@@ -672,9 +683,24 @@ CMP **₹229** · Mcap **₹15,419cr** · **P/E 18.8x** · **P/B 2.65x** (book �
 
 **Weighted 2-year return ≈ −9%** *(0.50 × −7 + 0.20 × 56 − 0.30 × 55)*. **At 18x trailing earnings the stock already prices the FY28 recovery that has now been pushed back twice.** Upside needs the ramp to happen on the new dates; the permission arriving is necessary, not sufficient.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 25-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹214**.*
+
+| Scenario | Probability | Value per share | From ₹214 |
+|---|---|---|---|
+| Bear | 30% | ₹98 | **-54%** |
+| Base | 50% | ₹203 | **-5%** |
+| Bull | 20% | ₹340 | **+59%** |
+| **Weighted** | | | **-7%** |
+
+Values unchanged.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — 🔴 Mining permissions, which have already materialised once.** Captive mining fell **16% YoY / 20% QoQ** because overburden-dumping space ran out awaiting **state-government approval for entry and tree cutting on government revenue land**, routed through the forest department. Approval is hoped for **end-September 2026**, dumping from October, ramp from Q3, full capacity Q1FY28. Meanwhile ore is bought at ~₹6,200/t against ~₹2,900/t captive. **This is Risk 1, not Risk 4 — it is the thing that actually happened.**
+
+> ✅ **RESOLVED for now (10-Dec-2026):** the dumping approval (3-Dec) completes the Ari Dongri permissions; volumes are the next test.
 
 > ⚠️ **MATERIALIZED AGAIN, then RESOLVED late (25-Nov-2026):** the permission promised by end-September arrived **19-Nov**. FY27 mining guidance cut to 2.5 MnT; H1 0.99 MnT. The remaining risk moves from *getting* the permission to *ramping on it* — land use from ~2-Dec, 70–80% of capacity guided from Q1FY28.
 
@@ -760,6 +786,8 @@ The stock is **+16% over one year** but **−28% from its ₹320 high** and 16% 
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (25-Nov-2026 refresh):** results + deck 14-Nov (slide 18 rendered and read); **official transcript of the 16-Nov call, filed 19-Nov, read in full**; tree-felling permission filing 19-Nov; StockScans call summary checked against the transcript (three mismatches noted in §4).
 

@@ -117,6 +117,18 @@ Only a 15-Sep investor-meet notice. Price ₹1,902 → ₹1,666; Screener P/E 58
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟢 A ₹523cr letter of intent.** **25-Nov (after the 25-Nov sweep): LoI from APTRANSCO for 95 units of 50 MVA, 132/33 kV power transformers, ₹523.21cr net of GST.** Two lots (50 + 45 units): the first four of each within eight months of the LoI, then four a month. Domestic; not a related party. Investor-meet intimations the same day.
+
+**This is the input to Rajat's 10-Nov rule:** *"a Q3 order inflow again below ₹600cr without 400 kV orders is treated as fired."* **Q3 inflow is now at least ₹523cr from this LoI alone — still short of ₹600cr with three weeks left, and it is 132 kV, not 400 kV.** Not decidable until the Q3 inflow figure is out; flagged for Rajat. *(The single LoI exceeds the whole of Q2's ₹421cr inflow.)*
+
+**Factor read:** copper −13.5% over three months — per-MVA realisation follows copper down. **Conviction: HELD at MEDIUM-LOW (Under Watch).** Stock ₹1,385 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 **Atlanta Electricals makes the transformers that step electricity up and down as it crosses the country.**
@@ -266,6 +278,7 @@ From the FY26 Annual Report, Note 48 (₹ crore):
 | *(10-Nov)* 400 kV first prototype | Jul-2026: "this quarter end" | Manufacturing of the first 315 MVA / 400 kV unit **began 26-Oct** after component delays; short-circuit test Q3FY27, commercial contribution Q4FY27 | 🟡 **Slipped ~a quarter; inside FY27** |
 | *(10-Nov)* Tank & radiator backward integration | Jul-2026 (₹180cr) | Now **₹193.6cr**, ground broken, commissioning **Oct-2027**; internal accruals, term loans tied up but undrawn | 🕐 |
 | *(10-Nov)* Exports ~15% within two years | Q2 call | **First US order** (a specialty transformer) | 🕐 |
+| *(10-Dec)* Q3 order inflow ≥₹600cr (Rajat's rule) | Q3FY27 | **≥₹523cr so far (APTRANSCO LoI, 132 kV); no 400 kV order** | 🕐 **Decide on the Q3 figure** |
 
 **🔴 An internal inconsistency on 765 kV, recorded rather than smoothed.** Asked whether PGCIL approval would come by end-Q2FY27, the CMD answered **"Certainly."** Later on the *same call* he explained that Power Grid **revalidation of the Ankhi facility will only be *initiated* once the technology tie-up closes** — and that the tie-up itself is targeted at Q2, with production in Q3 and orders opening *"in the last quarter of this financial year."* **Those two answers cannot both be right.** *The likely explanation is that "Certainly" was answering a differently-scoped question than the one the analyst asked. It is recorded because a dated commitment given that flatly is exactly what a delivery scorecard exists to track.*
 
@@ -499,6 +512,19 @@ H1: revenue ₹856.4cr (+35.5%), PAT ₹79.0cr (+40.4%). Inquiry pipeline ~₹19
 
 **Conviction: MEDIUM-LOW (Under Watch); one trigger flagged for Rajat.**
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 10-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹1,385**.*
+
+| Scenario | Probability | Value per share | From ₹1,385 |
+|---|---|---|---|
+| Bear | 20% | ₹663 | **-52%** |
+| Base | 55% | ₹2,013 | **+45%** |
+| Bull | 25% | ₹3,118 | **+125%** |
+| **Weighted** | | | **+46%** |
+
+Values unchanged.
+
 ## 7. What Could Prove Us Wrong
 
 1. **🔴 The multiple is the position.** 67x and 15.7x book, with Shilchar at 33.3x on a *higher* ROCE and Indo Tech at 38.6x on 40.4%. **A de-rate to peer multiples alone, with earnings intact, is roughly −45%.**
@@ -524,6 +550,8 @@ H1: revenue ₹856.4cr (+35.5%), PAT ₹79.0cr (+40.4%). Inquiry pipeline ~₹19
 > ⚠️ **UPDATE (30-Sep-2026):** inventory ₹632.9cr vs ₹364.1cr in March — ~₹180cr of it rain-delayed finished goods, 70% shipped in October.
 12. **🟡 Extreme seasonality invites misreading.** Q4FY26 was 40% of the year. **Any single quarter — good or bad — will overstate the trend.**
 13. **🟡 Concentration in state discoms.** RVPNL, PSTCL, GETCO, APTRANSCO. State utilities are slow payers and, as SBPDCL demonstrated, capable of a two-year debarment over a sub-₹3cr order.
+
+   > ⚠️ **10-Dec-2026:** the ₹523cr LoI is APTRANSCO again — a state utility, and one of the four already named.
 14. **🟡 Zero dividend, and a local Vadodara auditor** (PSCA & Co.) for a ₹14,624cr company carrying three Key Audit Matters — revenue cut-off, warranty/liquidated-damages provisions, and CWIP capitalisation. ***All three were tested and cleared with a clean opinion; they are named because they are precisely the three levers a newly-listed company under growth pressure would use, not because anything was found.***
 15. **🟡 The risk that this section is wrong.** If the 400 kV prototype passes on schedule and 765 kV signs, Atlanta moves into a product class with a handful of qualified Indian suppliers, order sizes several times larger, and structurally better margins — **while still holding a 45% ROCE and 63,060 MVA of capacity.** In that world 67x will look cheap and this profile will read as having priced a step-change as though it were an extrapolation.
 
@@ -566,6 +594,8 @@ Obvious class, elite numbers from the very first series, promoted faster than an
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (10-Nov-2026 refresh):** results 31-Oct; AE Components capex and CARE monitoring report (31-Oct); **official transcript of the 2-Nov call (filed 6-Nov), read in full**; Form C disclosures 6-Nov; Screener 10-Nov-2026 close.
 

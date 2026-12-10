@@ -115,6 +115,16 @@ Screener P/E 18.1x, ROCE 16.3%, ROE 13.4%; market cap ₹3,789cr; promoter 26.86
 
 ---
 
+## 🔄 Refresh Log — 10-Dec-2026 (filings 24-Nov → 10-Dec; prices to the 9-Dec close)
+
+*Sources: exchange filings 24-Nov → 10-Dec-2026 read in full (StockScans filings, two queries per company; NSE for SME names; ssUrls in `tools/refresh_sweep/work/findings_2026-12-10.md`); StockScans market data, 9-Dec-2026 close. No new earnings call in the window for this name unless stated. Facts are the filings'; anything marked as inference is mine.*
+
+**🟢 ₹150cr Nagpur Metro order.** **9-Dec: order from Maharashtra Metro Rail Corporation for the automated fare-collection system of Nagpur Metro Phase 2** — open-loop EMV, NCMC and QR ticketing, with annual maintenance — executed over about four years. 26-Nov: an industry-recognition release. Media: the stock hit a **20% upper circuit on 8-Dec, a day before the order**, and was +24% for the week (Mint, 9-Dec).
+
+**Read:** another transit-AFC win in the segment where Aurionpro leads in India; ~₹37cr a year *(my arithmetic)*. The Under Watch trigger is a margin test, not an order test, and stands. **Conviction: HELD at MEDIUM (Under Watch).** Stock ₹701 (9-Dec).
+
+---
+
 ## 1. Business in Plain English
 
 Aurionpro sells **the software and the physical systems that mission-critical institutions run on** — and it does so across four businesses that share a customer type rather than a product.
@@ -227,6 +237,7 @@ The four legs, as management now groups them:
 | **FY26 CFO sustainability** | Implied | **CFO ₹56cr vs ₹157cr = −64%; CFO/OP 38%** | 🔴 Deteriorated |
 | **US market entry** | May 2026 | **US$33M three-year fintech engagement won 21-May-2026** — ~₹275cr over three years = **~₹92cr a year, 6.5% of FY26 revenue** | ✅ Delivered |
 | **Governance quality** (implicit v1 assumption) | v1 baseline | **SEBI PIT show-cause notice** + LODR delay fines + board-composition lapse (29-May-2026) | 🔴 Governance signal |
+| *(10-Dec)* Transit AFC wins in India | — | **₹150cr Nagpur Metro Phase 2 (9-Dec)** | ✅ |
 
 **28-Jul-2026 additions (post Q1FY27 numbers):**
 
@@ -537,6 +548,19 @@ The **10-Jun-2026 Investor Day** (48-page deck, filed with both exchanges; video
 
 **Conviction: HELD at MEDIUM (Under Watch).** Revenue is moving and the plan is scoreable again. Cash has not turned. **M → ML if:** FY27 OCF/EBITDA is below 40%, borrowings are above ₹150cr at Mar-27, or Q3 margin is below 16%. **Watch lifts if:** FY27 OCF/EBITDA reaches 60%, borrowings fall back toward ₹50cr and the first AI-native banking win is announced.
 
+### 📍 Re-priced on the 9-Dec-2026 close (10-Dec-2026)
+
+*Scenario values as set on 5-Nov-2026 (§6 above and the dashboard board), re-priced against the 9-Dec close of **₹701**.*
+
+| Scenario | Probability | Value per share | From ₹701 |
+|---|---|---|---|
+| Bear | 28% | ₹356 | **-49%** |
+| Base | 50% | ₹697 | **-1%** |
+| Bull | 22% | ₹1,154 | **+65%** |
+| **Weighted** | | | **+0%** |
+
+Values unchanged.
+
 ## 7. What Could Prove Us Wrong
 
 **Risk 1 — Middle East disruption prolongs into FY27.**
@@ -568,6 +592,8 @@ The **10-Jun-2026 Investor Day** (48-page deck, filed with both exchanges; video
 > **✅ TRACKING WELL (22-Aug-2026)** — 26.88% flat for eight quarters (26.86% at Jun-26 is ESOP denominator). Equity capital unchanged at ₹54cr. **Reg 31(4) filed 07-Apr-2026 confirms no encumbrance created during FY26** — verified from the filing.
 
 **Risk 8 — Transit global expansion slower than hoped.**
+
+> 🟢 **10-Dec-2026:** domestic transit keeps delivering — ₹150cr Nagpur Metro Phase 2 AFC.
 > **🟡 MIXED (22-Aug-2026)** — India is winning (MMRDA Line 5 ₹50cr, Delhi Metro); international remains *"pipeline expands"* language with no named overseas transit win. TProcess Inc. flap-gate mechanism IP acquired for **USD 1.07M (~₹9cr)** — immaterial to the P&L, but a genuine step into fare-gate hardware Aurionpro previously bought in.
 
 **Risk 9 — Competition from larger diversified players.** *(Aurionpro at 18.3x vs Coforge 43.7x / Persistent 44.9x. See §6 — the more relevant comparison is Intellect at 26.2x on near-identical returns.)*
@@ -639,6 +665,8 @@ The **10-Jun-2026 Investor Day** (48-page deck, filed with both exchanges; video
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** filings 24-Nov → 10-Dec-2026 as listed in the Refresh Log (StockScans / NSE); StockScans market data, 9-Dec-2026 close.
 
 - **🆕 Q2FY27 (5-Nov-2026 rewrite):** **official transcript of the 2-Nov call (filed 5-Nov, read in full)**; results and press release 31-Oct; deck 1-Nov; amalgamation filing 31-Oct; Mastercard press release 22-Oct noted; ValuePickr topic 103941; Screener 5-Nov-2026.
 
