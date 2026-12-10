@@ -8,11 +8,17 @@
 > **🎧 Sourcing note. Mayur is a HELD POSITION and falls under the §4A "transcribe immediately" tier.** It also **files no investor decks — it is transcript-only.** The Q1FY27 call (6-Aug-2026) was machine-transcribed the same day from company audio; **the official transcript was filed on 10-Aug-2026 and the machine version has now been verified against it.** **All quotes in this profile are from the official transcript** — which turned out to contain **three material disclosures the machine version had lost entirely**, including multi-year revenue guidance. See §9 data-quality note 1.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 694** · market cap ₹ 3,015 Cr. · P/E 13.4x · ROCE (TTM) 24.8 % · ROE (TTM) 18.3 % · 52-wk ₹ 907 / 471 · **vs ₹757 at baseline (-8.3%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 669** · market cap ₹ 2,906 Cr. · P/E 13.0x · ROCE (TTM) 24.8 % · ROE (TTM) 18.3 % · 52-wk ₹ 907 / 471 · **vs ₹757 at baseline (-11.6%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟡 Q2: cons PAT +42%, OPM 28%; standalone export share 35.8% (<38% trigger) from a US-warehouse sell-down — flagged for Rajat, not applied · (earlier: 🆕 ⚪ Quiet — verified on the exchange feed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ GM-Marketing (SMP) resigned 9-Oct; still no filing on the defeated WTD resolution · (earlier: Fifteen days on, STILL NOTHING FILED about Bagaria's position; the 28-Sep board change is Roongta's scheduled retirement, not him · (earlier: 🔴 The WTD's re-appointment was DEFEATED at the AGM (70.44% for, needed 75%) and the promoter block split 70/30 against itself; earlier, shareholders voted down the family pay resolution and the founder-CMD could not speak · (earlier in window: Shareholders voted DOWN the promoter-family related-party remuneration (62.9% against); founder-CMD could not speak at the 18-Sep AGM; stock −2%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟡 Q2: cons PAT +42%, OPM 28%; standalone export share 35.8% (<38% trigger) from a US-warehouse sell-down — flagged for Rajat, not applied · (earlier: 🆕 ⚪ Quiet — verified on the exchange feed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ GM-Marketing (SMP) resigned 9-Oct; still no filing on the defeated WTD resolution · (earlier: Fifteen days on, STILL NOTHING FILED about Bagaria's position; the 28-Sep board change is Roongta's scheduled retirement, not him · (earlier: 🔴 The WTD's re-appointment was DEFEATED at the AGM (70.44% for, needed 75%) and the promoter block split 70/30 against itself; earlier, shareholders voted down the family pay resolution and the founder-CMD could not speak · (earlier in window: Shareholders voted DOWN the promoter-family related-party remuneration (62.9% against); founder-CMD could not speak at the 18-Sep AGM; stock −2%))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 49 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -83,23 +89,23 @@ Screener P/E 15.6x, ROCE 24.5%, ROE 18.0%; 52-week range ₹471–907. FII holdi
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Inputs are high but flat-to-easing in the month: PVC +10.9% over three months (+1.2% in the month), DOP +7.8% (−4.6%), polyurethane +13.2% (+4.5%). Q2 gross margin was ~57%, with 55–56% guided as sustainable. October vehicle retail fell YoY (cars −14.2%, two-wheelers −28.4%; trucks +2.3%).
+**Read (10-Dec-2026, mine, not management's):** Inputs are easing: PVC −4.2% in the month (+1.0% over three months), DOP −9.7% (−7.6%); polyurethane is the exception, +14.9% over three months and at its high. Q2 gross margin was ~57%, with 55–56% guided as sustainable. November vehicle retail rose YoY (two-wheelers +28.0%, cars +10.7%, trucks +3.5%).
 
 **How cost moves reach profit:** Partial and lagged. Management described raw materials going 'up very sharply… then a fall… then again up' since March 2026, with shipping costs up 4x (profile Risk 4). No contractual pass-through is disclosed.
 
-**Sensitivity:** raw materials were **55.0% of sales in FY26** (FY25: 57.0%, Screener). A 10% move across the whole raw-material bill is worth about **550 bps of margin before any pass-through**. The tracked inputs averaged **+10.6% over three months**, which would be roughly **583 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **55.0% of sales in FY26** (FY25: 57.0%, Screener). A 10% move across the whole raw-material bill is worth about **550 bps of margin before any pass-through**. The tracked inputs averaged **+2.8% over three months**, which would be roughly **154 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| PVC | Input cost | +1.2% | +10.9% | +49.0% | -33.8% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:00 am IST |
-| DOP ( Dioctyl Phthalate ) | Input cost | -4.6% | +7.8% | +67.0% | -12.6% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:00 am IST |
-| Polyurethane | Input cost | +4.5% | +13.2% | +51.7% | -2.1% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:00 am IST |
-| Brent crude (88.38 $/bbl) | Proxy / context | -23.7% | +0.6% | +41.5% | -25.3% | ⚪ context | Yahoo Finance · 25-Nov-2026 |
-| USD/INR (92.26 ₹ per $) | FX (export revenue) | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
-| Passenger Car - Retail Sales (YoY, Oct 26) | Demand driver | — | +11.3% | -14.2% | — | 🔴 headwind | Tijori macro (India) · Oct 26 |
+| PVC | Input cost | -4.2% | +1.0% | +48.1% | -37.3% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
+| DOP ( Dioctyl Phthalate ) | Input cost | -9.7% | -7.6% | +55.7% | -17.3% | 🟢 tailwind | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
+| Polyurethane | Input cost | +2.5% | +14.9% | +52.1% | -1.9% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
+| Brent crude (87.6 $/bbl) | Proxy / context | -4.3% | -18.6% | +40.8% | -26.0% | ⚪ context | Yahoo Finance · 10-Dec-2026 |
+| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| Passenger Car - Retail Sales (YoY, Nov 26) | Demand driver | — | +9.5% | +10.7% | — | 🟢 tailwind | Tijori macro (India) · Nov 26 |
 
 **Why each factor is here:**
 
@@ -108,11 +114,11 @@ Screener P/E 15.6x, ROCE 24.5%, ROE 18.0%; 52-week range ₹471–907. FII holdi
 - **Polyurethane**: PU and semi-PU coatings (profile Moat 2); Tijori's PU series is a general grade, so treat as a proxy.
 - **Brent crude**: Context, not a direct purchase: petrochemical inputs track crude (profile Risk 4).
 - **USD/INR**: ~42.5% of standalone revenue is USD-invoiced exports; FY26 carried a ₹30cr forex gain (profile Moat 5).
-- **Passenger Car - Retail Sales (YoY, Oct 26)**: Domestic auto OEM is one of its six verticals (profile §1).
+- **Passenger Car - Retail Sales (YoY, Nov 26)**: Domestic auto OEM is one of its six verticals (profile §1).
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -594,7 +600,7 @@ Analysts and management discuss a **"25% plus"** margin on the Q1FY27 call while
 
 **Risk 4 — 🟡 Raw material and freight volatility.** Petrochemical inputs *"went up very sharply… then a fall… then again up"*, and **shipping costs rose 4x** in Q1FY27 on the war situation. Management will not call the freight increase permanent, but nor can they call it temporary.
 
-> 📈 **Factor check 25-Nov-2026:** High but flat-to-easing: PVC +10.9%, DOP +7.8%, polyurethane +13.2% over three months to 25-Nov (DOP −4.6% in the month). Q2 gross margin ~57%; 55–56% guided as sustainable. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 10-Dec-2026:** Easing to 10-Dec: PVC −4.2% and DOP −9.7% in the month; polyurethane +14.9% over three months is the exception. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 5 — 🟡 Volume growth is ~2%.** The +24.5% revenue came almost entirely from price and mix. **The value/volume gap is deliberate and management says so — but a mix shift is finite, and at some point volume has to do the work.** *This is what the capacity additions are for; it is also why they matter.*
 

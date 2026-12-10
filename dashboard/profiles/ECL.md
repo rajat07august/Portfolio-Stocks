@@ -12,11 +12,17 @@
 > **This is a cyclical at a trough, and the profile is written that way.** Earnings-based multiples are close to meaningless here; **book value is the informative anchor.** Management files a transcript every quarter and answers directly — which, across this refresh batch, is not the norm.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 64.44** · market cap ₹ 3,984 Cr. · P/E 42.7x · ROCE (TTM) 3.3 % · ROE (TTM) 1.6 % · 52-wk ₹ 95.90 / 60.15 · **vs ₹72 at baseline (-10.5%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 62.02** · market cap ₹ 3,834 Cr. · P/E 41.1x · ROCE (TTM) 3.3 % · ROE (TTM) 1.6 % · 52-wk ₹ 95.90 / 60.15 · **vs ₹72 at baseline (-13.9%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 17-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 🔴 H2 guided flat, 12% margin to FY28 — MH → M (on guidance) · (earlier: 🆕 ⚪ Analyst-meet schedule only · (earlier: 🆕 ⚪ Quiet — verified · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 Promoter group bought 3.09cr shares on market (28–29 Sep) → 54.53%; Belgrave sold 2.89cr the same day · (earlier: Routine PIT disclosure; the Oman acquisition still to consolidate · (earlier: Completed the 70% buy of Arabian Water Tech LLC (Oman) — for OMR 21,000, a nominal sum · (earlier in window: Omani water-technology subsidiary acquisition completed (70% of Arabian Water Tech LLC, OMR 21,000 paid); nothing else material; stock +2%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 17-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 🔴 H2 guided flat, 12% margin to FY28 — MH → M (on guidance) · (earlier: 🆕 ⚪ Analyst-meet schedule only · (earlier: 🆕 ⚪ Quiet — verified · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 Promoter group bought 3.09cr shares on market (28–29 Sep) → 54.53%; Belgrave sold 2.89cr the same day · (earlier: Routine PIT disclosure; the Oman acquisition still to consolidate · (earlier: Completed the 70% buy of Arabian Water Tech LLC (Oman) — for OMR 21,000, a nominal sum · (earlier in window: Omani water-technology subsidiary acquisition completed (70% of Arabian Water Tech LLC, OMR 21,000 paid); nothing else material; stock +2%))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
+**Routine filings only:** unsolicited ESG rating (1-Dec).
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🔴 18 → 25-Nov-2026 — Q2FY27 call read — volume flat at 1.21 lakh t; H2 guided ≈ H1, 12% margin pushed to FY28; MH → MEDIUM**
 **Q2FY27 (official transcript of the 13-Nov call, read in full):** volume **1.21 lakh t** (1.20 in Q1); revenue ₹1,520cr; EBITDA ₹100cr ex other income (6.6%), ₹139cr incl. (8.9%); PAT ₹51cr; **net debt ₹750cr** (₹876cr). JJM sanctions ₹16,487cr (₹10,344cr) but spent on contractor arrears. **H2 'somewhat similar to the first half'; the 12% margin moves 'four to six months' into FY28**; FY28 7 lakh t. Coking coal: 60–70% passed on. Buyback 'under active consideration'.
@@ -83,20 +89,20 @@ Screener P/E 28.5x on trough earnings, ROCE 5.0%, ROE 3.0%; market cap ₹4,536c
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Inputs moved apart: iron ore −7.5% over three months (a tailwind) but met coke +22.1% (+7.9% in the month) and Australian coal +15.5%, the coking-coal squeeze management said hits Q3 and Q4, 60–70% passed on so far.
+**Read (10-Dec-2026, mine, not management's):** Inputs moved apart: iron ore −5.9% over three months (a tailwind) but met coke +6.2% in the month and at its high, and Australian coal +8.3% over three months — the coking-coal squeeze management said hits Q3 and Q4.
 
 **How cost moves reach profit:** DI pipe is a commodity-linked product; management describes price turning before volume (profile §4).
 
-**Sensitivity:** raw materials were **54.0% of sales in FY26** (FY25: 49.0%, Screener). A 10% move across the whole raw-material bill is worth about **540 bps of margin before any pass-through**. The tracked inputs averaged **+10.0% over three months**, which would be roughly **540 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **54.0% of sales in FY26** (FY25: 49.0%, Screener). A 10% move across the whole raw-material bill is worth about **540 bps of margin before any pass-through**. The tracked inputs averaged **+2.4% over three months**, which would be roughly **130 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Iron ore, cfr spot (monthly avg) (90.8 $/dmtu) | Input cost | -7.1% | -7.5% | -12.3% | -16.4% | 🟢 tailwind | World Bank Pink Sheet · 2026M10 |
-| Met Coke | Input cost | +7.9% | +22.1% | +37.4% | +0.0% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:30 am IST |
-| Coal, Australian (monthly avg) (152.3 $/mt) | Input cost | +3.5% | +15.5% | +41.7% | +0.0% | 🔴 headwind | World Bank Pink Sheet · 2026M10 |
+| Iron ore, cfr spot (monthly avg) (90.6 $/dmtu) | Input cost | -0.2% | -5.9% | -11.6% | -16.6% | 🟢 tailwind | World Bank Pink Sheet · 2026M11 |
+| Met Coke | Input cost | +6.2% | +4.9% | +36.1% | -0.3% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Coal, Australian (monthly avg) (146.4 $/mt) | Input cost | -3.9% | +8.3% | +30.0% | -3.9% | 🔴 headwind | World Bank Pink Sheet · 2026M11 |
 
 **Why each factor is here:**
 
@@ -106,7 +112,7 @@ Screener P/E 28.5x on trough earnings, ROCE 5.0%, ROE 3.0%; market cap ₹4,536c
 
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

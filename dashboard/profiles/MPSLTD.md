@@ -10,11 +10,17 @@
 > **📌 A structural event is in progress and shareholders vote on it tomorrow.** The **promoter holding company, ADI BPO Services Limited, is being amalgamated into MPS Limited** under Sections 230–232, with NCLT-convened meetings of equity shareholders and unsecured creditors on **22-August-2026**. **The swap ratio is calibrated to leave public shareholders untouched** — the arithmetic is checked in §5.5(b). **None of this was in the initiation.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 2,106** · market cap ₹ 3,601 Cr. · P/E 19.3x · ROCE (TTM) 36.0 % · ROE (TTM) 26.3 % · 52-wk ₹ 2,979 / 1,336 · **vs ₹2,898 at baseline (-27.3%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 2,138** · market cap ₹ 3,657 Cr. · P/E 19.6x · ROCE (TTM) 36.0 % · ROE (TTM) 26.3 % · 52-wk ₹ 2,979 / 1,336 · **vs ₹2,898 at baseline (-26.2%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ ID re-appointment postal ballot · (earlier: 🆕 🟡 Q2: revenue +15%, EBITDA margin a record 34.3% — PAT −5% (gap not bridged in the deck) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine notice only · (earlier: ISO/IEC 42001 AI-management certification; amalgamation notice advertised · (earlier: NCLT Chennai passed the Second Motion order (16-Sep) in the ADI BPO amalgamation — shareholder and creditor approvals taken on record · (earlier in window: Promoter-holdco merger: shareholders and creditors approved the scheme (22-Aug), NCLT second-motion order taken on record (16-Sep); new company secretary; stock −8%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ New CTO (ex-Info Edge) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ ID re-appointment postal ballot · (earlier: 🆕 🟡 Q2: revenue +15%, EBITDA margin a record 34.3% — PAT −5% (gap not bridged in the deck) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine notice only · (earlier: ISO/IEC 42001 AI-management certification; amalgamation notice advertised · (earlier: NCLT Chennai passed the Second Motion order (16-Sep) in the ADI BPO amalgamation — shareholder and creditor approvals taken on record · (earlier in window: Promoter-holdco merger: shareholders and creditors approved the scheme (22-Aug), NCLT second-motion order taken on record (16-Sep); new company secretary; stock −8%))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — New CTO from Info Edge**
+**2-Dec: Ramneek Thukral joined as Chief Technology Officer** — previously EVP Engineering at Info Edge (Naukri's B2B business, including an agentic-AI recruiting product), earlier Cars24, OYO and 11 years at ION Group. The previous CTO becomes CIO.
+> **Why it matters:** Fits the AI-first repositioning; a hire, not a result.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -90,17 +96,17 @@ Screener P/E 24.9x (was 27.0x), ROCE 38.7%, ROE 29.7%; market cap ₹4,563cr; pr
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago; sterling is 5.5% weaker over three months, a headwind on UK publishing revenue.
+**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; sterling is 6.4% weaker over three months, a headwind on UK publishing revenue.
 
 **How cost moves reach profit:** No commodity inputs.
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.26 ₹ per $) | FX (export revenue) | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
-| GBP/INR (120.6761 ₹ per £) | FX (export revenue) | -5.0% | -5.5% | +3.3% | -7.6% | 🔴 headwind | Yahoo Finance · 25-Nov-2026 |
+| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| GBP/INR (120.6185 ₹ per £) | FX (export revenue) | -4.5% | -6.4% | +0.9% | -7.6% | 🔴 headwind | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
@@ -108,7 +114,7 @@ Screener P/E 24.9x (was 27.0x), ROCE 38.7%, ROE 29.7%; market cap ₹4,563cr; pr
 - **GBP/INR**: Much of the rest is GBP (profile Risk 10).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

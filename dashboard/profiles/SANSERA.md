@@ -11,11 +11,17 @@
 > **📋 WHAT THIS REFRESH FOUND, IN ONE BOX.** v1 was written 3-Jul-2026 and is 9.7 KB. It predates the Q1FY27 print, the ADS order-book step-up, and **a four-event management and board reconstruction that ran from 27-Jul to 24-Aug-2026.** It also carried four factual errors that are corrected in place below: a wrong FY25 revenue base (and therefore a wrong growth rate), a wrong FY26 EBITDA level, **an assertion that Sansera manufactures in the United States — it does not and never has**, and a dashboard claim of a **₹160cr Airbus Defence & Space contract that appears in no filing and no transcript.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 4,619** · market cap ₹ 28,833 Cr. · P/E 74.8x · ROCE (TTM) 14.4 % · ROE (TTM) 11.9 % · 52-wk ₹ 4,850 / 1,598 · **vs ₹3,815 at baseline (+21.1%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 5,392** · market cap ₹ 33,670 Cr. · P/E 87.3x · ROCE (TTM) 14.4 % · ROE (TTM) 11.9 % · 52-wk ₹ 5,479 / 1,623 · **vs ₹3,815 at baseline (+41.3%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 26-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 🟢 Q2: revenue +32%, margin 19.4%, PAT +52%; promoter-decline trigger still open · (earlier: 🆕 ⚪ Quiet; Q2 due 5-Nov · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: Routine ESOP grant and a clean AGM; June's 0.89pp promoter fall still unexplained · (earlier: Routine ESOP allotment and meet schedules; June's 0.89pp promoter-holding fall still unexplained · (earlier in window: No company event beyond the FY26 annual report; the Jun-2026 promoter decline is still unexplained; stock +11.7% to ₹4,260 at 71x)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 26-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 🟢 Q2: revenue +32%, margin 19.4%, PAT +52%; promoter-decline trigger still open · (earlier: 🆕 ⚪ Quiet; Q2 due 5-Nov · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: Routine ESOP grant and a clean AGM; June's 0.89pp promoter fall still unexplained · (earlier: Routine ESOP allotment and meet schedules; June's 0.89pp promoter-holding fall still unexplained · (earlier in window: No company event beyond the FY26 annual report; the Jun-2026 promoter decline is still unexplained; stock +11.7% to ₹4,260 at 71x))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
+**Routine filings only:** investor-meet intimations; ESOP allotment (2-Dec).
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — Routine filings only**
 **Routine filings only:** analyst / investor-meet intimation only.
@@ -77,34 +83,34 @@ Filings: annual report (2-Sep), AGM notice, analyst-meet notice (9-Sep). Price �
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Aluminium −16.0% over three months is a tailwind; long steel +16.9% a headwind. October vehicle retail fell YoY (cars −14.2%, two-wheelers −28.4%; trucks +2.3%); the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago.
+**Read (10-Dec-2026, mine, not management's):** Aluminium −18.9% over three months is a tailwind; long steel +6.1% a mild headwind (−5.9% in the month). November vehicle retail rose YoY (two-wheelers +28.0%, cars +10.7%, trucks +3.5%); the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago.
 
 **How cost moves reach profit:** Steel and aluminium pass-throughs are 'currently in process, not yet translated', with forex giving 'some cushion' (profile §4).
 
-**Sensitivity:** raw materials were **41.5% of sales in FY26** (FY25: 41.1%, Screener). A 10% move across the whole raw-material bill is worth about **416 bps of margin before any pass-through**. The tracked inputs averaged **+0.4% over three months**, which would be roughly **17 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **41.5% of sales in FY26** (FY25: 41.1%, Screener). A 10% move across the whole raw-material bill is worth about **416 bps of margin before any pass-through**. The tracked inputs averaged **-6.4% over three months**, which would be roughly **266 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Aluminium (COMEX) (2,872.5 $/t) | Input cost | -12.1% | -16.0% | +4.8% | -31.5% | 🟢 tailwind | Yahoo Finance · 24-Nov-2026 |
-| Steel Long | Input cost | -3.1% | +16.9% | +35.2% | -3.1% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:30 am IST |
-| Two Wheeler - Retail Sales (YoY, Oct 26) | Demand driver | — | +8.1% | -28.4% | — | 🔴 headwind | Tijori macro (India) · Oct 26 |
-| Passenger Car - Retail Sales (YoY, Oct 26) | Demand driver | — | +11.3% | -14.2% | — | 🔴 headwind | Tijori macro (India) · Oct 26 |
-| USD/INR (92.26 ₹ per $) | FX (export revenue) | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
+| Aluminium (COMEX) (2,800.25 $/t) | Input cost | -11.8% | -18.9% | -0.2% | -33.2% | 🟢 tailwind | Yahoo Finance · 10-Dec-2026 |
+| Steel Long | Input cost | -5.9% | +6.1% | +29.4% | -6.5% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Two Wheeler - Retail Sales (YoY, Nov 26) | Demand driver | — | +10.9% | +28.0% | — | 🟢 tailwind | Tijori macro (India) · Nov 26 |
+| Passenger Car - Retail Sales (YoY, Nov 26) | Demand driver | — | +9.5% | +10.7% | — | 🟢 tailwind | Tijori macro (India) · Nov 26 |
+| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
 - **Aluminium (COMEX)**: Aluminium inflation named on the Q1FY27 call (profile §4).
 - **Steel Long**: Forged steel components; steel inflation 'limited' per management (profile §4).
-- **Two Wheeler - Retail Sales (YoY, Oct 26)**: Auto-ICE two-wheeler components (profile §1).
-- **Passenger Car - Retail Sales (YoY, Oct 26)**: Passenger-vehicle components (profile §1).
+- **Two Wheeler - Retail Sales (YoY, Nov 26)**: Auto-ICE two-wheeler components (profile §1).
+- **Passenger Car - Retail Sales (YoY, Nov 26)**: Passenger-vehicle components (profile §1).
 - **USD/INR**: ~40% international revenue (profile §4).
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

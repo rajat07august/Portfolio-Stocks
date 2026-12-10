@@ -18,11 +18,17 @@
 > **📌 And note the anchor: those institutions paid ₹721 on 6 August. The stock is ₹900 today — a 24.8% premium to informed money, in under three weeks.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 1,226** · market cap ₹ 3,664 Cr. · P/E 56.8x · ROCE (TTM) 27.3 % · ROE (TTM) 18.7 % · 52-wk ₹ 1,310 / 366 · **vs ₹900 at baseline (+36.2%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,363** · market cap ₹ 4,075 Cr. · P/E 63.2x · ROCE (TTM) 27.3 % · ROE (TTM) 18.7 % · 52-wk ₹ 1,383 / 366 · **vs ₹900 at baseline (+51.4%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 24-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Analyst-meet intimations only · (earlier: 🆕 🔴 Promoters SOLD 4.8 lakh shares on the market (₹42cr, May + Sep) — this is the unexplained 1pp holding gap; official transcript read, machine figures held · (earlier: 🆕 🟢 Official H1 transcript filed and checked — matches · (earlier: 🆕 🟡 H1 call machine-transcribed: receivable days flat (47), vendor advances explain other current assets, +₹37cr liabilities unexplained; ₹220cr greenfield, depreciation 2.5–3x in H2, no margin commitment · (earlier: 🟢 H1FY27: revenue +95%, PAT +166%, ex-OI EBITDA margin 27.5%; order book ₹760cr+ (FY27 target ₹500cr+ already passed); CFO ₹45cr vs ₹9cr in all FY26 — but carried by liabilities, not collections · (earlier: 🟢🟢 Commercial production COMMENCED at the new Savli bushing plant, and the US subsidiary signed a 3-year sales-representation agreement for the Mid-west; FY26 AR now read — CMD remuneration +107% to ₹289.34 lakh, and the Rule 5 comparison with employee increases is left BLANK · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: US subsidiary signs a 36-month sales-representation and utility-approvals agreement covering 19 states (no order, no value); stock +17.7% to ₹1,059 at 81x))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 24-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Analyst-meet intimations only · (earlier: 🆕 🔴 Promoters SOLD 4.8 lakh shares on the market (₹42cr, May + Sep) — this is the unexplained 1pp holding gap; official transcript read, machine figures held · (earlier: 🆕 🟢 Official H1 transcript filed and checked — matches · (earlier: 🆕 🟡 H1 call machine-transcribed: receivable days flat (47), vendor advances explain other current assets, +₹37cr liabilities unexplained; ₹220cr greenfield, depreciation 2.5–3x in H2, no margin commitment · (earlier: 🟢 H1FY27: revenue +95%, PAT +166%, ex-OI EBITDA margin 27.5%; order book ₹760cr+ (FY27 target ₹500cr+ already passed); CFO ₹45cr vs ₹9cr in all FY26 — but carried by liabilities, not collections · (earlier: 🟢🟢 Commercial production COMMENCED at the new Savli bushing plant, and the US subsidiary signed a 3-year sales-representation agreement for the Mid-west; FY26 AR now read — CMD remuneration +107% to ₹289.34 lakh, and the Rule 5 comparison with employee increases is left BLANK · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: US subsidiary signs a 36-month sales-representation and utility-approvals agreement covering 19 states (no order, no value); stock +17.7% to ₹1,059 at 81x)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
+**Routine filings only:** investor-meet intimation (2-Dec).
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — Routine filings only**
 **Routine filings only:** analyst / investor-meet intimation only.
@@ -123,10 +129,10 @@ Screener P/E 81.3x, ROCE 28.6%, ROE 23.5%; market cap ₹3,166cr; promoter 54.79
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Copper −17.7% over three months; tracked inputs cover only part of the bill (basket off). power generation +21.6% YoY in October.
+**Read (10-Dec-2026, mine, not management's):** Copper −13.5% over three months; tracked inputs cover only part of the bill (basket off). power generation +21.6% YoY in October.
 
 **How cost moves reach profit:** Not disclosed; the profile lists raw-material inflation as a risk (Risk 8).
 
@@ -134,8 +140,8 @@ Screener P/E 81.3x, ROCE 28.6%, ROE 23.5%; market cap ₹3,166cr; promoter 54.79
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Copper (COMEX) (5.4275 $/lb) | Input cost | -16.6% | -17.7% | +8.6% | -20.2% | 🟢 tailwind | Yahoo Finance · 25-Nov-2026 |
-| Production - Electricity (YoY, Oct 26) | Demand driver | — | +14.9% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
+| Copper (COMEX) (5.591 $/lb) | Input cost | -10.1% | -13.5% | +6.0% | -17.8% | 🟢 tailwind | Yahoo Finance · 10-Dec-2026 |
+| Production - Electricity (YoY, Oct 26) | Demand driver | — | +15.3% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
 
@@ -144,7 +150,7 @@ Screener P/E 81.3x, ROCE 28.6%, ROE 23.5%; market cap ₹3,166cr; promoter 54.79
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

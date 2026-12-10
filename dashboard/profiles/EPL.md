@@ -11,11 +11,17 @@
 > **🕐 WATCH ITEM #1 FROM THE 12-AUG REFRESH IS ANSWERED, AND THE ANSWER IS "NOT YET."** That refresh said: *"Re-verify this machine transcript against the official one when EPL files it — it has filed every prior quarter."* **As of 22-Aug-2026 it has not filed.** Verified on both NSE and BSE feeds. **Historical lag is 6 days** (Q4FY26: call 14-May, transcript 20-May); this one is at **11 days and counting**, past SEBI's five-working-day window. Not an accusation — EPL's filing record is otherwise clean — but it is recorded rather than assumed away, and **the Q1FY27 quotes in this profile therefore still rest on a machine transcript.** ⤴ **UPDATE 28-Aug-2026 — CLOSED: the official transcript was filed on 28-Aug (17 days after the call). Every numeric token in the machine version appears in the official one; nothing changed.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 229** · market cap ₹ 7,334 Cr. · P/E 18.6x · ROCE (TTM) 15.7 % · ROE (TTM) 12.7 % · 52-wk ₹ 274 / 176 · **vs ₹266 at baseline (-13.9%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 223** · market cap ₹ 7,146 Cr. · P/E 18.1x · ROCE (TTM) 15.7 % · ROE (TTM) 12.7 % · 52-wk ₹ 274 / 176 · **vs ₹266 at baseline (-16.2%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Results ad only; official Q2 transcript not yet filed · (earlier: 🆕 🔴 Q2: revenue +30%, underlying margin 20.4% — net debt ₹656cr fires the >₹650cr trigger; conviction call held for the Q2 call · (earlier: 🆕 🟡 Blackstone reclassification application filed with BSE and NSE (23-Oct) · (earlier: 🔴 Blackstone reclassification to public approved by the Board (21-Oct); its 3 nominee directors resigned; BSE/NSE no-adverse letters on the Indovida merger (19-Oct); CARE AA+ still on watch; one insider-code breach · (earlier: Only an ESOP allotment of 507,014 shares; Blackstone exit and the Rating Watch remain unaddressed · (earlier: No filings at all on either exchange in the window — verified, not assumed. Blackstone exit and the Rating Watch remain the live items · (earlier in window: 🔴 Blackstone sold its ENTIRE 26.37% stake on 1-Sep; India Ratings put AA+ on Rating Watch (Developing); official Q1FY27 transcript filed and machine version verified; stock −10%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ NCLT: shareholder meeting on the Indovida merger · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Results ad only; official Q2 transcript not yet filed · (earlier: 🆕 🔴 Q2: revenue +30%, underlying margin 20.4% — net debt ₹656cr fires the >₹650cr trigger; conviction call held for the Q2 call · (earlier: 🆕 🟡 Blackstone reclassification application filed with BSE and NSE (23-Oct) · (earlier: 🔴 Blackstone reclassification to public approved by the Board (21-Oct); its 3 nominee directors resigned; BSE/NSE no-adverse letters on the Indovida merger (19-Oct); CARE AA+ still on watch; one insider-code breach · (earlier: Only an ESOP allotment of 507,014 shares; Blackstone exit and the Rating Watch remain unaddressed · (earlier: No filings at all on either exchange in the window — verified, not assumed. Blackstone exit and the Rating Watch remain the live items · (earlier in window: 🔴 Blackstone sold its ENTIRE 26.37% stake on 1-Sep; India Ratings put AA+ on Rating Watch (Developing); official Q1FY27 transcript filed and machine version verified; stock −10%))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — NCLT orders shareholder meeting on the Indovida merger**
+**1-Dec: NCLT Mumbai directed EPL to convene equity-shareholder and unsecured-creditor meetings (by video) on the merger of Indovida India into EPL** (Board approval 29-Mar; exchange no-objection 19-Oct); Indovida's meeting and EPL's secured-creditor meeting dispensed with. 24-Nov: ESOP allotment.
+> **Why it matters:** Procedural; the merger brings the promoter's Indian vehicle into the listed company.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — Routine filings only**
 **Routine filings only:** ₹60cr commercial paper issued and an earlier issue repaid (23-Nov); ESOP allotment (24-Nov).
@@ -90,22 +96,22 @@ The stock gave back its post-results run and now trades at the Blackstone block 
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Polyethylene is still high but has stopped rising in the month: LDPE +35.8% over three months (+5.5% in the month), LLDPE +12.2% (−0.7%), HDPE +7.9% (−2.1%). EPL passes landed cost through, so this shows up as revenue inflation and a lower reported margin, not lost profit. FMCG volume +6.6% YoY (Sep).
+**Read (10-Dec-2026, mine, not management's):** Polyethylene fell hard in the month — LDPE −17.1%, LLDPE −11.0%, HDPE −9.9% — leaving LDPE +13.1% and HDPE −1.6% over three months. EPL passes landed cost through, so this reverses the revenue inflation of Q2 rather than adding margin. FMCG volume +6.6% YoY (Jun quarter).
 
 **How cost moves reach profit:** Contractual landed-cost pricing: raw material, freight and currency are recovered from customers, with a lag (CEO, Q1FY27 call). The cost shows up as revenue inflation and margin dilution, not as lost rupees of profit.
 
-**Sensitivity:** raw materials were **40.2% of sales in FY26** (FY25: 41.2%, Screener). A 10% move across the whole raw-material bill is worth about **402 bps of margin before any pass-through**. The tracked inputs averaged **+18.6% over three months**, which would be roughly **748 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **40.2% of sales in FY26** (FY25: 41.2%, Screener). A 10% move across the whole raw-material bill is worth about **402 bps of margin before any pass-through**. The tracked inputs averaged **+3.9% over three months**, which would be roughly **157 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| LLDPE | Input cost | -0.7% | +12.2% | +21.6% | -1.7% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:00 am IST |
-| LDPE | Input cost | +5.5% | +35.8% | +75.6% | -1.5% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:00 am IST |
-| HDPE | Input cost | -2.1% | +7.9% | +49.9% | -3.9% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:00 am IST |
-| USD/INR (92.26 ₹ per $) | Input cost | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
-| Brent crude (88.38 $/bbl) | Proxy / context | -23.7% | +0.6% | +41.5% | -25.3% | ⚪ context | Yahoo Finance · 25-Nov-2026 |
+| LLDPE | Input cost | -11.0% | +0.3% | +34.0% | -11.1% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
+| LDPE | Input cost | -17.1% | +13.1% | +48.6% | -17.3% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
+| HDPE | Input cost | -9.9% | -1.6% | +36.0% | -12.3% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
+| USD/INR (92.705 ₹ per $) | Input cost | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| Brent crude (87.6 $/bbl) | Proxy / context | -4.3% | -18.6% | +40.8% | -26.0% | ⚪ context | Yahoo Finance · 10-Dec-2026 |
 | Volume Growth - FMCG (YoY, Jun 26) | Demand driver | — | +5.5% | +6.6% | — | 🟢 tailwind | Tijori macro (India) · Jun 26 |
 
 **Why each factor is here:**
@@ -119,7 +125,7 @@ The stock gave back its post-results run and now trades at the Blackstone block 
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -170,7 +176,7 @@ The useful analogy is not a packaging company at all — **it is a co-located co
 
 **Moat 3 — Contractual landed-cost pricing across the book.** Bakshi, Q1FY27: *"all our customer contracts are on a landed cost basis. So currency depreciation also gets recovered. Freight also saw sharp increase and we have been able to recover that from the customers."* **Q1FY27 is one quarter of hard evidence for this** — full cost inflation recovered, per the press release.
 
-> 📈 **Factor check 25-Nov-2026:** Polyethylene is still high but steadied in the month: LDPE +35.8% (+5.5% in the month), LLDPE +12.2% and HDPE +7.9% over three months to 25-Nov. Pass-through shows up in revenue, not margin. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 10-Dec-2026:** Polyethylene fell hard in the month to 10-Dec — LDPE −17.1%, LLDPE −11.0%, HDPE −9.9% — reversing part of the Q2 run. Landed-cost pass-through turns this into lower revenue, not lost margin. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Moat 4 — A margin record that was, until this quarter, best-in-class.** Seven straight quarters above 20% EBITDA, every region inside the guided band.
 

@@ -12,11 +12,17 @@
 > **🔴 The disclosure gap that governs everything below: GMDC has not held an earnings call since 29-May-2025.** Across **472 NSE filings**, the last earnings-call filing is that date; before it, August 2024. **No call was held after FY26 results (14-May-2026) or after Q1FY27 (31-Jul-2026), and no investor presentation appears anywhere in the recent record.** This profile is therefore built from **statutory filings and press releases only**. The standing §9 data-gap queue item — *"FY26 concalls needed"* — has been **closed as uncloseable: the calls were never held.** *A ₹18,261cr company that no longer speaks to shareholders, in a year containing a ₹522.65cr exceptional item and a 30% fall in operating profit.*
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 467** · market cap ₹ 14,837 Cr. · P/E 22.4x · ROCE (TTM) 12.1 % · ROE (TTM) 9.3 % · 52-wk ₹ 772 / 395 · **vs ₹574 at baseline (-18.6%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 447** · market cap ₹ 14,202 Cr. · P/E 21.5x · ROCE (TTM) 12.1 % · ROE (TTM) 9.3 % · 52-wk ₹ 772 / 395 · **vs ₹574 at baseline (-22.1%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 18-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟢 Q2: revenue +71%, PBT +47% ex last year's ₹474cr one-off (reported PAT −63% is a base effect); mining profit +79% · (earlier: 🆕 ⚪ Independent director added; dividend paid; Q2 board 30-Oct · (earlier: ⚪ ESG rating; Q2 board 30-Oct · (earlier: New Managing Director — Mr Ajay Bhadoo, IAS — appointed from 29-Sep; AGM passed · (earlier: CARE reaffirms AA+/Stable and A1+; short-term facilities enhanced ₹5cr → ₹25cr · (earlier in window: CARE AA+/Stable reaffirmed; CERT-In 'probable data breach' on the corporate website disclosed (operations unaffected); FY26 annual report out; stock −3%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 18-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟢 Q2: revenue +71%, PBT +47% ex last year's ₹474cr one-off (reported PAT −63% is a base effect); mining profit +79% · (earlier: 🆕 ⚪ Independent director added; dividend paid; Q2 board 30-Oct · (earlier: ⚪ ESG rating; Q2 board 30-Oct · (earlier: New Managing Director — Mr Ajay Bhadoo, IAS — appointed from 29-Sep; AGM passed · (earlier: CARE reaffirms AA+/Stable and A1+; short-term facilities enhanced ₹5cr → ₹25cr · (earlier in window: CARE AA+/Stable reaffirmed; CERT-In 'probable data breach' on the corporate website disclosed (operations unaffected); FY26 annual report out; stock −3%))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 49 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -90,18 +96,18 @@ Screener P/E 31.0x on reported earnings, ROCE 10.8%, ROE 4.2%; promoter (Governm
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Power generation +21.6% and cement +15.4% YoY in October both lift lignite and mineral demand. Australian coal +15.5% over three months is context.
+**Read (10-Dec-2026, mine, not management's):** Power generation +21.6% and cement +15.4% YoY in October both lift lignite and mineral demand. Australian coal +8.3% over three months is context.
 
 **How cost moves reach profit:** Lignite is sold to Gujarat's power, cement and industrial users near the mine; pricing is not market-linked day to day (profile §1).
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Production - Electricity (YoY, Oct 26) | Demand driver | — | +14.9% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
-| Production - Cement (YoY, Oct 26) | Demand driver | — | +12.6% | +15.4% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
-| Coal, Australian (monthly avg) (152.3 $/mt) | Proxy / context | +3.5% | +15.5% | +41.7% | +0.0% | ⚪ context | World Bank Pink Sheet · 2026M10 |
+| Production - Electricity (YoY, Oct 26) | Demand driver | — | +15.3% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
+| Production - Cement (YoY, Oct 26) | Demand driver | — | +12.7% | +15.4% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
+| Coal, Australian (monthly avg) (146.4 $/mt) | Proxy / context | -3.9% | +8.3% | +30.0% | -3.9% | ⚪ context | World Bank Pink Sheet · 2026M11 |
 
 **Why each factor is here:**
 
@@ -112,7 +118,7 @@ Screener P/E 31.0x on reported earnings, ROCE 10.8%, ROE 4.2%; promoter (Governm
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

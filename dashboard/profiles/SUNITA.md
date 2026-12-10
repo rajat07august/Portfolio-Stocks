@@ -7,11 +7,17 @@
 > **Note on sourcing:** Sunita Tools is a very small SME with limited concall history. Only ONE full concall transcript (H1FY25) is available. Financial data extrapolated from investor deck + BSE filings + Screener. Confidence in numbers is moderate; management-tone reading is based on very limited data points. **This profile carries more uncertainty than others in the watchlist.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 1,058** · market cap ₹ 665 Cr. · P/E 72.9x · ROCE (TTM) 9.8 % · ROE (TTM) 12.0 % · 52-wk ₹ 1,331 / 553 · **vs ₹741 at baseline (+42.8%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 982** · market cap ₹ 616 Cr. · P/E 67.7x · ROCE (TTM) 9.8 % · ROE (TTM) 12.0 % · 52-wk ₹ 1,331 / 553 · **vs ₹741 at baseline (+32.5%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 3-Jul-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 🟡 Artillery-shell licence (81–155mm, 3 lakh/yr); ₹550cr order claim unfiled · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟢 50:50 Bulgarian defence JV signed; M1 shell-forging order (6,000 sets) — values undisclosed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: 🟡 Managing Director re-appointed after his term had been EXPIRED since 25-May; three Pandey-family remuneration approvals now go to shareholders · (earlier: Nothing filed; ₹576cr order book vs ~₹47cr revenue from undisclosed counterparties still stands · (earlier in window: ₹576cr order book (₹552cr defence) against ₹32cr of four-month sales, all from undisclosed counterparties; three defence MoUs; unnamed 90% acquisition; equity raise approved; stock +44%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 3-Jul-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟡 H1 call cancelled; fund-raise board meeting 11-Dec · (earlier: 🆕 🟡 Artillery-shell licence (81–155mm, 3 lakh/yr); ₹550cr order claim unfiled · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟢 50:50 Bulgarian defence JV signed; M1 shell-forging order (6,000 sets) — values undisclosed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: 🟡 Managing Director re-appointed after his term had been EXPIRED since 25-May; three Pandey-family remuneration approvals now go to shareholders · (earlier: Nothing filed; ₹576cr order book vs ~₹47cr revenue from undisclosed counterparties still stands · (earlier in window: ₹576cr order book (₹552cr defence) against ₹32cr of four-month sales, all from undisclosed counterparties; three defence MoUs; unnamed 90% acquisition; equity raise approved; stock +44%))))))))</span></summary>
 <div class="upd-body">
+
+**🟡 24-Nov → 10-Dec-2026 — Earnings call cancelled; board meets 11-Dec to consider raising money**
+**2-Dec: the H1FY27 earnings call set for 4-Dec was cancelled "due to unforeseen circumstances"**; a new date is to follow. **5-Dec: the Board meets on Friday 11-Dec-2026 to consider raising funds** by FPO, rights, ADR/GDR/FCCB, QIP, debt, preferential issue or other routes; the trading window is closed. 25-Nov: investor meet and an aerospace & defence conference.
+> **Why it matters:** **A cancelled call followed by a fund-raising board meeting, at a SPECULATIVE name whose order-book claims are already thin on detail.** The terms on 11-Dec (instrument, price, who subscribes) decide whether this is growth capital or a warning. Check the outcome at the next sweep.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟡 18 → 25-Nov-2026 — Industrial licence for 81–155mm empty artillery shells; ~₹550cr order in hand claimed**
 **Press release 20-Nov: DPIIT industrial licence under the Arms Act, 1959, for empty artillery shells of 81mm to 155mm** at the Faridabad facility; initial capacity **3,00,000 units a year**, a second line planned. The company says manufacturing starts **this November** for a DPSU order, then 'the other orders in hand, including the NATO order when customer gets ready with their logistics', and that **'the order in hand is approx. 550 Cr in this division'**.
@@ -98,25 +104,25 @@ Screener P/E 106x, ROCE 10.1%, ROE 10.8%; promoter 62.75% (Mar-2026; was 72.98% 
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Flat steel +8.8% over three months, near its high. The artillery-shell licence will change the input mix once production starts; not yet tracked.
+**Read (10-Dec-2026, mine, not management's):** Flat steel +2.6% over three months, near its high. The artillery-shell licence will change the input mix once production starts; not yet tracked.
 
 **How cost moves reach profit:** Steel is billed through: when steel fell 45%, H1FY25 revenue fell even as volume rose 38–40% (profile §4).
 
-**Sensitivity:** raw materials were **65.0% of sales in FY26** (FY25: 52.0%, Screener). A 10% move across the whole raw-material bill is worth about **650 bps of margin before any pass-through**. The tracked inputs averaged **+8.8% over three months**, which would be roughly **572 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **65.0% of sales in FY26** (FY25: 52.0%, Screener). A 10% move across the whole raw-material bill is worth about **650 bps of margin before any pass-through**. The tracked inputs averaged **+2.6% over three months**, which would be roughly **169 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Steel Flat | Input cost | +0.5% | +8.8% | +37.9% | -1.1% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:30 am IST |
+| Steel Flat | Input cost | -0.9% | +2.6% | +38.5% | -2.2% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
 
 **Why each factor is here:**
 
 - **Steel Flat**: Steel plate machining and mould bases, bought direct from mills (profile Moat 6).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

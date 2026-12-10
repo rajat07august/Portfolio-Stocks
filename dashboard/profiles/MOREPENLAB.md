@@ -10,11 +10,17 @@
 > ***The consequence: the entire CDMO transformation this profile describes happened in the window during which the company stopped taking analyst questions. The word "CDMO" appears zero times in the May-2025 transcript.*** **Everything about the new strategy in §4 is management's own written framing, unchallenged. It is labelled as such throughout.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 88.23** · market cap ₹ 4,835 Cr. · P/E 25.7x · ROCE (TTM) 15.9 % · ROE (TTM) 13.6 % · 52-wk ₹ 151 / 33.05 · **vs ₹104 at baseline (-15.2%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 82.88** · market cap ₹ 4,542 Cr. · P/E 24.2x · ROCE (TTM) 15.9 % · ROE (TTM) 13.6 % · 52-wk ₹ 151 / 33.05 · **vs ₹104 at baseline (-20.3%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 1-Sep-2026 → 26-Nov-2026</span> <span class="upd-sum">🆕 🟢 Conviction ML → M (Under Watch: borrowings); H1 free cash positive · (earlier: 🆕 🟢 ⤴ Q2 call WAS held 25-Nov (first since May-2025); rating upgraded to IVR A · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 🟢 First US Rx generic launched (Desloratadine) · (earlier: 🆕 🟢 Q2 record: revenue +81%, EBITDA +273% (17.45%), PAT +117% on CDMO; VP Finance & IR resigned · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 HP High Court quashed a ₹117.94cr GST show-cause notice (12-Oct) — the profile had never carried it · (earlier: 🟢 First-ever US ANDA filed (Sitagliptin, 3 strengths) — concrete CDMO progress, though still no earnings call · (earlier: CRISIL assigned an unsolicited ESG rating of 60 ('Adequate'); still no earnings call · (earlier in window: First phase of the capacity expansion completed ahead of schedule (API/CDMO reactors 535 KL → 614 KL); stock +16% to ₹121; still no earnings call))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 1-Sep-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟡 Official transcript: ₹825cr CDMO order runs out by Q4; renewal awaited · (earlier: 🆕 🟢 Conviction ML → M (Under Watch: borrowings); H1 free cash positive · (earlier: 🆕 🟢 ⤴ Q2 call WAS held 25-Nov (first since May-2025); rating upgraded to IVR A · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 🟢 First US Rx generic launched (Desloratadine) · (earlier: 🆕 🟢 Q2 record: revenue +81%, EBITDA +273% (17.45%), PAT +117% on CDMO; VP Finance & IR resigned · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 HP High Court quashed a ₹117.94cr GST show-cause notice (12-Oct) — the profile had never carried it · (earlier: 🟢 First-ever US ANDA filed (Sitagliptin, 3 strengths) — concrete CDMO progress, though still no earnings call · (earlier: CRISIL assigned an unsolicited ESG rating of 60 ('Adequate'); still no earnings call · (earlier in window: First phase of the capacity expansion completed ahead of schedule (API/CDMO reactors 535 KL → 614 KL); stock +16% to ₹121; still no earnings call)))))))))</span></summary>
 <div class="upd-body">
+
+**🟡 24-Nov → 10-Dec-2026 — Official transcript filed: the ₹825cr CDMO order runs out by Q4; renewal not yet in hand**
+**The official Q2FY27 transcript was filed on 30-Nov** (the 27-Nov revision rested on StockScans' automated transcript). It confirms the numbers used then. **It adds one watch item:** an analyst said the ₹825cr CDMO order *"will likely be exhausted by quarter 4"* and management did not dispute it — *"we are fully confident ... if not more, at least the same value would certainly be coming up"*, but *"till the time we get an order in hand, a purchase order ..."*. The company is trying to finish a 15-month schedule in 12 months at the customer's request. Guidance: CDMO +15–20% a year on the run-rate; devices +15–20%. The devices slump sale (₹197cr) to a 51% subsidiary awaits fresh drug licences — "this FY, next FY, or after one year"; an analyst said the AGM resolution *"was not accepted by 99% of the institutional shareholders"*. 9-Dec: investor-meet intimation.
+> **Why it matters:** **The FY28 risk is a revenue gap if the CDMO order is not renewed before it runs out.** Watch for a fresh purchase order by Q4. M (Under Watch: borrowings) stands; this is added to the watch.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟢 27-Nov-2026 — Conviction revised: MEDIUM-LOW → MEDIUM (Under Watch: borrowings)**
 **Why it moves.** The 18-Nov cut rested on one starred trigger: no earnings call at the Q2 results. The call was held on 25-Nov (see the correction below), so the downgrade's basis is gone. Rajat asked for the conviction to be revised on the updated facts (27-Nov).
@@ -108,10 +114,10 @@ Screener P/E 56.4x, ROCE 8.1%, ROE 5.3%; market cap ₹6,625cr; promoter 35.66% 
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago; API imports and exports roughly offset.
+**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; API imports and exports roughly offset.
 
 **How cost moves reach profit:** API intermediates are not tracked.
 
@@ -119,14 +125,14 @@ Screener P/E 56.4x, ROCE 8.1%, ROE 5.3%; market cap ₹6,625cr; promoter 35.66% 
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.26 ₹ per $) | FX (export revenue) | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
+| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Export APIs and the CDMO mandate (profile).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -268,6 +274,8 @@ Screener P/E 56.4x, ROCE 8.1%, ROE 5.3%; market cap ₹6,625cr; promoter 35.66% 
 | **Hive-off of Medical Devices into Morepen Medipath** | prior approval | **Timeline extension being sought at the 41st AGM** | 🔴 **Slipped — an extension is a missed date** |
 | **Working capital discipline** | — | **WC days 94 → 107 → 122; FCF −₹8cr → −₹182cr → −₹127cr** | 🔴 **Deteriorating for six years** |
 | **Hold an earnings call** | — | **None since 13-May-2025** | 🔴 **Fifteen months** |
+| **Hold an earnings call (Q2FY27)** | — | **Held 25-Nov; official transcript filed 30-Nov** | ✅ |
+| **Renew the ₹825cr CDMO mandate** | before it runs out (by Q4FY27) | *"fully confident"*; no order in hand | 🕐 **The FY28 test** |
 
 **Verdict on management.** ***Operationally, the last twelve months are the best stretch this company has had in a decade — a genuine CDMO mandate won and shipped, an unblemished USFDA record extended to four inspections, and a quarter with EBITDA up 207%.*** **On stewardship the picture is mixed: promoter holding is a low 35.66%, cash conversion has been poor for six consecutive years, borrowings have gone up 617% in two years, and the company has stopped talking to its shareholders in any format that permits a question.** ***I am rating the business on what it has done and the disclosure on what it has not.***
 
@@ -363,6 +371,18 @@ Screener P/E 56.4x, ROCE 8.1%, ROE 5.3%; market cap ₹6,625cr; promoter 35.66% 
 **Five quarters (Screener):** sales 412 → 484 → 485 → 570 → **746**; OPM 7% → 10% → 5% → 14% → **16%**. **The ₹825cr mandate is now visibly in the P&L** — CDMO ₹253cr in one quarter — but its customer, duration, pricing and whether it is development or manufacturing work remain **undisclosed**, and there is still no call at which to ask.
 
 **Other filings:** **first US prescription generic launched** (Desloratadine 5mg, via Morepen Bio Inc., 9-Nov) and **first ANDA filed** (Sitagliptin, under review); HPAPI/oncology to be *"evaluated"*. Promoter holding 35.65% (flat — NSE master, Sep-2026).
+
+### 📄 Official Q2FY27 transcript check (10-Dec-2026)
+
+*The 27-Nov revision rested on StockScans' automated transcript of the 25-Nov call. **The official transcript was filed on 30-Nov** (`assets.stockscans.in/docs/7ojgov5fl0co5qavs3yu3pnt.pdf`); the claims used on 27-Nov were checked against it and stand. StockScans' summary was checked claim by claim; the quotes below are from the official text.*
+
+**Confirmed:** Q2 revenue ₹755cr (+81%), EBITDA ₹132cr (17.5%), PAT ₹89cr; CDMO revenue ₹253cr in Q2 (₹58cr in Q1); H1 exports ₹654cr (+122%); receivable days 49 (from 66); capacity 614 KL, next 800 KL then 1,000 KL *"capacity must follow visibility"*.
+
+**🆕 The one new thing — the mandate's end date.** An analyst (official p.19): *"With the INR825 crores order mandate which we have, that will likely be exhausted by quarter 4 ... how confident are you that the pipeline for the new order will convert ... in time to avoid the revenue gap in FY28?"* Management did not dispute the timing: *"I'm equally curious as you are ... we are fully confident ... if not more, at least the same value would certainly be coming up"* — and then: *"till the time we get an order in hand, a purchase order ..."*. The company is trying to finish a 15-month supply schedule in 12 months at the customer's request. **So the ₹825cr mandate is largely billed by Q4FY27, and FY28's CDMO revenue depends on a renewal that is expected but not signed.**
+
+**Guidance (spoken):** CDMO *"good 15% to 20% growth year-on-year on the present run rate"*; company 15–20%; devices 15–20% with mid-teens margins. **Devices slump sale** (₹197cr, s.11UA value) to the 51% subsidiary awaits fresh drug licences — *"this financial year, next financial year, or after one year"*; EPS −10–11% when it moves. An analyst (p.21): the AGM proposal *"was not accepted by 99% of the institutional shareholders"*; management declined to engage beyond inviting e-mails to the Company Secretary.
+
+**Conviction: MEDIUM (Under Watch: borrowings) — unchanged.** *Added to the watch:* a renewal or fresh purchase order for the CDMO product before the ₹825cr mandate runs out (by Q4FY27). Without one, FY28 revenue falls back toward the pre-mandate base.
 
 ## 5. Connecting the Dots
 
@@ -475,10 +495,14 @@ Screener P/E 56.4x, ROCE 8.1%, ROE 5.3%; market cap ₹6,625cr; promoter 35.66% 
 
 **Risk 2 — 🔴 Fifteen months without an earnings call.** *Every number in §4 is self-reported and unchallenged, at a ₹5,682cr company with 4.35 lakh mostly-retail shareholders and 2.74% institutional ownership.*
 
+> ✅ **RESOLVED (10-Dec-2026):** Q2 call held 25-Nov; official transcript filed 30-Nov and checked.
+
 > 🔴 **EIGHTEEN MONTHS NOW (Q2FY27) — the downgrade.** A record quarter (revenue +81%, EBITDA +273%) was again reported by press release only.
 **⚠️ This is the Under Watch trigger.**
 
 **Risk 3 — 🔴 Single-mandate concentration.** **₹825cr against ₹1,806cr of annual revenue, with the customer, duration, firmness and margin all undisclosed.** *₹58cr has shipped. The other ₹767cr is a contract nobody outside the company has seen.*
+
+> ⚠️ **ACCUMULATING (10-Dec-2026):** per the official transcript the ₹825cr mandate *"will likely be exhausted by quarter 4"*; renewal is expected (*"at least the same value"*) but not in hand — the concentration now has a date.
 
 **Risk 4 — 🔴 Cash conversion has been poor for six years and predates the story.** **FCF negative in five of six years; CFO/OP 46% at best recently; working-capital days 17 → 122; borrowings ₹29cr → ₹208cr in two years.** *A CDMO ramp consumes working capital — but this began in FY22.*
 
@@ -534,6 +558,8 @@ Screener P/E 56.4x, ROCE 8.1%, ROE 5.3%; market cap ₹6,625cr; promoter 35.66% 
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** official Q2FY27 earnings-call transcript (filed 30-Nov-2026), checked against the automated version used on 27-Nov; StockScans call summary checked against it.
 
 - **🆕 Q2FY27 (18-Nov-2026 fold-in, filings only — no call held):** results, deck and press release 27-Oct; US Rx launch and ANDA press release 9-Nov; resignation of VP Corporate Finance 31-Oct; NSE shareholding master (Sep-2026); Screener consolidated 18-Nov-2026 (intraday).
 

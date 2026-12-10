@@ -12,11 +12,17 @@
 > **⚠️ Screener ticker note.** The company is **`SSEGL` on Screener** (`screener.in/company/SSEGL/`); **`SATHLOKHAR` returns HTTP 404.** The initiation profile twice recorded *"Screener data limited for SME"* and wrote its Numbers and Valuation sections without a balance sheet, cash flow or peer set. **The data was always there.** *Same class of error as OBSC and DYNAMATIC.* **SSEGL reports standalone only** — there is no consolidated page.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 343** · market cap ₹ 891 Cr. · P/E 7.9x · ROCE (TTM) 24.9 % · ROE (TTM) 26.9 % · 52-wk ₹ 520 / 283
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 325** · market cap ₹ 845 Cr. · P/E 7.5x · ROCE (TTM) 24.9 % · ROE (TTM) 26.9 % · 52-wk ₹ 488 / 283
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 13-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 🟢 ₹158cr ReNew order; FY27 confirmed ₹1,372cr (₹502cr billed H1); SIPCOT land · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: revenue +100%, EBITDA margin 14.9%, PAT +111%; order book ₹1,139cr; PEB plant live · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: 🟢 ₹117.6cr of new orders AND the company discloses a ₹1,239cr confirmed FY27 order book with a ₹23,505cr bid pipeline · (earlier: Business update advertised in Business Standard; 1.7 lakh sq ft PEB factory inaugurated 30-Aug, PEB now ~35% of the order book · (earlier in window: PEB plant inaugurated on schedule; confirmed FY27 orders ₹1,139cr (from ₹1,102cr), ₹22,654cr bid pipeline, ~70% growth guidance reaffirmed; new Godrej order ₹44cr; stock +32%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 13-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟢 New PEB factory in commercial operation (27-Nov) · (earlier: 🆕 🟢 ₹158cr ReNew order; FY27 confirmed ₹1,372cr (₹502cr billed H1); SIPCOT land · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: revenue +100%, EBITDA margin 14.9%, PAT +111%; order book ₹1,139cr; PEB plant live · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: 🟢 ₹117.6cr of new orders AND the company discloses a ₹1,239cr confirmed FY27 order book with a ₹23,505cr bid pipeline · (earlier: Business update advertised in Business Standard; 1.7 lakh sq ft PEB factory inaugurated 30-Aug, PEB now ~35% of the order book · (earlier in window: PEB plant inaugurated on schedule; confirmed FY27 orders ₹1,139cr (from ₹1,102cr), ₹22,654cr bid pipeline, ~70% growth guidance reaffirmed; new Godrej order ₹44cr; stock +32%))))))))</span></summary>
 <div class="upd-body">
+
+**🟢 24-Nov → 10-Dec-2026 — New PEB factory starts commercial operations**
+**27-Nov: all approvals received; the new pre-engineered-building factory begins commercial operations from 27-Nov-2026** (trial production since 30-Aug). *(The 24-Nov ReNew order, the ₹1,372cr FY27 book and the SIPCOT lease were logged on 25-Nov.)*
+> **Why it matters:** Capacity for the order book now in place; H2 execution is the test.
+
+*Sweep: NSE announcements (SME — StockScans lags here, CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟢 18 → 25-Nov-2026 — ₹158cr ReNew civil order; FY27 confirmed book ₹1,372cr; 10-acre SIPCOT lease for a 1,200 MT shop**
 **24-Nov (NSE): order from ReNew Photovoltaics for main-plant-building civil works at Rambilli, Anakapalli (AP) — ₹157.68cr incl. GST, due by Feb-2028.** The filing states **confirmed orders of ₹1,372.39cr for FY27 execution, of which ₹501.51cr was billed in H1**, and bids of ~₹26,285cr. Same day: **99-year SIPCOT leasehold of 10.09 acres at Thoothukudi** for a 1,200 MT capacity addition by 31-Mar-2028.
@@ -101,19 +107,19 @@ Market cap ₹1,073cr; ROCE 36.3%, ROE 30.3%; promoter 58.27% (after the Dec-202
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Flat steel +8.8% and long steel +16.9% over three months, both near highs: a cost headwind for EPC on fixed-price work.
+**Read (10-Dec-2026, mine, not management's):** Flat steel +2.6% and long steel +6.1% over three months; long steel fell 5.9% in the month. Still a cost headwind for EPC on fixed-price work, but easing.
 
 **How cost moves reach profit:** Management said steel 'moderated from the elevated levels' and part of Q1FY27's +418 bps margin came from that (profile §4).
 
-**Sensitivity:** raw materials were **47.2% of sales in FY26** (FY25: 48.8%, Screener). A 10% move across the whole raw-material bill is worth about **472 bps of margin before any pass-through**. The tracked inputs averaged **+12.8% over three months**, which would be roughly **604 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **47.2% of sales in FY26** (FY25: 48.8%, Screener). A 10% move across the whole raw-material bill is worth about **472 bps of margin before any pass-through**. The tracked inputs averaged **+4.3% over three months**, which would be roughly **203 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Steel Flat | Input cost | +0.5% | +8.8% | +37.9% | -1.1% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:30 am IST |
-| Steel Long | Input cost | -3.1% | +16.9% | +35.2% | -3.1% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:30 am IST |
+| Steel Flat | Input cost | -0.9% | +2.6% | +38.5% | -2.2% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Steel Long | Input cost | -5.9% | +6.1% | +29.4% | -6.5% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
 
 **Why each factor is here:**
 
@@ -121,7 +127,7 @@ Market cap ₹1,073cr; ROCE 36.3%, ROE 30.3%; promoter 58.27% (after the Dec-202
 - **Steel Long**: Same (profile §4).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -552,7 +558,7 @@ Total income **₹206.19cr (+67.76%)**, EBITDA **₹31.35cr (+131.4%)** at **15.
 
 **Risk 5 — 🟡 The margin gain is partly input-cost driven.** Q1FY27's +418bps came with steel *"moderated from the elevated levels."* **Escalation clauses cut both ways.** *My inference, not management's position.*
 
-> 📈 **Factor check 25-Nov-2026:** Flat steel +8.8% and long steel +16.9% over three months to 25-Nov, both near highs: a cost headwind on fixed-price EPC. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 10-Dec-2026:** Flat steel +2.6% and long steel +6.1% over three months to 10-Dec; long steel −5.9% in the month — the headwind is easing. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 6 — 🟡 PEB margin is not yet in the P&L.** **No owned capacity today**; production outsourced under job-work. Inauguration 30-Aug-2026, commercial production realistically **Nov–Dec 2026**, benefit *"1%-plus or 1.5%."* **Third-party PEB revenue should not be modelled at all.**
 

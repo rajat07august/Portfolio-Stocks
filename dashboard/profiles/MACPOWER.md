@@ -19,11 +19,17 @@
 > **⚠️ Reporting basis, stated up front.** Macpower has no subsidiaries, no joint ventures and no associates. Every figure in this profile is standalone and audited, reconciled between the FY26 Annual Report (filed 20-Aug-2026), the quarterly filings and Screener. Where the three disagree, the disagreement is stated.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 2,032** · market cap ₹ 2,033 Cr. · P/E 47.3x · ROCE (TTM) 30.0 % · ROE (TTM) 21.8 % · 52-wk ₹ 2,450 / 790 · **vs ₹1,843 at baseline (+10.3%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 2,637** · market cap ₹ 2,637 Cr. · P/E 61.3x · ROCE (TTM) 30.0 % · ROE (TTM) 21.8 % · 52-wk ₹ 2,766 / 790 · **vs ₹1,843 at baseline (+43.1%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 11-Sep-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ 13.38% intra-family transfer completed · (earlier: 🆕 🟢 Q2 record: revenue +40%, PAT +44%; 13.38% mother-to-son transfer inside the promoter group · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Q2 results 26-Oct, call 27-Oct · (earlier: AGM passed; H1FY27 balance sheet remains the checkpoint · (earlier: AGM held 23-Sep; CMD took part in a promoter-interview series. H1FY27 remains the checkpoint for the three unreconciled Q1 figures · (earlier in window: Investor-meeting flurry (DII management meet 21-Sep; CMD in a promoter-interview series); nothing on the three unreconciled figures; stock +14% to ₹2,104 at 54x)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 11-Sep-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ 13.38% intra-family transfer completed · (earlier: 🆕 🟢 Q2 record: revenue +40%, PAT +44%; 13.38% mother-to-son transfer inside the promoter group · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Q2 results 26-Oct, call 27-Oct · (earlier: AGM passed; H1FY27 balance sheet remains the checkpoint · (earlier: AGM held 23-Sep; CMD took part in a promoter-interview series. H1FY27 remains the checkpoint for the three unreconciled Q1 figures · (earlier in window: Investor-meeting flurry (DII management meet 21-Sep; CMD in a promoter-interview series); nothing on the three unreconciled figures; stock +14% to ₹2,104 at 54x))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 49 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** **The stock rose 27% since 27-Nov (₹2,082 → ₹2,637) with no filing and no news on StockScans — an unexplained move.**
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -89,10 +95,10 @@ Screener P/E 54.1x (was ~47x), ROCE 29.1%, ROE 21.3%; market cap ₹2,105cr; pro
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago; imported CNC controls get slightly cheaper. MSME credit +27.0% YoY (Sep): the customer base is still borrowing.
+**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; imported CNC controls get slightly cheaper. MSME credit +24.3% YoY (Oct): the customer base is still borrowing.
 
 **How cost moves reach profit:** Machine prices were raised 4–6% from 1-Jun-2026 (profile §4); a 19,000-SKU component shelf with a one-year buffer on imported ball screws delays cost moves (profile §4).
 
@@ -100,17 +106,17 @@ Screener P/E 54.1x (was ~47x), ROCE 29.1%, ROE 21.3%; market cap ₹2,105cr; pro
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.26 ₹ per $) | Input cost | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
-| Credit to MSME - Outstanding (YoY, Sep 26) | Demand driver | — | +26.6% | +27.0% | — | 🟢 tailwind | Tijori macro (India) · Sep 26 |
+| USD/INR (92.705 ₹ per $) | Input cost | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| Credit to MSME - Outstanding (YoY, Oct 26) | Demand driver | — | +26.0% | +24.3% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Ball screws and guideways are imported from Taiwan (profile §4).
-- **Credit to MSME - Outstanding (YoY, Sep 26)**: Buyers are tier-3/tier-4 job shops, i.e. MSMEs (profile §1).
+- **Credit to MSME - Outstanding (YoY, Oct 26)**: Buyers are tier-3/tier-4 job shops, i.e. MSMEs (profile §1).
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

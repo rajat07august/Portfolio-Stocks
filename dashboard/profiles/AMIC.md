@@ -13,11 +13,17 @@
 > **📋 WHAT THIS REFRESH FOUND.** The prior profile (4-Jul-2026, v2) was thorough and got most of the business right — it correctly identified the FY25 other-income distortion, the FY25 revenue decline, the ₹96.88cr warrant issue, the Amic Engg Tech subsidiary and the 30-Jun BSE notice. **What has changed is the weight of what sits around the numbers.** Since v2 I have established: **an arithmetic error in the audited consolidated results that survived a BSE discrepancy notice and a re-filing**; that the subsidiary is consolidated on **unaudited** figures; **three CFOs in seven months with the chair empty since 1-Apr-2026**; **a second BSE query, on a disclosure-timeliness breach the company admitted**; **a working-capital cycle that has more than doubled to 184 days**; **three consecutive and worsening years of negative free cash flow**; and **a serial preferential-issue programme that has raised ~₹151cr and diluted the share count 10.4%.** **The multiple has gone from 72x to 79.9x while FY26 earnings fell 20%.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 2,188** · market cap ₹ 2,527 Cr. · P/E 50.9x · ROCE (TTM) 18.8 % · ROE (TTM) 12.4 % · 52-wk ₹ 2,605 / 1,065 · **vs ₹1,957 at baseline (+11.8%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 2,234** · market cap ₹ 2,580 Cr. · P/E 52.0x · ROCE (TTM) 18.8 % · ROE (TTM) 12.4 % · 52-wk ₹ 2,605 / 1,065 · **vs ₹1,957 at baseline (+14.2%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 31-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ H1 board 12-Nov · (earlier: 🆕 ⚪ Quiet — verified on the exchange feed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: AGM passed; FY26 results error and the CFO vacancy still open · (earlier: Nothing filed; the FY26 results arithmetic error and the CFO vacancy remain open · (earlier in window: FY26 annual report read: the related-party note the profile called its top queue item is now answered (Dakor ₹4.65cr unchanged, Mackeil ₹2.04cr, family pay up five-fold); still no CFO; stock +17% to 87x)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 31-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ H1 board 12-Nov · (earlier: 🆕 ⚪ Quiet — verified on the exchange feed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: AGM passed; FY26 results error and the CFO vacancy still open · (earlier: Nothing filed; the FY26 results arithmetic error and the CFO vacancy remain open · (earlier in window: FY26 annual report read: the related-party note the profile called its top queue item is now answered (Dakor ₹4.65cr unchanged, Mackeil ₹2.04cr, family pay up five-fold); still no CFO; stock +17% to 87x))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 49 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -87,21 +93,21 @@ Screener P/E 86.7x, ROCE 25.2%, ROE 18.1%; market cap ₹2,643cr; promoter 57.96
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Forging inputs are cooling: billet −4.0% and scrap −4.5% in the month (billet +2.4%, scrap −5.7% over three months). End markets are firm: cement output +15.4% and steel +7.3% YoY in October.
+**Read (10-Dec-2026, mine, not management's):** Forging inputs are flat: billet +0.3% and scrap −5.0% over three months (+1.4% and +2.6% in the month). End markets are firm: cement output +15.4% and steel +7.3% YoY in October.
 
 **How cost moves reach profit:** Not disclosed. Bespoke forgings are quoted per order (my inference); Phase 1 adds 48,000 MTPA of in-house ingot, so from FY27 it buys scrap and melts its own steel (profile §3).
 
-**Sensitivity:** raw materials were **51.0% of sales in FY26** (FY25: 64.0%, Screener). A 10% move across the whole raw-material bill is worth about **510 bps of margin before any pass-through**. The tracked inputs averaged **-1.7% over three months**, which would be roughly **87 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **51.0% of sales in FY26** (FY25: 64.0%, Screener). A 10% move across the whole raw-material bill is worth about **510 bps of margin before any pass-through**. The tracked inputs averaged **-2.4% over three months**, which would be roughly **122 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Billet | Input cost | -4.0% | +2.4% | +17.0% | -8.4% | ⚪ flat | Tijori (indianpetrochem.com) · 25 Nov, 09:30 am IST |
-| Scrap | Input cost | -4.5% | -5.7% | +9.8% | -12.0% | 🟢 tailwind | Tijori (indianpetrochem.com) · 25 Nov, 09:30 am IST |
-| Production - Cement (YoY, Oct 26) | Demand driver | — | +12.6% | +15.4% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
-| Production - Steel (YoY, Oct 26) | Demand driver | — | +5.2% | +7.3% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
+| Billet | Input cost | +1.4% | +0.3% | +18.4% | -5.8% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Scrap | Input cost | +2.6% | -5.0% | +11.3% | -9.0% | 🟢 tailwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Production - Cement (YoY, Oct 26) | Demand driver | — | +12.7% | +15.4% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
+| Production - Steel (YoY, Oct 26) | Demand driver | — | +5.4% | +7.3% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
 
@@ -112,7 +118,7 @@ Screener P/E 86.7x, ROCE 25.2%, ROE 18.1%; market cap ₹2,643cr; promoter 57.96
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

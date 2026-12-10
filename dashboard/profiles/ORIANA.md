@@ -3,11 +3,17 @@
 **Ticker:** ORIANA · NSE-SME: ORIANA · **Sector:** Power & Renewables (Solar EPC + Rooftop + Captive + Open Access + BESS + Green Ammonia) · **Conviction:** Medium-High (HELD 16-Jul-2026)
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 199** · market cap ₹ 2,024 Cr. · P/E 7.6x · ROCE (TTM) 29.9 % · ROE (TTM) 29.4 % · 52-wk ₹ 535 / 172 · **vs ₹294 at baseline (-32.3%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 190** · market cap ₹ 1,932 Cr. · P/E 7.2x · ROCE (TTM) 29.9 % · ROE (TTM) 29.4 % · 52-wk ₹ 480 / 172 · **vs ₹294 at baseline (-35.4%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 16-Jul-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 🟡 Five CBG plants approved — ₹750cr more capex, no funding plan stated · (earlier: 🆕 ⚪ Four step-down SPVs incorporated · (earlier: 🆕 ⚪ CRISIL A−/Stable reaffirmed; new SPV Truere OPL New Energies · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚠️ Guarantee on the JV's ₹460cr facility raised from 74% to 100% (→ ~₹660cr of guarantees vs ~₹763cr net worth); RPT postal ballot · (earlier: 🟢🟢 THE FUNDING QUESTION IS BEING ANSWERED — the Actis divestment is executing: two first tranches received on subsidiaries with ~₹501cr of combined enterprise value, plus a promoter pledge release · (earlier: 🟢🟢 Two MSEDCL LOAs for 900 MW / 1800 MWh of BESS — ~₹3,870cr over 15 years, about 1.4x market cap; funding is now the whole question. Stock +13% to ₹308 · (earlier in window: ₹309cr of new EPC orders; ₹4,500cr green-hydrogen MoU; ~₹540cr of corporate guarantees approved (₹340cr on the ₹460cr SBI facility for the 234 MW floating-solar JV); 1:5 split effective; stock ₹272)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 16-Jul-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🔴 Guarantees ₹1,640cr (mgmt) — ₹700cr watch trigger fired, flagged; H1 PAT mostly the Actis sale; main-board migration · (earlier: 🆕 🟡 Five CBG plants approved — ₹750cr more capex, no funding plan stated · (earlier: 🆕 ⚪ Four step-down SPVs incorporated · (earlier: 🆕 ⚪ CRISIL A−/Stable reaffirmed; new SPV Truere OPL New Energies · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚠️ Guarantee on the JV's ₹460cr facility raised from 74% to 100% (→ ~₹660cr of guarantees vs ~₹763cr net worth); RPT postal ballot · (earlier: 🟢🟢 THE FUNDING QUESTION IS BEING ANSWERED — the Actis divestment is executing: two first tranches received on subsidiaries with ~₹501cr of combined enterprise value, plus a promoter pledge release · (earlier: 🟢🟢 Two MSEDCL LOAs for 900 MW / 1800 MWh of BESS — ~₹3,870cr over 15 years, about 1.4x market cap; funding is now the whole question. Stock +13% to ₹308 · (earlier in window: ₹309cr of new EPC orders; ₹4,500cr green-hydrogen MoU; ~₹540cr of corporate guarantees approved (₹340cr on the ₹460cr SBI facility for the 234 MW floating-solar JV); 1:5 split effective; stock ₹272))))))))</span></summary>
 <div class="upd-body">
+
+**🔴 24-Nov → 10-Dec-2026 — H1 call: guarantees ₹1,640cr on management's own figure — the ₹700cr watch trigger has fired; main-board migration approved**
+**The H1FY27 analyst meet (~25-Nov) has an official transcript (filed 1-Dec, read: opening remarks and the full Q&A on guidance, margins, debt, receivables and the related-party trade).** Answering a question that cited ₹71,640cr of guarantees, management said: *"if I look at my books correctly, it is ₹1,640 crore"*, and that obligations end when a project company is sold. **The profile's ₹660cr was my running sum of board approvals; the company's own number is about 2.5× that, against ~₹900cr of net worth.** On 27-Nov the Board added another guarantee — for Tata Capital's ≤₹50cr term loan to step-down WOS Solaredge Energy. **H1 profit was mostly one asset sale:** the 110 MW Actis portfolio (EV ₹501cr) gave PBT ₹39cr / PAT ₹34.89cr, and *"10% we have recognized from the EPC projects, and the rest is from the Actis deal."* Finance cost ~₹63cr vs ~₹20cr (NCDs). Receivables ₹671cr → ₹935cr (≈ H1 revenue; "30–40% already received"), payables ₹210cr → ₹693cr on 90–180-day LCs, inventory ₹41cr → ₹244cr. **Guidance:** 40–50% FY27/FY28 growth "holds" but *"subject to market conditions"*; the ₹1,000cr FY28 PAT is *"an aspiration, not formal guidance"*. A related-party module purchase via Nexaum (owned by Anirudh Saraswat's relatives) was explained as <1% margin with 180-day credit to Oriana. **Board (27-Nov): migrate from NSE Emerge to the NSE and BSE main boards** (postal ballot notice 7-Dec). Orders: ₹6.07cr 200 kW methanol-to-power fuel-cell EPC at IIT Gandhinagar (30-Nov); a 10 MW BESCOM CM-SKY solar BOO at ₹3.19/kWh for 25 years (4-Dec).
+> **Why it matters:** **🔴 TRIGGER FIRED — FLAGGED FOR RAJAT, NOT APPLIED.** Risk 11's watch line was "total guarantees above ~₹700cr, or any invocation". On management's own spoken figure it is ₹1,640cr (no invocation reported). The rest of the call points the same way: earnings quality (H1 PAT ≈ one asset sale), working capital funded by suppliers, and guidance re-worded from target to aspiration. The migration is a positive for liquidity and governance. Card High vs profile MH was settled at MH on 27-Nov.
+
+*Sweep: NSE announcements (SME — StockScans lags here, CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟡 18 → 25-Nov-2026 — Five biogas (CBG) plants approved — ₹750cr more capex; investor meet 23-Nov**
 **19-Nov (NSE; not yet on StockScans): five compressed-biogas projects of 22 TPD each (110 TPD) approved under the GOBARdhan scheme by MoPNG**, in Jhansi and Kheri (UP), Banas Kantha (Gujarat), Buldhana (Maharashtra) and Ujjain (MP), through five subsidiaries — **₹150cr each, ₹750cr in all.** Investor/analyst meeting held 23-Nov (notices 18 and 21-Nov) and a presentation filed the same day.
@@ -104,17 +110,17 @@ Memorandum recording the company's **intent** to invest ~₹4,500cr in an integr
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Power generation +21.6% YoY in October. the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago; imported modules and cells get cheaper.
+**Read (10-Dec-2026, mine, not management's):** power generation +21.6% YoY in October. the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; imported modules, cells and batteries get cheaper.
 
 **How cost moves reach profit:** Solar modules and battery cells are not tracked. EPC contracts are fixed-price (my inference).
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.26 ₹ per $) | Input cost | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
-| Production - Electricity (YoY, Oct 26) | Demand driver | — | +14.9% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
+| USD/INR (92.705 ₹ per $) | Input cost | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| Production - Electricity (YoY, Oct 26) | Demand driver | — | +15.3% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
 
@@ -123,11 +129,29 @@ Memorandum recording the company's **intent** to invest ~₹4,500cr in an integr
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
 <!-- FACTORS:END -->
+
+## 🔄 Refresh Log — 10-Dec-2026 (H1FY27 analyst meet — official transcript read)
+
+*Sources: transcript of the H1FY27 analyst/investor meet (recording link filed 25-Nov; transcript filed on NSE 1-Dec-2026, ~100k characters; read: opening remarks and the whole Q&A on guidance, margins, debt and guarantees, receivables and payables, and the related-party trade); NSE filings 27-Nov (migration, guarantee, auditor), 30-Nov (IIT Gandhinagar order), 4-Dec (BESCOM PPA), 7–8-Dec (postal ballot). The format was a moderated Q&A in which questions sent in advance were read out and answered.*
+
+**🔴 The guarantee number the profile was tracking is far larger than the profile thought.** Asked about a reported ₹71,640cr of guarantees and exposure, management answered: *"₹71,000 crore is not even the value of our company. So, if I correlate the ₹71,640 crore figure, and if I look at my books correctly, it is ₹1,640 crore, so somehow it is a mistake. All the obligations end upon the sale of the project."* **The profile's ~₹660cr was my running sum of board approvals; on the company's own spoken figure it is ₹1,640cr — about 1.8x the ~₹900cr net worth management cited on the same call.** On 27-Nov the Board added a guarantee for Tata Capital's ≤₹50cr loan to step-down WOS Solaredge Energy. **Risk 11's watch line (guarantees above ~₹700cr, or any invocation) has been crossed. Flagged for Rajat; not applied.** No invocation was mentioned.
+
+**H1 profit was mostly one asset sale.** The 110 MW portfolio sold to Actis at an enterprise value of ₹501cr gave **PBT ₹39cr / PAT ₹34.89cr**, and *"Of the total PAT, 10% we have recognized from the EPC projects, and the rest is from the Actis deal."* An analyst put H1 at revenue +28% and PAT +12%, with PAT margin 3.5% against 15.6% — explained by finance cost of ~₹63cr against ~₹20cr after NCD raises to build assets for later sale. Remaining Actis tranche *"December or January"*; FY27 monetisation target 500 MWp (EBITDA on those ~₹250cr).
+
+**Guidance softened in wording.** The 40–50% FY27/FY28 growth *"holds now"* but is *"subject to market conditions"*; **the ₹1,000cr FY28 PAT is *"an aspiration, not formal guidance"***. An analyst noted CRISIL's rating assumes 8–12% FY27 growth. FY30 ambitions restated: solar EPC 6 GW, IPP 2.5 GW, BESS 20 GWh (up from 3.5 GWh); BESS won ~2 GWh (MSEDCL, 15-year, single-cycle) plus a 500+ MWh merchant project; MOOWR duty deferral is what makes the BESS bids viable.
+
+**Working capital is funded by suppliers.** Receivables ₹671cr → ₹935cr (≈ H1 revenue; *"almost 30% to 40% has already been received"*, PSU/A-to-AAA customers, discom:private 60:40, no bad debts); payables ₹210cr → ₹693cr on 90–180-day LCs and bill discounting; inventory ₹41cr → ₹244cr; current liabilities ~₹1,010cr.
+
+**Related-party trade explained, not removed.** Modules for the Cosmic SPV (Maharashtra) were bought through **Nexaum, a promoter-group company owned by Anirudh Saraswat's relatives**, at *"a margin of less than 1%, while Oriana is getting the benefit of 180 days' credit"*.
+
+**Corporate actions.** **27-Nov: Board approved migrating from NSE Emerge to the NSE and BSE main boards** (postal ballot notice 7-Dec); secretarial auditor re-appointed. **30-Nov:** ₹6.07cr (incl. GST) EPC for a 200 kW methanol-to-power fuel-cell plant at IIT Gandhinagar. **4-Dec:** 10 MW BESCOM CM-SKY solar on build-own-operate at ₹3.19/kWh for 25 years.
+
+**🔁 Conviction: MEDIUM-HIGH (Under Watch) — the watch trigger has fired; flagged for Rajat, not applied.** What the call adds: earnings quality (H1 PAT ≈ the Actis gain), supplier-funded working capital, guarantees ~1.8x net worth, a related-party purchase channel, and target language softened to aspiration. What it subtracts: the main-board migration improves liquidity and governance obligations; monetisation is real (Actis paid). *My recommendation for Rajat's decision: MEDIUM-HIGH → MEDIUM on the fired trigger, re-test at the FY27 audited balance sheet (guarantees in the notes, operating cash after payables).*
 
 ## 🔄 Refresh Log — 18-Nov-2026 (H1FY27 fold-in — filings only; no earnings call held)
 
@@ -156,6 +180,8 @@ Memorandum recording the company's **intent** to invest ~₹4,500cr in an integr
 - **Weighted ≈ +52%** *(0.55 × 48 + 0.25 × 143 − 0.20 × 52)*. **The distribution is wide by design (§0A rule 7).**
 
 **🔁 Conviction: HELD at MEDIUM-HIGH (Under Watch).** Trigger — guarantees above ~₹700cr or any invocation — **not fired** (~₹660cr, no invocation). **Added to the watch:** H2 operating cash *without* a further rise in payables; the ₹0.02-lakh tax-paid line.
+
+> 🔴 **10-Dec-2026: the trigger has fired on management's own figure (₹1,640cr) — see the Refresh Log at the top. Flagged for Rajat; not applied.**
 
 **📢 Community Pulse:** no H1 call to read; the 16-Jul refresh's ValuePickr scan stands (not re-run this pass — stated as a gap).
 
@@ -500,6 +526,8 @@ Weighted return: **~85% over 2 years** — very attractive.
 
 **🆕 Risk 11 — Contingent liabilities from subsidiary financing (NEW — 19-Sep-2026).** Between 1-Aug and 14-Sep the Board approved guarantees of ~₹45cr, ₹148cr, ₹6cr and up to 74% of a ₹460cr SBI working-capital facility (~₹340cr, repayable on demand) for the 234 MW DVC floating-solar JV — about ₹540cr, or ~70% of March-2026 net worth, plus up to ₹118cr of new equity into three subsidiaries. **Watch:** total guarantees above ~₹700cr, any invocation, and shareholder approval of the SBI guarantee.
 
+> ⚠️ **MATERIALIZED (10-Dec-2026) — the watch line is crossed:** management put guarantees at **₹1,640cr** on the H1 call (*"if I look at my books correctly, it is ₹1,640 crore"*) against ~₹900cr of net worth; plus a new guarantee for Tata Capital's ≤₹50cr loan to Solaredge Energy (27-Nov). No invocation mentioned. **Flagged for Rajat; not applied.**
+
 > **⚠️ ACCUMULATING (21-Oct-2026)** — the Board raised the Oriana Usolar JV guarantee from 74% to **100% of the ₹460cr facility** (6-Oct), taking guarantees to **~₹660cr** against ~₹763cr of net worth *(my arithmetic)*, subject to shareholder approval.
 
 ---
@@ -517,6 +545,8 @@ Weighted return: **~85% over 2 years** — very attractive.
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** H1FY27 analyst-meet transcript (NSE, 1-Dec-2026; `tools/refresh_sweep/work/pdf_dec10/oriana/ORIANA_01122026234404_Oriana_Transcript_011226.pdf`), read: opening remarks and full Q&A; NSE filings 25-Nov (recording link), 27-Nov (migration, Tata Capital guarantee, auditor), 30-Nov (IIT Gandhinagar fuel-cell EPC), 4-Dec (BESCOM PPA), 7–8-Dec (postal ballot).
 
 - **🆕 H1FY27 (18-Nov-2026 fold-in, filings only — no call held):** results, statements and earnings-release deck 14-Nov (**cash-flow and segment pages rendered and read**); postal-ballot results 12-Nov; USOLAR guarantee revision 6-Oct; CRISIL reaffirmation 31-Oct; step-down-SPV filings 5–12 Nov; Screener consolidated 18-Nov-2026 (intraday).
 

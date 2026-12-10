@@ -8,11 +8,17 @@
 > **📌 Fetch note worth carrying: Avalon hosts its transcripts on its own IR site, not on BSE or NSE.** The exchange filing is a **cover letter with a link** — the 11-Aug-2026 Q1FY27 filing extracts to 1,466 characters of letterhead pointing at `avalontec.com`. **An exchange-feed-only scan would conclude Avalon files no transcripts.** `curl` reaches the IR site directly. Screener's concall links point to `avalontec.com` for transcripts and to BSE only for decks. **Don't assume the BSE UUID pattern covers every stock.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 1,674** · market cap ₹ 11,202 Cr. · P/E 75.3x · ROCE (TTM) 19.8 % · ROE (TTM) 18.6 % · 52-wk ₹ 2,618 / 777 · **vs ₹2,184 at baseline (-23.4%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 2,167** · market cap ₹ 14,498 Cr. · P/E 97.5x · ROCE (TTM) 19.8 % · ROE (TTM) 18.6 % · 52-wk ₹ 2,618 / 777 · **vs ₹2,184 at baseline (-0.8%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 🟡 Q2 ₹525cr, guide raised; H1 operating cash ₹10cr — held M (UW: valuation + cash) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 ₹425cr warrants to Zollner Elektronik AG at ₹2,193 (above market); promoter trusts holding 9.42% apply to become public · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟡 Zollner Avalon JV company incorporated; promoter block sale formally disclosed (44.4% → 40.4%) · (earlier: 🔴 A promoter group is selling ~6% via block deal — Bhaskar Srinivasan and two family trusts sold 2.00% EACH; Kunhamed Bicha's group is NOT selling · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: Joint venture with Zollner Elektronik AG (Zollner 51% / Avalon 49%); Chairman-MD re-appointed for five years from Jul-2027 and a new independent director; stock +16% to 127x)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟡 Q2 ₹525cr, guide raised; H1 operating cash ₹10cr — held M (UW: valuation + cash) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 ₹425cr warrants to Zollner Elektronik AG at ₹2,193 (above market); promoter trusts holding 9.42% apply to become public · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟡 Zollner Avalon JV company incorporated; promoter block sale formally disclosed (44.4% → 40.4%) · (earlier: 🔴 A promoter group is selling ~6% via block deal — Bhaskar Srinivasan and two family trusts sold 2.00% EACH; Kunhamed Bicha's group is NOT selling · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: Joint venture with Zollner Elektronik AG (Zollner 51% / Avalon 49%); Chairman-MD re-appointed for five years from Jul-2027 and a new independent director; stock +16% to 127x))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 49 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** No filings. Media: HSBC initiated Buy (TP ₹2,250, 26-Nov) and JPMorgan upgraded to Neutral (27-Nov) — broker views, not company news; stock +18% since 27-Nov.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟡 18 → 25-Nov-2026 — Q2FY27 call read — ₹525cr, guidance raised to ~30%; but H1 operating cash ₹10cr and debt +₹115cr**
 **Q2FY27 (official transcript from avalontec.com — the exchange filing is a cover letter only):** revenue **₹525cr** (+37%, +8.5% QoQ), EBITDA 12.6%, PAT ₹40cr; FY27 guidance **raised to ~30%**; order book ₹2,367cr, Q2 intake ~₹684cr. **Operating cash −₹22cr in Q2, +₹10cr in H1** (~8% of EBITDA); debt ₹196cr → ₹311cr. Zollner JV (49%, option to 51%) and **₹425cr of warrants to Zollner approved at the 21-Nov EGM**. 25 acres at Oragadam (~₹53–54cr).
@@ -96,10 +102,10 @@ Screener P/E 127x (was 109x), ROCE 19.3%, ROE 16.5%; market cap ₹16,973cr; pro
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago; most revenue is export.
+**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; most revenue is export.
 
 **How cost moves reach profit:** Component prices are not tracked.
 
@@ -107,14 +113,14 @@ Screener P/E 127x (was 109x), ROCE 19.3%, ROE 16.5%; market cap ₹16,973cr; pro
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.26 ₹ per $) | FX (export revenue) | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
+| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: 59% exports, with US manufacturing (profile).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

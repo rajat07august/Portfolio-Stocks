@@ -4,11 +4,17 @@
 **Thesis current as of: 18-Sep-2026 · Tracking since: 18-Sep-2026**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 978** · market cap ₹ 2,051 Cr. · P/E 52.3x · ROCE (TTM) 18.7 % · ROE (TTM) 14.7 % · 52-wk ₹ 1,148 / 445 · **vs ₹1,094 at baseline (-10.6%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,403** · market cap ₹ 2,943 Cr. · P/E 75.0x · ROCE (TTM) 18.7 % · ROE (TTM) 14.7 % · 52-wk ₹ 1,445 / 445 · **vs ₹1,094 at baseline (+28.2%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 18-Sep-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ Promoter inter-se gift (13.26%), total unchanged · (earlier: 🆕 🟢 51:49 ASW JV with TKMS ATLAS ELEKTRONIK; board 13-Nov · (earlier: 🆕 ⚪ Quiet — verified · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: Two trading-window closures only · (earlier: No filings since the profile was written))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 18-Sep-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🔴 Order book ₹493cr (down from ₹551cr); stock +44%, BSE price query · (earlier: 🆕 ⚪ Promoter inter-se gift (13.26%), total unchanged · (earlier: 🆕 🟢 51:49 ASW JV with TKMS ATLAS ELEKTRONIK; board 13-Nov · (earlier: 🆕 ⚪ Quiet — verified · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: Two trading-window closures only · (earlier: No filings since the profile was written)))))))</span></summary>
 <div class="upd-body">
+
+**🔴 24-Nov → 10-Dec-2026 — Order book fell to ₹493cr (₹551cr in July) while the stock rose 44% in two weeks; BSE asked why**
+**The Q2/H1 investor deck (30-Nov) gives the order book at 30-Sep-2026: ₹493.01cr** of executable orders (new construction, refit, through-life support). **The profile's last figure was ₹551cr at 3-Jul-2026** — a 10.5% fall in a quarter in which ~₹118cr was billed, so Q2 inflow was roughly ₹60cr *(my arithmetic)*. The deck's H1 (Ind AS, first time): revenue **₹123.28cr** (+18.4%), PAT **₹26.15cr** (+39.1%), **operating cash +₹50.59cr**, cash ₹87.98cr. Q1 revenue was only ₹5.22cr and Q2 ₹118.06cr. *Correction: the 18-Nov fold-in labelled Screener's 118 / 30 as H1 — those are Q2 figures.* **5-Dec: BSE sought clarification on the price movement; the CFO replied there is no pending price-sensitive information and the move is "purely market driven".** The stock went from ₹977 (27-Nov close) to ₹1,403 (9-Dec close), near its ₹1,445 52-week high, about 76x trailing earnings.
+> **Why it matters:** **🔴 The book is shrinking just as the price runs.** Cash conversion improved (the profile's central worry), but the forward visibility the bull case leans on went down, not up. A +44% move with no filing behind it and an exchange query is a reason to be careful, not to chase. No conviction change — flagged.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — Promoter inter-se gift of 13.26% to Gautam Makker, proposed for 2-Dec**
 **24-Nov Reg 10(5) notice: Gautam Makker to receive 27,80,300 shares (13.26%) by gift from his mother Sheeila Makker and father Niranjandev Makker on 2-Dec-2026.** Promoter group total unchanged at 68.10%; his own holding goes 20.77% → 34.03%.
@@ -78,10 +84,10 @@ Swept **BSE** (543920 — CFF is not NSE-listed): zero announcements.
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago; context for a defence-marine supplier.
+**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; context for a defence-marine supplier that imports euro-priced components.
 
 **How cost moves reach profit:** 'The foreign currency exposure of the company is not hedged' (profile); the direction is not disclosed.
 
@@ -89,14 +95,14 @@ Swept **BSE** (543920 — CFF is not NSE-listed): zero announcements.
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.26 ₹ per $) | Proxy / context | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ context | Yahoo Finance · 25-Nov-2026 |
+| USD/INR (92.705 ₹ per $) | Proxy / context | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ context | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Unhedged foreign-currency exposure (profile).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -417,6 +423,8 @@ The company was incorporated on 16-Feb-2012 as **Flash Forge Fluid Control Pvt L
 
 **1. 🔴 The cash never arrives.** Four consecutive years of negative CFO totalling −₹65cr on ₹90cr of PAT; working-capital days 140 → 319. **If the model cannot fund itself at ₹200cr of revenue, it will not at ₹400cr** — and the gap will be filled by dilution.
 
+> ✅ **TRACKING WELL (10-Dec-2026):** H1FY27 operating cash **+₹50.59cr** (deck), cash ₹87.98cr. One half-year; the four-year record is the test.
+
 **2. 🔴 Dilution is the funding model.** ₹173.6cr raised in two years. The AGM has approved up to ₹1,000cr of non-fund-based limits; main-board status makes a larger QIP straightforward. **Base and bull cases assume no further dilution; history says otherwise.**
 
 **3. 🔴 Undisclosed supplier advances.** ₹44.0cr — 21% of revenue, +76% in a year — with no counterparty named. **Almost certainly foreign OEM prepayments; but "almost certainly" is my inference, and it is the balance-sheet line with the least disclosure.**
@@ -430,6 +438,8 @@ The company was incorporated on 16-Feb-2012 as **Flash Forge Fluid Control Pvt L
 **7. 🟡 The margin mix is turning.** Gross margin 60.1% → 52.4% as sonar hardware replaced services. If fixed-cost absorption stops improving, EBITDA margin follows.
 
 **8. 🟡 Order book is not growing.** ₹600cr+ (Dec-24) → ₹551cr (Jul-26). Execution of LFVDS is eating it faster than new awards refill it.
+
+> ⚠️ **MATERIALIZED (10-Dec-2026):** the Q2 deck gives **₹493.01cr at 30-Sep-2026**, down from ₹551cr at 3-Jul — Q2 inflow ≈ ₹60cr against ~₹118cr billed *(my arithmetic)*. The stock rose 44% in the two weeks to 9-Dec with no filing; BSE queried the move (5-Dec) and the company called it market-driven.
 
 **9. 🟡 Governance maturity.** Until two days ago, corporate-governance regulations did not apply; the audit fee is ₹3 lakh; the CFO came from the promoter group company. **Main-board compliance is untested.**
 

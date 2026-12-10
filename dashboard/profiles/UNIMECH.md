@@ -11,11 +11,17 @@
 > **🔴 THE ONE-PARAGRAPH VERSION.** Unimech makes the **tools that build and maintain jet engines** — a genuinely differentiated, 65%-gross-margin business with AS9100 certification, multi-year qualification cycles and real switching costs. It listed in December 2024, guided **+40% revenue growth for FY26, and delivered −1%** when US tariffs hit 50% and its customers stopped restocking. It has since spent **₹450cr — essentially its entire IPO treasury — buying Hobel Bellows**, a 50%-EBITDA-margin business, at 7x EBITDA. The stock trades at **105x earnings and 10.3x book on an 11.2% ROCE**, and **roughly half of reported pre-tax profit is interest income, not operations.** **The ₹1,000cr-by-FY29 target that would justify the multiple has not been mentioned on any of the last three calls.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 1,750** · market cap ₹ 8,909 Cr. · P/E 101.1x · ROCE (TTM) 14.0 % · ROE (TTM) 11.2 % · 52-wk ₹ 2,026 / 695 · **vs ₹1,491 at baseline (+17.4%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,955** · market cap ₹ 9,952 Cr. · P/E 112.9x · ROCE (TTM) 14.0 % · ROE (TTM) 11.2 % · 52-wk ₹ 2,026 / 695 · **vs ₹1,491 at baseline (+31.1%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: revenue +98%, PAT +103%; order book ₹855cr (8x); Honeywell LTA · (earlier: 🆕 ⚪ Q2 call 28-Oct · (earlier: ⚪ Routine filings only · (earlier: 🟢🟢 Saudi JV funded and controlled — SAR 15.30m (~₹39.4cr) infused for 51% of Kanoo Unimech, with a second equal tranche to follow · (earlier: Nothing filed; the five late-disclosed SMP departures remain the open item · (earlier in window: 🔴 Five senior managers' exits disclosed up to 13 months late ('inadvertent error'); CARE assigns Issuer Rating A/Stable; ₹3cr more into Dheya, on whose board the CMD and a WTD sit; stock +6.7%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟡 Surface-engineering venture (75.98% of Aurai; ~₹45cr incl. debt) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: revenue +98%, PAT +103%; order book ₹855cr (8x); Honeywell LTA · (earlier: 🆕 ⚪ Q2 call 28-Oct · (earlier: ⚪ Routine filings only · (earlier: 🟢🟢 Saudi JV funded and controlled — SAR 15.30m (~₹39.4cr) infused for 51% of Kanoo Unimech, with a second equal tranche to follow · (earlier: Nothing filed; the five late-disclosed SMP departures remain the open item · (earlier in window: 🔴 Five senior managers' exits disclosed up to 13 months late ('inadvertent error'); CARE assigns Issuer Rating A/Stable; ₹3cr more into Dheya, on whose board the CMD and a WTD sit; stock +6.7%))))))))</span></summary>
 <div class="upd-body">
+
+**🟡 24-Nov → 10-Dec-2026 — Enters surface engineering: 76% of a new company, ~₹45cr total commitment**
+**26-Nov: wholly owned subsidiaries Hobel Bellows and Innomech signed definitive agreements to take 75.98% of Aurai Technologies** (incorporated 17-Jun-2026, no financials yet; founder Nayan Chirala keeps 24.02%). Total commitment ~₹45cr: ~₹16.21cr equity from Unimech's subsidiaries, the rest debt (Hobel may lend). Surface engineering and metal finishing; completion in about seven months.
+> **Why it matters:** An adjacent capability for aero tooling, built from scratch rather than bought — small, and execution-dependent.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -91,10 +97,10 @@ Screener P/E 112x, ROCE 11.2%, ROE 8.0%; market cap ₹8,100cr; promoter 79.82%;
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago; almost all revenue is export tooling.
+**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; almost all revenue is export tooling.
 
 **How cost moves reach profit:** Export tooling priced in dollars (profile).
 
@@ -102,14 +108,14 @@ Screener P/E 112x, ROCE 11.2%, ROE 8.0%; market cap ₹8,100cr; promoter 79.82%;
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.26 ₹ per $) | FX (export revenue) | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
+| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Export-led aerospace tooling (profile).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

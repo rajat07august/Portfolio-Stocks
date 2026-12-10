@@ -4,11 +4,17 @@
 **Conviction: MEDIUM-LOW** · CMP ₹5,146 · Mcap ₹3,942 Cr · Trailing P/E **42.7x** · ROCE 7.85% · ROE 5.75%
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 4,523** · market cap ₹ 3,464 Cr. · P/E 27.6x · ROCE (TTM) 10.6 % · ROE (TTM) 10.1 % · 52-wk ₹ 5,760 / 3,185 · **vs ₹5,146 at baseline (-12.1%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 4,461** · market cap ₹ 3,415 Cr. · P/E 27.2x · ROCE (TTM) 10.6 % · ROE (TTM) 10.1 % · 52-wk ₹ 5,760 / 3,185 · **vs ₹5,146 at baseline (-13.3%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 15-Sep-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Brand press releases only · (earlier: 🆕 ⚪ Quiet — verified · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 ₹49.2cr debottlenecking capex; ₹34.44cr received from TASL capital reduction · (earlier: 🟡 ₹17.53cr state-tax show-cause notice for AY2022-23 (tax ₹8.05cr); AGM passed · (earlier: No filings since the profile was written; stock −9.6%))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 15-Sep-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ ₹2.4cr GST demand (appeal) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Brand press releases only · (earlier: 🆕 ⚪ Quiet — verified · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 ₹49.2cr debottlenecking capex; ₹34.44cr received from TASL capital reduction · (earlier: 🟡 ₹17.53cr state-tax show-cause notice for AY2022-23 (tax ₹8.05cr); AGM passed · (earlier: No filings since the profile was written; stock −9.6%)))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — ₹2.4cr GST order on FY23 input credit; will appeal**
+**7-Dec: GST order-in-original (Thiruvananthapuram) on excess input credit for FY23 — ₹2.40cr (tax ₹2.18cr, penalty ₹0.22cr) plus interest;** to be appealed.
+> **Why it matters:** Immaterial.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -76,21 +82,21 @@ Swept both NSE and BSE: zero announcements.
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Rubber has turned up: TSR20 +19.2% over three months (+5.8% in the month), RSS3 +1.8%; Brent front-month ~$88 (−23.7% in the month, 25.3% below its 52-week high; the World Bank's October average was ~$125, so sources still disagree on level). Two-wheeler retail −28.4% YoY in October and tractors −15.5% (Sep): demand and cost both against it this month.
+**Read (10-Dec-2026, mine, not management's):** Rubber eased in the month — TSR20 −5.1%, RSS3 −5.3% — leaving TSR20 +8.0% over three months, still near its high. Brent front-month ~$88 (−4.3% in the month, −18.6% over three months, 26% below its 52-week high; the World Bank's November average was $95, down from ~$125 in October). Two-wheeler retail +28.0% YoY in November; tractors −15.5% (Sep).
 
 **How cost moves reach profit:** No contractual pass-through; replacement prices are raised after the fact. The FY26 MD&A says FY27 opened with an 'unprecedented increase in raw material prices' (profile).
 
-**Sensitivity:** raw materials were **58.0% of sales in FY26** (FY25: 58.0%, Screener). A 10% move across the whole raw-material bill is worth about **580 bps of margin before any pass-through**. The tracked inputs averaged **+10.5% over three months**, which would be roughly **609 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **58.0% of sales in FY26** (FY25: 58.0%, Screener). A 10% move across the whole raw-material bill is worth about **580 bps of margin before any pass-through**. The tracked inputs averaged **+3.1% over three months**, which would be roughly **180 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Rubber, RSS3 (monthly avg) (2.83 $/kg) | Input cost | +2.9% | +1.8% | +41.5% | -1.0% | ⚪ flat | World Bank Pink Sheet · 2026M10 |
-| Rubber, TSR20 (monthly avg) (2.55 $/kg) | Input cost | +5.8% | +19.2% | +49.1% | +0.0% | 🔴 headwind | World Bank Pink Sheet · 2026M10 |
-| Brent crude (88.38 $/bbl) | Proxy / context | -23.7% | +0.6% | +41.5% | -25.3% | ⚪ context | Yahoo Finance · 25-Nov-2026 |
-| Two Wheeler - Retail Sales (YoY, Oct 26) | Demand driver | — | +8.1% | -28.4% | — | 🔴 headwind | Tijori macro (India) · Oct 26 |
+| Rubber, RSS3 (monthly avg) (2.68 $/kg) | Input cost | -5.3% | -1.8% | +32.0% | -6.3% | ⚪ flat | World Bank Pink Sheet · 2026M11 |
+| Rubber, TSR20 (monthly avg) (2.42 $/kg) | Input cost | -5.1% | +8.0% | +41.5% | -5.1% | 🔴 headwind | World Bank Pink Sheet · 2026M11 |
+| Brent crude (87.6 $/bbl) | Proxy / context | -4.3% | -18.6% | +40.8% | -26.0% | ⚪ context | Yahoo Finance · 10-Dec-2026 |
+| Two Wheeler - Retail Sales (YoY, Nov 26) | Demand driver | — | +10.9% | +28.0% | — | 🟢 tailwind | Tijori macro (India) · Nov 26 |
 | Tractor Sales (YoY, Sep 26) | Demand driver | — | +3.8% | -15.5% | — | 🔴 headwind | Tijori macro (India) · Sep 26 |
 
 **Why each factor is here:**
@@ -98,13 +104,13 @@ Swept both NSE and BSE: zero announcements.
 - **Rubber, RSS3 (monthly avg)**: Natural rubber; roughly two-thirds of the selling price is raw material (profile).
 - **Rubber, TSR20 (monthly avg)**: Second natural-rubber grade (same).
 - **Brent crude**: Synthetic rubber, carbon black and process oils are crude-derived (profile).
-- **Two Wheeler - Retail Sales (YoY, Oct 26)**: 2W/3W tyres are the core OEM and replacement book (profile).
+- **Two Wheeler - Retail Sales (YoY, Nov 26)**: 2W/3W tyres are the core OEM and replacement book (profile).
 - **Tractor Sales (YoY, Sep 26)**: Off-highway and farm tyres (profile).
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -426,7 +432,7 @@ FY26 actual capex was **₹106.09 Cr**; the approved pipeline is **₹430 Cr**.
 
 1. **🔴 Raw materials, flagged by management as "unprecedented."** Two-thirds of the selling price. This is the dominant near-term variable and it is entirely exogenous.
 
-   > 📈 **Factor check 25-Nov-2026:** Rubber turned up: TSR20 +19.2% over three months to 25-Nov (+5.8% in the month). *(Numbers and sources: Input & factor check, at the top.)*
+   > 📈 **Factor check 10-Dec-2026:** Rubber eased in the month to 10-Dec (TSR20 −5.1%, RSS3 −5.3%) but TSR20 is still +8.0% over three months, near its high. *(Numbers and sources: Input & factor check, at the top.)*
 
 2. **🔴 The multiple.** 42.7x trailing on a 7.85% ROCE, against a peer group at 12-30x on 11-19% ROCE. Multiple compression alone can produce the bear case without a single operational miss.
 3. **🔴 A decade of margin erosion that has not yet been explained.** PBDIT/sales 14.5% → 8.0%, RONW 28.5% → 7.3%. Two good quarters do not reverse a ten-year trend, and no management commentary exists to say what changed or what will change it.

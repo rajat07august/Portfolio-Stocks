@@ -12,11 +12,17 @@
 > **🔴 Concall gate: NOT APPLICABLE — PARAS holds no earnings calls.** Across **424 NSE filings**, the only transcript-type disclosure is from **7-Oct-2022**. **There is no Q1FY27 earnings call, no investor presentation, and no order-book disclosure** — the results filing was checked directly (`order book`: **0 mentions**). `Fetched Concalls/PARAS/` contains **only investor decks**, the most recent from **Feb-2026**. *This is a source limit, not a fetch failure — and it shapes every judgement below.*
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 1,258** · market cap ₹ 10,137 Cr. · P/E 97.4x · ROCE (TTM) 18.2 % · ROE (TTM) 13.9 % · 52-wk ₹ 1,585 / 580 · **vs ₹1,281 at baseline (-1.8%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,524** · market cap ₹ 12,285 Cr. · P/E 118.0x · ROCE (TTM) 18.2 % · ROE (TTM) 13.9 % · 52-wk ₹ 1,639 / 580 · **vs ₹1,281 at baseline (+19.0%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 13-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟡 Q2: revenue +42%, PAT +63%; postal ballot on material RPTs with Paras Anti-Drone · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: 🟢 ₹26.59cr DRDO order — Lead System Integrator for the optics unit of a hyperspectral Earth-observation payload · (earlier: No material filings in the window; 1 routine item(s) · (earlier in window: No company event beyond investor-conference meetings and the FY26 annual report; stock +7% to ₹1,373 at ~120x)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 13-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟡 Airbus UAS exclusive partner (36 months, no order); RPT passed with 46% of institutions against · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟡 Q2: revenue +42%, PAT +63%; postal ballot on material RPTs with Paras Anti-Drone · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: 🟢 ₹26.59cr DRDO order — Lead System Integrator for the optics unit of a hyperspectral Earth-observation payload · (earlier: No material filings in the window; 1 routine item(s) · (earlier in window: No company event beyond investor-conference meetings and the FY26 annual report; stock +7% to ₹1,373 at ~120x))))))))</span></summary>
 <div class="upd-body">
+
+**🟡 24-Nov → 10-Dec-2026 — Exclusive Airbus drone partner for MoD/MHA tenders; RPT resolution passed with 46% of institutions against**
+**3-Dec: Teaming Agreement with Aerovel, Airbus Helicopters and Airbus India — PARAS becomes the exclusive Indian commercial and industrial partner for Airbus' uncrewed aerial systems (U030 Flexrotor, Capa X, Aliaca, VSR700, U145) and prime contractor for upcoming MoD and MHA tenders, for 36 months.** Transfer of technology starts with local assembly of the U030 Flexrotor, targeting up to 60% indigenisation; a demonstration unit will be placed in India. No order value — it is a right to bid. (The 4-Dec revised release only corrected the Airbus quote's attribution.) **4-Dec postal ballot: material related-party transactions with subsidiary Paras Anti-Drone Technologies passed with 54.67% in favour overall — institutions 54.25% for, 45.75% against** (67% of institutional shares voted; promoters, being interested, did not vote). 3-Dec: sold its 47.5% in associate Krasny Paras for ₹52.25 lakh (0.12% of revenue).
+> **Why it matters:** **A credible platform partner for the drone tenders — but nothing is won yet,** and 36 months of exclusivity sets the clock. **The RPT vote is the governance signal: nearly half the institutional votes went against a promoter-interested resolution.** The semiconductor-funding risk (Risk 2) is untouched.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — Routine filings only**
 **Routine filings only:** analyst / investor-meet intimation only.
@@ -83,10 +89,10 @@ Screener P/E 120x, ROCE 17.2%, ROE 12.4%; market cap ₹11,062cr; promoter 53.20
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** No traded input or demand series is tracked; the driver is defence ordering.
+**Read (10-Dec-2026, mine, not management's):** No traded input or demand series is tracked; the driver is defence ordering (the Airbus drone partnership is a right to bid, not an order).
 
 **How cost moves reach profit:** No tracked price or macro series drives this business directly. The driver is defence orders.
 
@@ -94,7 +100,7 @@ Screener P/E 120x, ROCE 17.2%, ROE 12.4%; market cap ₹11,062cr; promoter 53.20
 
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -504,11 +510,15 @@ FII **5.06% → 8.29%**, DII **1.24% → 3.04%**, public **40.52% → 35.46%**, 
 
 **Risk 3 — 🔴 The order book is unobservable.** **+6% in FY26 against 30.7% revenue growth, and undisclosed since.** *If pipeline conversion is stalling, 30-40% growth is not fundable — and there is no way to check.*
 
+> 🟢 **10-Dec-2026:** 36-month exclusive Teaming Agreement with Airbus (Aerovel, Airbus Helicopters, Airbus India) — PARAS is prime contractor for MoD/MHA drone tenders, ToT starting with the U030 Flexrotor (up to 60% indigenisation). **A right to bid, not an order; nothing enters the book until a tender is won.**
+
 **Risk 4 — 🔴 Cash conversion, and the working capital that growth demands.** **CFO/OP 48%, FCF −₹10cr, WC days 273, CCC 435 days.** *Improving from 501, but from an extreme base.* **Government payment cycles carry arbitrary delays, and working capital keeps rising with growth — roughly ₹300cr of additional working capital for every ₹200cr of incremental revenue on current ratios.** *There is also a persistent consolidated-versus-standalone operating cash flow gap worth watching.*
 
 **Risk 4b — 🟡 FII holding rose from 0.11% (Jun-2023) to 8.29%** — a fast build into a fast-rising stock.
 
 **Risk 5 — 🟡 New-venture creation outruns the balance sheet.** **Eight subsidiaries and four-plus JVs contributing 12% of revenue** — *"small and slow" is the biggest gap between narrative and numbers.*
+
+> ⚠️ **ACCUMULATING (10-Dec-2026):** the material RPT resolution with subsidiary Paras Anti-Drone Technologies passed on 4-Dec with **54.67% for overall — institutions 54.25% for, 45.75% against.** Nearly half the institutional vote opposed a promoter-interested transaction with a subsidiary.
 
 **Risk 6 — 🟡 Further promoter dilution.** Already **58.94% → 53.20%** via warrants. **Flat for three quarters, but a ₹6,200cr project is on the table.** *If another ₹500-800cr raise happens at ₹1,200-1,400, the promoter dilutes further from a bare majority.*
 

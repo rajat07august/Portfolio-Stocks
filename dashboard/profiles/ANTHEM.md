@@ -11,11 +11,17 @@
 > **🔴 THE ONE NUMBER TO CARRY.** **Three customers are 56.71% of revenue** (FY26; 61.18% in FY25). Anthem does not name them. Q1FY27 revenue fell **22.6% YoY** and management's explanation was *"timing shifts in deliveries to key customers."* **At 89x earnings, the concentration and the volatility are the same fact seen twice.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 957** · market cap ₹ 53,945 Cr. · P/E 87.8x · ROCE (TTM) 25.8 % · ROE (TTM) 18.7 % · 52-wk ₹ 989 / 579 · **vs ₹940 at baseline (+1.8%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,042** · market cap ₹ 58,702 Cr. · P/E 95.5x · ROCE (TTM) 25.8 % · ROE (TTM) 18.7 % · 52-wk ₹ 1,109 / 579 · **vs ₹940 at baseline (+10.9%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 3-Sep-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Official Q2 transcript filed 6-Nov · (earlier: 🆕 🟢 Q2: revenue +7.9% (+42% QoQ), EBITDA margin 50.6% incl. ₹59cr other income; H1 revenue −7.2% · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: Trading window closed; nothing material · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: The ₹127.68cr Upside Sharing Arrangement to three founders was settled on 8-Sep, as approved at the July AGM; stock −1.3%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 3-Sep-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟡 Promoter group sold 2.66% (~₹1,515cr) to SBI MF · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Official Q2 transcript filed 6-Nov · (earlier: 🆕 🟢 Q2: revenue +7.9% (+42% QoQ), EBITDA margin 50.6% incl. ₹59cr other income; H1 revenue −7.2% · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: Trading window closed; nothing material · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: The ₹127.68cr Upside Sharing Arrangement to three founders was settled on 8-Sep, as approved at the July AGM; stock −1.3%))))))))</span></summary>
 <div class="upd-body">
+
+**🟡 24-Nov → 10-Dec-2026 — Promoter group sold 2.66% (≈₹1,515cr) in one day; SBI MF the buyer**
+**8-Dec: three promoter-group holders each sold 50,00,000 shares (0.89%)** — Keerthi Trust and Swara Trust (trustee K Ravindra Chandrappa) and S Vijayalakshmi — **together 1.5 crore shares, 2.66%**, around ₹1,010 a share *(≈₹1,515cr, my arithmetic)*. Reg 29(2) letters filed 9-Dec; each held 57,04,868 shares (1.01%) before. **StockScans' bulk-deal table shows each seller selling 1 crore shares — twice the letters, and more than each held; it double-counts (as with AXISCADES), so the letters are used.** It lists **SBI Mutual Fund** buying 1.80 crore shares at ₹1,010; that quantity is unverified.
+> **Why it matters:** **A secondary sale by founder-linked trusts to a large domestic fund, not a business event.** Promoter holding drops from ~71.4% to ~68.7% *(my arithmetic)*. The profile's downgrade triggers are business tests (Q2 recovery, concentration) and none fires.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -81,10 +87,10 @@ Screener P/E 88.2x, ROCE 30.4%, ROE 22.3%; market cap ₹52,306cr; promoter 71.4
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago; almost all revenue is export CRDMO.
+**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; almost all revenue is export CRDMO.
 
 **How cost moves reach profit:** CRDMO contracts are priced per molecule; forex gains sit in other income (profile).
 
@@ -92,14 +98,14 @@ Screener P/E 88.2x, ROCE 30.4%, ROE 22.3%; market cap ₹52,306cr; promoter 71.4
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.26 ₹ per $) | FX (export revenue) | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
+| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Export CRDMO (profile).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -510,6 +516,8 @@ Anthem has sanctioned **up to ₹550cr** of financial assistance to Neoanthem, o
 > ⤴ **UPDATE (Q2 call):** GLP-1/Semaglutide and CDSCO were not raised — now five calls.
 8. **🟡 The Upside Sharing Arrangement, and what the institutions did about it.** ₹127.68cr to three founders keyed to a shareholder's exit price. Disclosed impeccably; **21.67% of institutional votes against, versus ≤4.8% on every other resolution.** The arrangement is now discharged, but it establishes what this board will recommend.
 9. **🟡 The promoter-group exit's mode is unreconciled.** 1.71cr shares recorded as an "Open Market" sale on a day NSE traded 12.53 lakh. **Stated as an open question, not a finding.**
+
+   > ⚠️ **ACCUMULATING (10-Dec-2026):** on 8-Dec three promoter-group holders (Keerthi Trust, Swara Trust, S Vijayalakshmi) each sold 50 lakh shares — **1.5 crore, 2.66%, ~₹1,515cr at ~₹1,010** (Reg 29(2) letters). **StockScans' bulk table shows each selling 1 crore — twice the letters and more than each held — so it double-counts; the letters are used.** SBI Mutual Fund is listed as buyer.
 10. **🟡 Three EBITDA bases and a thin quarterly deck.** The Q1FY27 deck runs four substantive slides — no pipeline detail, no geography, no order book, no customer split. Peers publish 30–40 pages. **Disclosure is compliant; it is not generous.**
 11. **🟡 Europe is 53.9% of revenue.** Usually a tariff advantage against US-exposed peers. It is also a single-region dependency, and European pharma pricing is under its own political pressure.
 12. **🟡 PhD headcount fell 35 → 32** while total headcount rose 2,062 → 2,282. Trivial in isolation; worth watching in a company whose pitch is *"science-led."*

@@ -14,11 +14,17 @@
 > **Concall gate: 🟡 ONE CALL A YEAR.** OBSC holds a single earnings call, after the annual results. The most recent is **Q4FY26, 21-May-2026** (57,585 characters). **There is no Q1FY27 call.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 788** · market cap ₹ 2,150 Cr. · P/E 53.4x · ROCE (TTM) 14.6 % · ROE (TTM) 14.1 % · 52-wk ₹ 1,030 / 270 · **vs ₹790 at baseline (-0.3%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 795** · market cap ₹ 2,170 Cr. · P/E 53.9x · ROCE (TTM) 14.6 % · ROE (TTM) 14.1 % · 52-wk ₹ 1,030 / 270 · **vs ₹790 at baseline (+0.6%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 13-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified on NSE) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: revenue +97%, PAT +125%; order book ₹1,200cr+; exports nearly 3x · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 First defence PO (Elbit, ~₹8.9cr); Tenneco +₹80cr nomination; ₹17cr LoI · (earlier: AGM passed; the 50% → 71% raw-material jump still unexplained · (earlier: Nothing filed; the 50% → 71% raw-material jump remains unexplained · (earlier in window: ₹86.5cr preferential issue allotted at ₹601 (35% below the new ₹930 price); AS9100D aerospace certification recommended; non-binding New Mexico MoU; ₹31.4cr five-year order; stock +18%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 13-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟢 ₹24.5cr + ₹70.8cr auto orders; promoter buying ~₹2.5cr · (earlier: 🆕 ⚪ No filings in the window (verified on NSE) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: revenue +97%, PAT +125%; order book ₹1,200cr+; exports nearly 3x · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 First defence PO (Elbit, ~₹8.9cr); Tenneco +₹80cr nomination; ₹17cr LoI · (earlier: AGM passed; the 50% → 71% raw-material jump still unexplained · (earlier: Nothing filed; the 50% → 71% raw-material jump remains unexplained · (earlier in window: ₹86.5cr preferential issue allotted at ₹601 (35% below the new ₹930 price); AS9100D aerospace certification recommended; non-binding New Mexico MoU; ₹31.4cr five-year order; stock +18%))))))))</span></summary>
 <div class="upd-body">
+
+**🟢 24-Nov → 10-Dec-2026 — Two auto orders (₹24.5cr and ₹70.8cr); promoter bought ~₹2.5cr of shares in ten days**
+**27-Nov: nomination letter from a US auto-components maker, ₹24.5cr over five years. 4-Dec: order from an India-based auto-components maker, ₹70.8cr over 4.5 years** (machined parts). **Promoter Sanjeev Verma bought in the market — about 24,240 shares (~₹1.96cr) around 25-Nov, 3,400 (₹25.8 lakh) on 30-Nov and 3,400 (₹26.6 lakh) on 3-Dec** (Reg 7(2) filings; trading window open).
+> **Why it matters:** **Multi-year auto supply contracts and steady promoter buying** — the opposite signal to the promoter selling elsewhere on the list. The orders are spread over 4.5–5 years (~₹21cr a year together).
+
+*Sweep: NSE announcements (SME — StockScans lags here, CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified on NSE**
 **No announcements on NSE's SME feed in the window** (`index=sme`; StockScans' SME filings lag by about two weeks, so NSE is the source for this name — CLAUDE.md §4B).
@@ -96,18 +102,18 @@ Screener P/E 76.4x, ROCE 19.5%, ROE 19.6%; market cap ₹2,404cr; 52-week range 
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** No tracked input fits this precision-component maker; raw materials rose to 71% of FY26 sales from 50%, the open question in the profile rather than a market signal.
+**Read (10-Dec-2026, mine, not management's):** No tracked input fits this precision-component maker; raw materials were 46% of FY26 sales (Screener; 50% in FY25). The driver is auto and defence component orders (₹95cr of multi-year orders this window).
 
 **How cost moves reach profit:** The profile does not identify the raw-material mix or pass-through terms.
 
-**Sensitivity:** raw materials were **71.0% of sales in FY26** (FY25: 50.0%, Screener). A 10% move across the whole raw-material bill is worth about **710 bps of margin before any pass-through**.
+**Sensitivity:** raw materials were **45.7% of sales in FY26** (FY25: 50.2%, Screener). A 10% move across the whole raw-material bill is worth about **457 bps of margin before any pass-through**.
 
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

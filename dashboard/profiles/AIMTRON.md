@@ -7,11 +7,17 @@
 > **How to read this profile:** Every meaningful claim is either sourced from a concall (period noted) or a filing. Aimtron reports H1/H2 not Q1/Q2/Q3/Q4 as it's on the SME platform. This is personal thesis-building, not a buy/sell recommendation.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 1,760** · market cap ₹ 3,745 Cr. · P/E 60.1x · ROCE (TTM) 24.5 % · ROE (TTM) 19.2 % · 52-wk ₹ 2,021 / 696 · **vs ₹1,313 at baseline (+34.0%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,886** · market cap ₹ 4,045 Cr. · P/E 64.4x · ROCE (TTM) 24.5 % · ROE (TTM) 19.2 % · 52-wk ₹ 2,021 / 696 · **vs ₹1,313 at baseline (+43.6%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 3-Jul-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ ₹205cr preferential allotted · (earlier: 🆕 🟡 Revised release now shows margins down (21.6% vs 24.6%); 44,000 warrants converted · (earlier: 🆕 🟡 H1: revenue +83%, PAT +71%, order book ₹733cr — margins fell while the release says they rose; ₹205cr preferential passed · (earlier: 🆕 ⚪ ₹205cr preferential EGM held 22-Oct; result pending; use now "strategic expansion" · (earlier: ⚪ Warrant-issue EGM 22-Oct after an NSE-directed corrigendum · (earlier: 🟡 ~₹205cr preferential issue to non-promoter investors including AIFs, to fund 'strategic acquisitions'; warrants converted · (earlier: An investor meet was scheduled on 21-Sep and cancelled on 23-Sep, with no reason given · (earlier in window: Q1FY27 update: revenue +94%, order book ₹604cr; US arm books US$11.8m in Q2 to date; pilot orders from Curtiss-Wright and a test-solutions major; warrants converted; stock +27% to 77x)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 3-Jul-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified on NSE) · (earlier: 🆕 ⚪ ₹205cr preferential allotted · (earlier: 🆕 🟡 Revised release now shows margins down (21.6% vs 24.6%); 44,000 warrants converted · (earlier: 🆕 🟡 H1: revenue +83%, PAT +71%, order book ₹733cr — margins fell while the release says they rose; ₹205cr preferential passed · (earlier: 🆕 ⚪ ₹205cr preferential EGM held 22-Oct; result pending; use now "strategic expansion" · (earlier: ⚪ Warrant-issue EGM 22-Oct after an NSE-directed corrigendum · (earlier: 🟡 ~₹205cr preferential issue to non-promoter investors including AIFs, to fund 'strategic acquisitions'; warrants converted · (earlier: An investor meet was scheduled on 21-Sep and cancelled on 23-Sep, with no reason given · (earlier in window: Q1FY27 update: revenue +94%, order book ₹604cr; US arm books US$11.8m in Q2 to date; pilot orders from Curtiss-Wright and a test-solutions major; warrants converted; stock +27% to 77x))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — No filings in the window — verified on NSE**
+**No announcements on NSE's SME feed in the window** (`index=sme`, 24-Nov → 10-Dec; StockScans' SME filings lag, so NSE is the source for this name — CLAUDE.md §4B). SAST and PIT feeds: nothing new.
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: NSE announcements (SME — StockScans lags here, CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — ₹205cr preferential to AIFs allotted; 21,600 warrants converted**
 **18-Nov (NSE): 12,24,265 shares allotted at ₹1,674.47 (₹205.0cr) to non-promoter AIFs**, and 21,600 warrants converted at ₹680.64; 2,85,334 warrants remain. Paid-up capital now 2,27,42,144 shares.
@@ -96,10 +102,10 @@ Screener: market cap ₹3,536cr, ROCE 28.2%, ROE 23.6%; 52-week range ₹675–1
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago; components are dollar-priced, so this is context.
+**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; components are dollar-priced, so this is context.
 
 **How cost moves reach profit:** No tracked price or macro series drives this business directly. Component prices are not tracked.
 
@@ -107,14 +113,14 @@ Screener: market cap ₹3,536cr, ROCE 28.2%, ROE 23.6%; 52-week range ₹675–1
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.26 ₹ per $) | Proxy / context | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ context | Yahoo Finance · 25-Nov-2026 |
+| USD/INR (92.705 ₹ per $) | Proxy / context | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ context | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: ~20–25% exports and imported components; net effect not disclosed (profile).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

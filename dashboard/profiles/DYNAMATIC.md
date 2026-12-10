@@ -14,11 +14,17 @@
 > **🔴 Dynamatic has not held an earnings call since February 2024** — verified across 672 NSE filings. **Yet it publishes the best earnings presentation in this refresh cycle**, including a full constant-currency reconciliation of its own headline growth. **That combination — excellent disclosure, no forum to question it — governs how this profile is written.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 13,294** · market cap ₹ 9,028 Cr. · P/E 146.6x · ROCE (TTM) 9.3 % · ROE (TTM) 7.3 % · 52-wk ₹ 14,498 / 7,673 · **vs ₹11,188 at baseline (+18.8%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 14,149** · market cap ₹ 9,609 Cr. · P/E 156.0x · ROCE (TTM) 9.3 % · ROE (TTM) 7.3 % · 52-wk ₹ 14,939 / 7,673 · **vs ₹11,188 at baseline (+26.5%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 15-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 🟡 Promoter took 6.25% of subsidiary Dynauton (₹2.5cr) · (earlier: 🆕 🟢 Q2: revenue +15%, EBITDA +20%, PAT ₹22.5cr vs ₹10.2cr · (earlier: 🆕 🔴 UAV vertical moved into Dynauton; promoter-MD subscribes personally for 5.56% at NAV; company stake → 83.33% · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ IND A/Stable affirmed · (earlier: Trading window closed; nothing material · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: No company event beyond the FY26 annual report; stock +7.8% to ₹12,061 at 140x)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 15-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🔴 Ransomware incident (9-Dec), business 'without disruption'; ₹72L FEMA compounding · (earlier: 🆕 🟡 Promoter took 6.25% of subsidiary Dynauton (₹2.5cr) · (earlier: 🆕 🟢 Q2: revenue +15%, EBITDA +20%, PAT ₹22.5cr vs ₹10.2cr · (earlier: 🆕 🔴 UAV vertical moved into Dynauton; promoter-MD subscribes personally for 5.56% at NAV; company stake → 83.33% · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ IND A/Stable affirmed · (earlier: Trading window closed; nothing material · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: No company event beyond the FY26 annual report; stock +7.8% to ₹12,061 at 140x))))))))</span></summary>
 <div class="upd-body">
+
+**🔴 24-Nov → 10-Dec-2026 — Ransomware attack on IT assets; RBI FEMA compounding order on the German subsidiary**
+**9-Dec: the company disclosed a cybersecurity incident involving a ransomware attack that impacted certain IT assets;** the assets were isolated, outside experts engaged, and *"the Company's business continues to operate without disruption"*. **1-Dec: RBI compounded a FEMA contravention at JKM Erla Automotive (WOS) for ₹72.05 lakh** — no valuation certificate was obtained when Eisenwerk Erla GmbH's shares moved to JEAL under the 2022 German protective-shield restructuring.
+> **Why it matters:** **🔴 For an aerospace supplier to Airbus, Boeing and Indian defence, a ransomware event is a customer-trust and data-security risk** even if production is unaffected; watch for any update on data exfiltration or customer impact. The FEMA penalty is small and closes an old matter.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟡 18 → 25-Nov-2026 — Dynauton raised ₹39.95cr — ₹2.5cr of it from the promoter personally**
 **19-Nov: Dynauton Limited (nil FY26 turnover) completed a ₹39.95cr preferential issue** — Dynamatic ₹37.45cr (74.9 lakh shares) and **Dr Udayant Malhoutra, the promoter, ₹2.50cr (5 lakh shares)** — leaving Dynamatic at **93.75%**. Related-party, at an independent valuer's price. Analyst-meet outcome (19-Nov).
@@ -84,10 +90,10 @@ Screener P/E 140x, ROCE 10.2%, ROE 6.7%; market cap ₹8,191cr; promoter 41.50%;
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** The euro is 9.3% and sterling 5.5% weaker against the rupee over three months: a translation headwind on its European aerospace and hydraulics revenue.
+**Read (10-Dec-2026, mine, not management's):** The euro is 9.0% and sterling 6.4% weaker against the rupee over three months: a translation headwind on its European aerospace and hydraulics revenue.
 
 **How cost moves reach profit:** Reports constant-currency growth: Q1FY27 reported +14.5% vs +3.9% constant currency (profile).
 
@@ -95,9 +101,9 @@ Screener P/E 140x, ROCE 10.2%, ROE 6.7%; market cap ₹8,191cr; promoter 41.50%;
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| EUR/INR (100.9601 ₹ per €) | FX (export revenue) | -4.6% | -9.3% | -1.6% | -10.2% | 🔴 headwind | Yahoo Finance · 25-Nov-2026 |
-| GBP/INR (120.6761 ₹ per £) | FX (export revenue) | -5.0% | -5.5% | +3.3% | -7.6% | 🔴 headwind | Yahoo Finance · 25-Nov-2026 |
-| USD/INR (92.26 ₹ per $) | FX (export revenue) | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
+| EUR/INR (100.5664 ₹ per €) | FX (export revenue) | -4.5% | -9.0% | -3.7% | -10.6% | 🔴 headwind | Yahoo Finance · 10-Dec-2026 |
+| GBP/INR (120.6185 ₹ per £) | FX (export revenue) | -4.5% | -6.4% | +0.9% | -7.6% | 🔴 headwind | Yahoo Finance · 10-Dec-2026 |
+| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
@@ -106,7 +112,7 @@ Screener P/E 140x, ROCE 10.2%, ROE 6.7%; market cap ₹8,191cr; promoter 41.50%;
 - **USD/INR**: Aerospace exports (profile).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -494,6 +500,8 @@ v1 recorded **"Net Debt ₹4,614 Cr"**; **the deck reports in ₹ million, so th
 **Risk 14 — ⚪ Currency, the other way.** Significant EUR, GBP and USD exposure means **a 5% rupee appreciation compresses margins by 100-150bps** — the mirror image of Risk 1.
 
 **Risk 13 — ⚪ Illiquidity.** **25,288 shareholders** at an ₹11,188 share price makes the stock structurally volatile.
+
+**🆕 Risk 15 — 🟡 Cyber security (10-Dec-2026).** A ransomware attack hit certain IT assets (disclosed 9-Dec); assets isolated, experts engaged, *"business continues to operate without disruption"*. **For a supplier inside Airbus, Boeing and Indian defence programmes, the exposure is customer trust and data, not just downtime.** Watch for any update on data exfiltration, customer notification or a cost line.
 
 ---
 

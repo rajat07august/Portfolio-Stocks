@@ -4,11 +4,17 @@
 **Thesis current as of: 5-Nov-2026 · Tracking since: 16-Sep-2026** · **🔵 HELD POSITION** *(disclosed 4-Nov-2026)*
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 515** · market cap ₹ 1,665 Cr. · P/E 18.6x · ROCE (TTM) 12.9 % · ROE (TTM) 13.5 % · 52-wk ₹ 653 / 272 · **vs ₹507 at baseline (+1.6%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 458** · market cap ₹ 1,482 Cr. · P/E 16.5x · ROCE (TTM) 12.9 % · ROE (TTM) 13.5 % · 52-wk ₹ 653 / 272 · **vs ₹507 at baseline (-9.7%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 16-Sep-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Nothing beyond the 5-Nov rewrite; EGM 2-Dec · (earlier: 🆕 🔴 Q2 call read: chemical revenue +86% on tonnage −17% (H-acid windfall, peer-confirmed); H1 cash flow −₹53cr, receivables +₹153cr; FY27 guide cut to ₹1,250–1,300cr · (earlier: 🆕 🟢 Q2: revenue +58%, PAT +96% (gross margin 30% vs 33%); new Unit-5 chemical plant · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: 🔴 NCLT ALLOWED WITHDRAWAL of the subsidiary amalgamation scheme approved back in Dec-2024 — another timetable abandoned · (earlier: No filings since the profile was written)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 16-Sep-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ ₹45cr warrants at ₹526.90 approved; stock below the issue price · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Nothing beyond the 5-Nov rewrite; EGM 2-Dec · (earlier: 🆕 🔴 Q2 call read: chemical revenue +86% on tonnage −17% (H-acid windfall, peer-confirmed); H1 cash flow −₹53cr, receivables +₹153cr; FY27 guide cut to ₹1,250–1,300cr · (earlier: 🆕 🟢 Q2: revenue +58%, PAT +96% (gross margin 30% vs 33%); new Unit-5 chemical plant · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: 🔴 NCLT ALLOWED WITHDRAWAL of the subsidiary amalgamation scheme approved back in Dec-2024 — another timetable abandoned · (earlier: No filings since the profile was written))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — Shareholders approve the warrant issue at ₹526.90 — stock now 13% below it**
+**2-Dec EGM: both resolutions passed (results 3-Dec), including the preferential issue of 8,54,060 fully convertible warrants at ₹526.90** (≈₹45cr, my arithmetic) for capex. 27-Nov: NSE-prompted clarification on parking the proceeds (dedicated account, then the cash-credit account with an equal limit set aside for capex). Stock ₹458 (9-Dec close), −11% since 27-Nov.
+> **Why it matters:** **Warrant holders have committed above the market price** — a vote of confidence, provided they convert. Under Watch on cash stands.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -85,10 +91,10 @@ Swept both feeds: zero announcements.
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Brent front-month ~$88 (−23.7% in the month, 25.3% below its 52-week high; the World Bank's October average was ~$125, so sources still disagree on level); phosphate rock is flat. Fertiliser output −12.2% YoY in October. Sulphur is not tracked (basket off).
+**Read (10-Dec-2026, mine, not management's):** Brent front-month ~$88 (−4.3% in the month, −18.6% over three months, 26% below its 52-week high; the World Bank's November average was $95, down from ~$125 in October); phosphate rock −23.5% (World Bank, November) is a tailwind on SSP. Fertiliser output −12.2% YoY in October. Sulphur is not tracked (basket off).
 
 **How cost moves reach profit:** Sulphur went from ~$250–300/t to ~$1,100/t in March 2026 (CMD, Q1FY27); pass-through is partial. Sulphur itself is not tracked by any source here.
 
@@ -96,8 +102,8 @@ Swept both feeds: zero announcements.
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Brent crude (88.38 $/bbl) | Proxy / context | -23.7% | +0.6% | +41.5% | -25.3% | ⚪ context | Yahoo Finance · 25-Nov-2026 |
-| Phosphate rock (monthly avg) (170.0 $/mt) | Input cost | +0.0% | +0.0% | +11.5% | +0.0% | ⚪ flat | World Bank Pink Sheet · 2026M10 |
+| Brent crude (87.6 $/bbl) | Proxy / context | -4.3% | -18.6% | +40.8% | -26.0% | ⚪ context | Yahoo Finance · 10-Dec-2026 |
+| Phosphate rock (monthly avg) (130.0 $/mt) | Input cost | -23.5% | -23.5% | -14.8% | -23.5% | 🟢 tailwind | World Bank Pink Sheet · 2026M11 |
 | Production - Fertilizers (YoY, Oct 26) | Demand driver | — | -12.1% | -12.2% | — | 🔴 headwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
@@ -109,7 +115,7 @@ Swept both feeds: zero announcements.
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -549,7 +555,7 @@ Plus ₹9.33cr for 30,000 m² of adjoining land at Lote Parshuram, bought at auc
 
 **2. 🔴 Sulphur and ammonia stay at crisis prices and the finished-product market does not reprice.** Both segments are hit simultaneously. The integration does not hedge; it concentrates.
 
-> 📈 **Factor check 25-Nov-2026:** Brent fell 23.7% in the month to 25-Nov; phosphate rock flat; fertiliser output −12.2% YoY in October. Sulphur untracked. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 10-Dec-2026:** Brent −18.6% over three months to 10-Dec; phosphate rock −23.5% (World Bank, November). Sulphur is not tracked. *(Numbers and sources: Input & factor check, at the top.)*
 
 > 🟡 **EASING (5-Nov-2026):** CMD: *"Sulfur is starting to come down."* The acid complex still runs low. *"There was no inventory gain"*, he says.
 

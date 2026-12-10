@@ -5,11 +5,17 @@
 **⚠️ Monarch holds no earnings calls, files no investor presentations, and its FY26 Annual Report is still unfiled — every judgement below is inferred from statutory filings.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 336** · market cap ₹ 2,662 Cr. · P/E 13.8x · ROCE (TTM) 22.6 % · ROE (TTM) 18.1 % · 52-wk ₹ 407 / 235 · **vs ₹379 at baseline (-11.3%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 317** · market cap ₹ 2,515 Cr. · P/E 13.0x · ROCE (TTM) 22.6 % · ROE (TTM) 18.1 % · 52-wk ₹ 407 / 235 · **vs ₹379 at baseline (-16.4%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 12-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ Promoter entity bought ~0.06% · (earlier: 🆕 ⚪ Share-split postal ballot; AIF first close · (earlier: 🆕 🟢 Q2: revenue +48%, PAT +27%; 1:5 split approved (record date pending) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: AGM passed; no concalls, so filings are the only channel · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: No company event beyond the FY26 annual report; stock −3.4% to ₹366)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 12-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Split approved; record date pending (prices ÷5 when ex) · (earlier: 🆕 ⚪ Promoter entity bought ~0.06% · (earlier: 🆕 ⚪ Share-split postal ballot; AIF first close · (earlier: 🆕 🟢 Q2: revenue +48%, PAT +27%; 1:5 split approved (record date pending) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: AGM passed; no concalls, so filings are the only channel · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: No company event beyond the FY26 annual report; stock −3.4% to ₹366))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — 1:5 split approved by shareholders; record date still to come**
+**5-Dec postal ballot: the 1:5 split (₹10 → ₹2; 7.93 crore → 39.65 crore shares) and the capital-clause change passed with 99.9998% in favour.** Record date to be fixed (the company said about two months from approval).
+> **Why it matters:** Cosmetic. **Prices will need ÷5 when it goes ex — not yet.**
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — Promoter entity bought 0.06% in the market**
 **Monarch Infrapark (promoter group) bought shares on 19-Nov; holding 6.17% → 6.23%.** *The form's own numbers do not reconcile: it states 36,593 shares acquired while the before/after figures differ by 50,000.*
@@ -75,16 +81,16 @@ Screener P/E 16.0x, ROCE 27.7%, ROE 20.5%; promoter 53.83% (stable); 52-week ran
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** No traded input or demand series is tracked; the driver is market turnover.
+**Read (10-Dec-2026, mine, not management's):** No traded input or demand series is tracked; the driver is market turnover.
 
 **How cost moves reach profit:** No tracked price or macro series drives this business directly. The driver is capital-market activity (profile Risk 1).
 
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

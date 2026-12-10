@@ -8,11 +8,17 @@
 > **🎧 Sourcing note. Datamatics is a HELD POSITION and falls under the §4A "transcribe immediately" tier.** The Q1FY27 call (6-Aug-2026) was machine-transcribed the same day because the company had published audio only. **The official transcript was filed on 12-Aug-2026 and the machine version has now been verified against it** — see §9 data-quality note 1. **All quotes in this profile are from the official transcript.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 657** · market cap ₹ 3,883 Cr. · P/E 17.2x · ROCE (TTM) 16.9 % · ROE (TTM) 13.6 % · 52-wk ₹ 918 / 632 · **vs ₹819 at baseline (-19.8%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 718** · market cap ₹ 4,246 Cr. · P/E 18.8x · ROCE (TTM) 16.9 % · ROE (TTM) 13.6 % · 52-wk ₹ 918 / 632 · **vs ₹819 at baseline (-12.3%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2 call read: ₹3,000cr target now split 10–12% organic + 3–4% inorganic; no trigger fired; net cash ₹557cr after the last TNQTech tranche · (earlier: 🆕 🟢 Q2: revenue +11.5%, EBITDA margin 21.1% (+301bps), PAT +16%; no trigger fired · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 Dr. Rajesh Gharpure appointed President & COO (15-Oct) · (earlier: 🟢 Prometric selects Datamatics for global remote-examination operations — a named marquee client, but unsized · (earlier: Independent director Kanika Mittal ceased on completion of her two-year term; all AGM resolutions passed with requisite majority · (earlier in window: No material company event; AI voice-agent expansion with a US client, Gartner mention; FY26 annual report out; stock −6.5%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2 call read: ₹3,000cr target now split 10–12% organic + 3–4% inorganic; no trigger fired; net cash ₹557cr after the last TNQTech tranche · (earlier: 🆕 🟢 Q2: revenue +11.5%, EBITDA margin 21.1% (+301bps), PAT +16%; no trigger fired · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 Dr. Rajesh Gharpure appointed President & COO (15-Oct) · (earlier: 🟢 Prometric selects Datamatics for global remote-examination operations — a named marquee client, but unsized · (earlier: Independent director Kanika Mittal ceased on completion of her two-year term; all AGM resolutions passed with requisite majority · (earlier in window: No material company event; AI voice-agent expansion with a US client, Gartner mention; FY26 annual report out; stock −6.5%))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
+**Routine filings only:** press releases — an Everest Group rating (1-Dec) and a Hurun honour for the founder (10-Dec).
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -94,17 +100,17 @@ Screener P/E 17.8x (was 19.1x), ROCE 20.4%, ROE 16.0%; 52-week range ₹632–1,
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago; the euro is 9.3% weaker over three months. A stronger rupee trims reported revenue growth; Q2 margin held regardless.
+**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; the euro is 9.0% weaker over three months. A stronger rupee trims reported revenue growth.
 
 **How cost moves reach profit:** No commodity inputs. The only market factor is currency: ~60–70% of revenue is USD-denominated (profile Risk 11).
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.26 ₹ per $) | FX (export revenue) | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
-| EUR/INR (100.9601 ₹ per €) | FX (export revenue) | -4.6% | -9.3% | -1.6% | -10.2% | 🔴 headwind | Yahoo Finance · 25-Nov-2026 |
+| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| EUR/INR (100.5664 ₹ per €) | FX (export revenue) | -4.5% | -9.0% | -3.7% | -10.6% | 🔴 headwind | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
@@ -112,7 +118,7 @@ Screener P/E 17.8x (was 19.1x), ROCE 20.4%, ROE 16.0%; 52-week range ₹632–1,
 - **EUR/INR**: Some European revenue (my inference; the profile gives no currency split beyond USD).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -616,7 +622,7 @@ It recorded *"FY27 outlook (implicit from concalls): continued 15% revenue growt
 
 **Risk 11 — ⚪ Currency.** **~60–70% of revenue is USD-denominated**; INR appreciation compresses reported growth and is already visible in the other-income swings.
 
-> 📈 **Factor check 25-Nov-2026:** The rupee is ₹92.3/$ on 25-Nov, 2.8% stronger in the month; the euro 9.3% weaker over three months. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 10-Dec-2026:** The rupee is ₹92.7/$ on 10-Dec, 2.5% stronger over three months; the euro 9.0% weaker. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 12 — ⚪ Second-generation transition.** Rahul and Sameer Kanodia are in their 50s; no Gen-3 or professional-CEO plan is on record.
 

@@ -8,11 +8,17 @@
 > **The operating thesis is current as of the Q1FY27 print (7-Aug) and the earnings call (10-Aug).** Two things have been added since: the **official transcript was filed 13-Aug and the machine transcription has now been verified against it** (§9 data-quality note 1 — one figure was wrong and is corrected below), and a **promoter-group transmission on 17-Aug** following a death in the family (§5.5(b)). Neither changes the thesis.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 218** · market cap ₹ 14,679 Cr. · P/E 18.4x · ROCE (TTM) 16.1 % · ROE (TTM) 12.2 % · 52-wk ₹ 320 / 189 · **vs ₹229 at baseline (-4.8%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 214** · market cap ₹ 14,409 Cr. · P/E 18.0x · ROCE (TTM) 16.1 % · ROE (TTM) 12.2 % · 52-wk ₹ 320 / 189 · **vs ₹229 at baseline (-6.6%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 🔴 Q2 margin 12%; mining guide cut to 2.5 MnT; permission arrived 19-Nov — MH → M · (earlier: 🆕 ⚪ Analyst-meet schedules only · (earlier: 🆕 🟡 ₹20cr Deccan Gold loan extended to Mar-27 instead of repaid; SMS capacity consent; Jammu Pigments tranche 3 · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 EC for the 20 GWh BESS plant; Godawari Energy Solutions incorporated; JPL stake sale tranche 2 (₹10cr) · (earlier: 🟡 Moving into battery storage: a new BESS/renewables EPC subsidiary and ₹50cr more into the BESS plant vehicle — diversification away from the iron-ore core · (earlier: AGM passed cleanly; Anand Rathi G200 Summit meetings disclosed no new information · (earlier in window: 2 MnT pellet plant back in operation on 29-Aug after ~46 days down; promoter transmission (17-Aug) formalised; stock +1.7%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟢 Ari Dongri dumping approval — captive mining can normalise · (earlier: 🆕 🔴 Q2 margin 12%; mining guide cut to 2.5 MnT; permission arrived 19-Nov — MH → M · (earlier: 🆕 ⚪ Analyst-meet schedules only · (earlier: 🆕 🟡 ₹20cr Deccan Gold loan extended to Mar-27 instead of repaid; SMS capacity consent; Jammu Pigments tranche 3 · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 EC for the 20 GWh BESS plant; Godawari Energy Solutions incorporated; JPL stake sale tranche 2 (₹10cr) · (earlier: 🟡 Moving into battery storage: a new BESS/renewables EPC subsidiary and ₹50cr more into the BESS plant vehicle — diversification away from the iron-ore core · (earlier: AGM passed cleanly; Anand Rathi G200 Summit meetings disclosed no new information · (earlier in window: 2 MnT pellet plant back in operation on 29-Aug after ~46 days down; promoter transmission (17-Aug) formalised; stock +1.7%))))))))</span></summary>
 <div class="upd-body">
+
+**🟢 24-Nov → 10-Dec-2026 — Kanker Collector approves overburden dumping at Ari Dongri — mining can normalise**
+**4-Dec (revised letter): the Collector (Mining), Kanker, approved dumping of overburden and mine refuse at the Ari Dongri iron-ore mine (letter of 3-Dec),** following the 19-Nov forest permission to fell trees on 60.84 ha. The company says this will restore normal mining operations and captive ore availability.
+> **Why it matters:** **This was the blocker behind the captive-ore shortfall that drove the 25-Nov cut to M.** The effect shows from Q4 at the earliest; M stands until volumes do.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🔴 18 → 25-Nov-2026 — Q2FY27 call read — margin 12%, mining guide cut 3.4 → 2.5 MnT; MH → MEDIUM**
 **Q2FY27 (official transcript of the 16-Nov call, read in full):** revenue ₹1,632cr (+25%), **EBITDA margin 12.0%** (19.1% in Q1), PAT ₹85cr. **H1 mining 0.99 MnT; FY27 guidance cut from 3.4 to 2.5 MnT and pellets from 4.0 to 3.5 MnT** (deck slide 18, rendered). High-grade pellet merchant sales are zero; pellet EBITDA ~₹500/t on bought-in ore. **The tree-felling permission promised for 'end of September' arrived 19-Nov**; land use from ~2-Dec, 70–80% of mining capacity guided from Q1FY28. Q3 'similar on Q2' (ED) — the CFO said it would improve. BESS: first container June–July 2027; margin now '5%-7% only' (the AR said 12–13%). ICDs (~₹120cr) being called back.
@@ -86,10 +92,10 @@ Screener P/E 19.2x, ROCE 20.5%, ROE 15.3%; market cap ₹15,718cr; 52-week range
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Iron ore averaged −7.1% in October (−7.5% over three months), which helps the market-ore purchases that crushed Q2; sponge iron −1.9%, billet +2.4%, long steel +16.9% over three months. Australian coal +15.5% is the cost headwind management named.
+**Read (10-Dec-2026, mine, not management's):** Iron ore −5.9% over three months (flat in the month), which helps market-ore purchases until Ari Dongri normalises; sponge iron +3.3% and at its high, billet +0.3%, long steel +6.1% over three months. Australian coal +8.3% is the cost headwind management named.
 
 **How cost moves reach profit:** A price-taker on its products; iron ore comes from its own captive mine (profile §1).
 
@@ -97,12 +103,12 @@ Screener P/E 19.2x, ROCE 20.5%, ROE 15.3%; market cap ₹15,718cr; 52-week range
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Iron ore, cfr spot (monthly avg) (90.8 $/dmtu) | Selling price | -7.1% | -7.5% | -12.3% | -16.4% | 🔴 headwind | World Bank Pink Sheet · 2026M10 |
-| Sponge Iron | Selling price | -0.5% | -1.9% | +17.9% | -5.9% | ⚪ flat | Tijori (indianpetrochem.com) · 25 Nov, 09:30 am IST |
-| Billet | Selling price | -4.0% | +2.4% | +17.0% | -8.4% | ⚪ flat | Tijori (indianpetrochem.com) · 25 Nov, 09:30 am IST |
-| Steel Long | Selling price | -3.1% | +16.9% | +35.2% | -3.1% | 🟢 tailwind | Tijori (indianpetrochem.com) · 25 Nov, 09:30 am IST |
-| Coal, Australian (monthly avg) (152.3 $/mt) | Input cost | +3.5% | +15.5% | +41.7% | +0.0% | 🔴 headwind | World Bank Pink Sheet · 2026M10 |
-| Liquefied natural gas, Japan (monthly avg) (16.59 $/mmbtu) | Proxy / context | +2.0% | +19.8% | +49.5% | +0.0% | ⚪ context | World Bank Pink Sheet · 2026M10 |
+| Iron ore, cfr spot (monthly avg) (90.6 $/dmtu) | Selling price | -0.2% | -5.9% | -11.6% | -16.6% | 🔴 headwind | World Bank Pink Sheet · 2026M11 |
+| Sponge Iron | Selling price | +5.0% | +3.3% | +28.4% | -0.2% | 🟢 tailwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Billet | Selling price | +1.4% | +0.3% | +18.4% | -5.8% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Steel Long | Selling price | -5.9% | +6.1% | +29.4% | -6.5% | 🟢 tailwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Coal, Australian (monthly avg) (146.4 $/mt) | Input cost | -3.9% | +8.3% | +30.0% | -3.9% | 🔴 headwind | World Bank Pink Sheet · 2026M11 |
+| Liquefied natural gas, Japan (monthly avg) (16.66 $/mmbtu) | Proxy / context | +2.8% | +9.1% | +49.4% | +0.0% | ⚪ context | World Bank Pink Sheet · 2026M11 |
 
 **Why each factor is here:**
 
@@ -115,7 +121,7 @@ Screener P/E 19.2x, ROCE 20.5%, ROE 15.3%; market cap ₹15,718cr; 52-week range
 
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -688,7 +694,7 @@ CMP **₹229** · Mcap **₹15,419cr** · **P/E 18.8x** · **P/B 2.65x** (book �
 
 **Risk 7 — 🟡 Iron ore price collapse.** GPIL is long its own ore at ~₹2,900/t. A sustained fall in market ore prices compresses the integration advantage that is most of the moat.
 
-> 📈 **Factor check 25-Nov-2026:** Iron ore −7.1% in October and −7.5% over three months; Australian coal +15.5%, the cost management named for Q2. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 10-Dec-2026:** Iron ore −5.9% over three months to 10-Dec; Australian coal +8.3%. Ari Dongri dumping approval (3-Dec) should cut market-ore purchases from Q4. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 8 — 🟡 Coking coal inflation.** Management named **higher coal prices "amid the West Asia crisis"** as the second cause of the Q1FY27 cost gap.
 

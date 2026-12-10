@@ -12,11 +12,17 @@
 > **Disclosure cadence:** SSWL files **monthly turnover** to the exchanges — rare at this size — so the trajectory in 5.5 carries monthly resolution. **Seven concall transcripts on disk** (Jan-2025 → Jul-2026), plus the Q1FY27 deck read page by page.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 490** · market cap ₹ 7,713 Cr. · P/E 26.2x · ROCE (TTM) 18.1 % · ROE (TTM) 14.8 % · 52-wk ₹ 589 / 169 · **vs ₹305 at baseline (+60.7%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 432** · market cap ₹ 6,789 Cr. · P/E 23.1x · ROCE (TTM) 18.1 % · ROE (TTM) 14.8 % · 52-wk ₹ 589 / 169 · **vs ₹305 at baseline (+41.6%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🔴 CORRECTED: "Hyundai 74% of business" was a misread — it is SSWL's share of Hyundai's alloy-wheel buying; Q2 call read, EBITDA/wheel ₹404, scenarios re-derived · (earlier: 🆕 🟢 October net turnover ₹647cr (+55.6%), fourth record month; exports +179%; Q2 transcript filed · (earlier: 🆕 🟢 Q2FY27: revenue +61% (~+49% ex ₹140cr supplementary billing), PAT +229%, volume +23.5%, EBITDA/wheel ~₹398; receivables +50% in H1; ₹1,400cr greenfield; stock +20% · (earlier: ⚪ Q2 results 23-Oct, call 26-Oct · (earlier: 🟢🟢 HIGHEST-EVER MONTHLY REVENUE — September net turnover ₹625.81cr, +52.41% YoY, on record volume +22%; anchors the highest-ever Q2FY27 and H1FY27 · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: August a second record month (+53.6% YoY); borrowing limit to be raised ₹2,000cr → ₹3,500cr; promoter buying in the open market; stock +22%))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟢 Nov sales +34%, exports +88%; stock −12% with no filing · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🔴 CORRECTED: "Hyundai 74% of business" was a misread — it is SSWL's share of Hyundai's alloy-wheel buying; Q2 call read, EBITDA/wheel ₹404, scenarios re-derived · (earlier: 🆕 🟢 October net turnover ₹647cr (+55.6%), fourth record month; exports +179%; Q2 transcript filed · (earlier: 🆕 🟢 Q2FY27: revenue +61% (~+49% ex ₹140cr supplementary billing), PAT +229%, volume +23.5%, EBITDA/wheel ~₹398; receivables +50% in H1; ₹1,400cr greenfield; stock +20% · (earlier: ⚪ Q2 results 23-Oct, call 26-Oct · (earlier: 🟢🟢 HIGHEST-EVER MONTHLY REVENUE — September net turnover ₹625.81cr, +52.41% YoY, on record volume +22%; anchors the highest-ever Q2FY27 and H1FY27 · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: August a second record month (+53.6% YoY); borrowing limit to be raised ₹2,000cr → ₹3,500cr; promoter buying in the open market; stock +22%)))))))))</span></summary>
 <div class="upd-body">
+
+**🟢 24-Nov → 10-Dec-2026 — November sales +34% (exports +88% in value) — yet the stock fell 12%**
+**1-Dec monthly update: November net turnover ₹586.37cr vs ₹438.13cr (+33.8%); gross ₹683.63cr (+35.4%). Value +34% on volume +10%.** Exports +88% in value (+11% volume), aluminium +55% (+15%), CVs +35% (+24%), 2/3-wheelers +50% (+22%), PV steel +18% (+6%), tractors −20%. Management expects December to be an all-time-high month on record export dispatches.
+> **Why it matters:** **The value-over-volume shift the profile counts on is showing up month after month.** The 12% fall since 27-Nov has no filing behind it. The Under Watch item is valuation; at ₹432 the re-priced return improves.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -119,36 +125,36 @@ Screener P/E 27.6x (was 22.6x); ROCE 14.8%, ROE 11.0%; DII holding fell to 3.15%
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Flat steel is near its 52-week high (+8.8% over three months) while aluminium is −16.0%; both pass through to OEMs with a lag. October vehicle retail fell YoY (cars −14.2%, two-wheelers −28.4%; trucks +2.3%).
+**Read (10-Dec-2026, mine, not management's):** Flat steel is near its high (+2.6% over three months) while aluminium is −18.9%; both pass through to OEMs with a lag. November vehicle retail rose YoY (two-wheelers +28.0%, cars +10.7%, trucks +3.5%); November company sales +34% on volume +10%.
 
 **How cost moves reach profit:** Steel and aluminium cost is passed through to OEMs, which is why value growth (+54%) ran ahead of volume (+24%) (profile §4).
 
-**Sensitivity:** raw materials were **66.0% of sales in FY26** (FY25: 65.0%, Screener). A 10% move across the whole raw-material bill is worth about **660 bps of margin before any pass-through**. The tracked inputs averaged **-3.6% over three months**, which would be roughly **238 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **66.0% of sales in FY26** (FY25: 65.0%, Screener). A 10% move across the whole raw-material bill is worth about **660 bps of margin before any pass-through**. The tracked inputs averaged **-8.1% over three months**, which would be roughly **535 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Steel Flat | Input cost | +0.5% | +8.8% | +37.9% | -1.1% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:30 am IST |
-| Aluminium (COMEX) (2,872.5 $/t) | Input cost | -12.1% | -16.0% | +4.8% | -31.5% | 🟢 tailwind | Yahoo Finance · 24-Nov-2026 |
-| Passenger Car - Retail Sales (YoY, Oct 26) | Demand driver | — | +11.3% | -14.2% | — | 🔴 headwind | Tijori macro (India) · Oct 26 |
-| Two Wheeler - Retail Sales (YoY, Oct 26) | Demand driver | — | +8.1% | -28.4% | — | 🔴 headwind | Tijori macro (India) · Oct 26 |
-| Commercial Vehicles - Retail Sales (YoY, Oct 26) | Demand driver | — | +18.1% | +2.3% | — | ⚪ flat | Tijori macro (India) · Oct 26 |
-| USD/INR (92.26 ₹ per $) | FX (export revenue) | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
+| Steel Flat | Input cost | -0.9% | +2.6% | +38.5% | -2.2% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Aluminium (COMEX) (2,800.25 $/t) | Input cost | -11.8% | -18.9% | -0.2% | -33.2% | 🟢 tailwind | Yahoo Finance · 10-Dec-2026 |
+| Passenger Car - Retail Sales (YoY, Nov 26) | Demand driver | — | +9.5% | +10.7% | — | 🟢 tailwind | Tijori macro (India) · Nov 26 |
+| Two Wheeler - Retail Sales (YoY, Nov 26) | Demand driver | — | +10.9% | +28.0% | — | 🟢 tailwind | Tijori macro (India) · Nov 26 |
+| Commercial Vehicles - Retail Sales (YoY, Nov 26) | Demand driver | — | +14.5% | +3.5% | — | ⚪ flat | Tijori macro (India) · Nov 26 |
+| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
 - **Steel Flat**: ~207 lakh steel wheels of capacity; 63% of revenue is steel (profile §1).
 - **Aluminium (COMEX)**: Alloy wheels are the growth line: aluminium products +73% (profile §4).
-- **Passenger Car - Retail Sales (YoY, Oct 26)**: Passenger-car steel and alloy wheels (profile §4).
-- **Two Wheeler - Retail Sales (YoY, Oct 26)**: 2- and 3-wheelers +61% (profile §4).
-- **Commercial Vehicles - Retail Sales (YoY, Oct 26)**: Trucks +53% (profile §4).
+- **Passenger Car - Retail Sales (YoY, Nov 26)**: Passenger-car steel and alloy wheels (profile §4).
+- **Two Wheeler - Retail Sales (YoY, Nov 26)**: 2- and 3-wheelers +61% (profile §4).
+- **Commercial Vehicles - Retail Sales (YoY, Nov 26)**: Trucks +53% (profile §4).
 - **USD/INR**: Exports +63%; a weaker rupee lifts rupee value (profile §4).
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

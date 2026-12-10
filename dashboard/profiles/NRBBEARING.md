@@ -20,11 +20,17 @@
 > **⚠️ Two versions of the Q1FY27 transcript exist.** NRB filed one at 13:04 on 13-Aug-2026 and a **"Revised Earnings Call Transcript" at 18:19 the same day**, citing *"a typographical error."* All quotes below are from the **revised** file, which is authoritative. See §3.5 for what the correction actually changed — it is not nothing.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 424** · market cap ₹ 4,107 Cr. · P/E 27.6x · ROCE (TTM) 16.9 % · ROE (TTM) 14.3 % · 52-wk ₹ 560 / 213 · **vs ₹484 at baseline (-12.4%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 511** · market cap ₹ 4,954 Cr. · P/E 33.3x · ROCE (TTM) 16.9 % · ROE (TTM) 14.3 % · 52-wk ₹ 560 / 213 · **vs ₹484 at baseline (+5.6%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 18-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟡 Q2: revenue +19%, normalised EBITDA +23.5%; promoter-decline trigger still open · (earlier: 🆕 ⚪ Quiet; Q2 due 4-Nov · (earlier: 🆕 ⚪ Sells ~2.6% of Amplus Ampere for ₹1.46cr (likely captive-power structure) · (earlier: ⚠️ MD Harshbeena Zaveri sold 3,10,677 shares (0.32%) on market 18–30 Sep (disclosed on the SAST feed); June-quarter 6.47pp fall still unexplained · (earlier: Nothing filed; June's 6.47pp promoter drop still unexplained · (earlier: Second NSE volume-spurt query in five days, answered with the standard 'normal market forces' reply; June's 6.47pp promoter drop still unexplained · (earlier in window: Promoter pledge falls again (Tata Capital release of 23 lakh shares; 3.10% of capital still pledged vs 39.80% in March), but two promoter-group holders also SOLD 5.1 lakh shares on 11-Sep; NSE volume spurt; stock +8.7%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 18-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟡 Q2: revenue +19%, normalised EBITDA +23.5%; promoter-decline trigger still open · (earlier: 🆕 ⚪ Quiet; Q2 due 4-Nov · (earlier: 🆕 ⚪ Sells ~2.6% of Amplus Ampere for ₹1.46cr (likely captive-power structure) · (earlier: ⚠️ MD Harshbeena Zaveri sold 3,10,677 shares (0.32%) on market 18–30 Sep (disclosed on the SAST feed); June-quarter 6.47pp fall still unexplained · (earlier: Nothing filed; June's 6.47pp promoter drop still unexplained · (earlier: Second NSE volume-spurt query in five days, answered with the standard 'normal market forces' reply; June's 6.47pp promoter drop still unexplained · (earlier in window: Promoter pledge falls again (Tata Capital release of 23 lakh shares; 3.10% of capital still pledged vs 39.80% in March), but two promoter-group holders also SOLD 5.1 lakh shares on 11-Sep; NSE volume spurt; stock +8.7%))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
+**Routine filings only:** interim-dividend communications to shareholders (25-Nov, 1-Dec).
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -99,32 +105,32 @@ Screener P/E 34.1x, ROCE 18.4%, ROE 15.6%; market cap ₹5,093cr; promoter 44.73
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Long steel +16.9% over three months, −3.1% in the month and 3% off its high; pass-through terms are not quantified. October vehicle retail fell YoY (cars −14.2%, two-wheelers −28.4%; trucks +2.3%).
+**Read (10-Dec-2026, mine, not management's):** Long steel −5.9% in the month (+6.1% over three months); pass-through terms are not quantified. November vehicle retail rose YoY (two-wheelers +28.0%, cars +10.7%, trucks +3.5%).
 
 **How cost moves reach profit:** Management: 'We do not work on commodity pricing' (profile §1). Pass-through terms are not disclosed.
 
-**Sensitivity:** raw materials were **39.3% of sales in FY26** (FY25: 38.2%, Screener). A 10% move across the whole raw-material bill is worth about **393 bps of margin before any pass-through**. The tracked inputs averaged **+16.9% over three months**, which would be roughly **664 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **39.3% of sales in FY26** (FY25: 38.2%, Screener). A 10% move across the whole raw-material bill is worth about **393 bps of margin before any pass-through**. The tracked inputs averaged **+6.1% over three months**, which would be roughly **240 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Steel Long | Input cost | -3.1% | +16.9% | +35.2% | -3.1% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:30 am IST |
-| Two Wheeler - Retail Sales (YoY, Oct 26) | Demand driver | — | +8.1% | -28.4% | — | 🔴 headwind | Tijori macro (India) · Oct 26 |
-| Passenger Car - Retail Sales (YoY, Oct 26) | Demand driver | — | +11.3% | -14.2% | — | 🔴 headwind | Tijori macro (India) · Oct 26 |
-| Commercial Vehicles - Retail Sales (YoY, Oct 26) | Demand driver | — | +18.1% | +2.3% | — | ⚪ flat | Tijori macro (India) · Oct 26 |
+| Steel Long | Input cost | -5.9% | +6.1% | +29.4% | -6.5% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Two Wheeler - Retail Sales (YoY, Nov 26) | Demand driver | — | +10.9% | +28.0% | — | 🟢 tailwind | Tijori macro (India) · Nov 26 |
+| Passenger Car - Retail Sales (YoY, Nov 26) | Demand driver | — | +9.5% | +10.7% | — | 🟢 tailwind | Tijori macro (India) · Nov 26 |
+| Commercial Vehicles - Retail Sales (YoY, Nov 26) | Demand driver | — | +14.5% | +3.5% | — | ⚪ flat | Tijori macro (India) · Nov 26 |
 
 **Why each factor is here:**
 
 - **Steel Long**: Needle-roller bearings are made from bearing-steel bar and wire (my inference; the profile says only 'small steel components').
-- **Two Wheeler - Retail Sales (YoY, Oct 26)**: >90% of Indian vehicles carry NRB bearings (profile §1).
-- **Passenger Car - Retail Sales (YoY, Oct 26)**: Same (profile §1).
-- **Commercial Vehicles - Retail Sales (YoY, Oct 26)**: Same (profile §1).
+- **Two Wheeler - Retail Sales (YoY, Nov 26)**: >90% of Indian vehicles carry NRB bearings (profile §1).
+- **Passenger Car - Retail Sales (YoY, Nov 26)**: Same (profile §1).
+- **Commercial Vehicles - Retail Sales (YoY, Nov 26)**: Same (profile §1).
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

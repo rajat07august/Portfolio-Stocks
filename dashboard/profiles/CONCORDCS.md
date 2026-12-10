@@ -11,11 +11,17 @@
 > **⚠️ TICKER RENAMED 2-Aug-2026: CONCORD → CONCORDCS.** This is **Concord Control Systems Ltd (BSE 543619)** — railway/metro electronics, Sector 5. It is **not** Concord Biotech Ltd (BSE 543960, ticker `CONCORDBIO`, Sector 12), which was added to the watchlist on 2-Aug-2026, and **not** Concord Enviro Systems. The old `CONCORD` ticker caused a real mis-fetch during a bulk CMP refresh (logged in CLAUDE.md, 18-Jul-2026); the rename removes the ambiguity at source. Concall folder also renamed `Fetched Concalls/543619` → `Fetched Concalls/CONCORDCS`.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 2,649** · market cap ₹ 2,751 Cr. · P/E 49.0x · ROCE (TTM) 27.3 % · ROE (TTM) 23.3 % · 52-wk ₹ 3,070 / 1,837 · **vs ₹2,860 at baseline (-7.4%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 2,560** · market cap ₹ 2,658 Cr. · P/E 47.4x · ROCE (TTM) 27.3 % · ROE (TTM) 23.3 % · 52-wk ₹ 3,070 / 1,837 · **vs ₹2,860 at baseline (-10.5%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 2-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Newspaper publication only · (earlier: 🆕 🟢 H1: revenue & PAT +94%, order book ~₹846cr; receivables +59% since March · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine; promoter −1.66pp over the half, cause not established · (earlier: AGM passed; main-board migration still awaiting exchange approval · (earlier: 🟢 Shareholders approved BSE SME → BSE Main Board migration AND a direct NSE main-board listing (both special resolutions, passed 19-Sep) · (earlier in window: Board approves migration to the BSE Main Board and a direct NSE Main Board listing (postal ballot); FY26 annual report and new auditors; stock −22% to ₹2,229)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 2-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Newspaper publication only · (earlier: 🆕 🟢 H1: revenue & PAT +94%, order book ~₹846cr; receivables +59% since March · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine; promoter −1.66pp over the half, cause not established · (earlier: AGM passed; main-board migration still awaiting exchange approval · (earlier: 🟢 Shareholders approved BSE SME → BSE Main Board migration AND a direct NSE main-board listing (both special resolutions, passed 19-Sep) · (earlier in window: Board approves migration to the BSE Main Board and a direct NSE Main Board listing (postal ballot); FY26 annual report and new auditors; stock −22% to ₹2,229))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
+**Routine filings only:** analyst-meet intimation (27-Nov).
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -89,10 +95,10 @@ Screener P/E 54.6x (was 70x), ROCE 30.6%, ROE 25.8%; market cap ₹2,315cr; 52-w
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** No traded input or demand series is tracked for a railway electronics maker; the driver is Indian Railways' Kavach ordering.
+**Read (10-Dec-2026, mine, not management's):** No traded input or demand series is tracked for a railway electronics maker; the driver is Indian Railways' Kavach ordering.
 
 **How cost moves reach profit:** No tracked price or macro series drives this business directly. The driver is railway capex and Kavach orders.
 
@@ -100,7 +106,7 @@ Screener P/E 54.6x (was 70x), ROCE 30.6%, ROE 25.8%; market cap ₹2,315cr; 52-w
 
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

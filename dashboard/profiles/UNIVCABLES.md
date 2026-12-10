@@ -29,11 +29,17 @@
 ---
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 1,126** · market cap ₹ 3,908 Cr. · P/E 18.1x · ROCE (TTM) 11.3 % · ROE (TTM) 9.9 % · 52-wk ₹ 1,775 / 576 · **vs ₹1,551 at baseline (-27.4%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,134** · market cap ₹ 3,933 Cr. · P/E 18.2x · ROCE (TTM) 11.3 % · ROE (TTM) 9.9 % · 52-wk ₹ 1,775 / 576 · **vs ₹1,551 at baseline (-26.9%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 13-Oct-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 🟡 Q2: revenue +25%, margin 9.3%, standalone PAT −9%; H1 CFO −₹88cr, borrowings +₹296cr; LatAm order confirmed · (earlier: 🆕 ⚪ Quiet — verified on the exchange feed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 CARE A/Stable reaffirmed on facilities up 30% to ₹3,979cr; Q2 results board meeting 4-Nov))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 13-Oct-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 🟡 Q2: revenue +25%, margin 9.3%, standalone PAT −9%; H1 CFO −₹88cr, borrowings +₹296cr; LatAm order confirmed · (earlier: 🆕 ⚪ Quiet — verified on the exchange feed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 CARE A/Stable reaffirmed on facilities up 30% to ₹3,979cr; Q2 results board meeting 4-Nov)))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
+**Routine filings only:** unsolicited ESG rating (9-Dec).
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — Routine filings only**
 **Routine filings only:** postal ballot notice (18-Nov) for the independent-director appointment of Sutirtha Bhattacharya, already on the card; voting 19-Nov to 18-Dec.
@@ -73,23 +79,23 @@
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Metals fell sharply (copper −17.7% and aluminium −16.0% over three months; copper −16.6% in the month) while polymers stay high (PVC +10.9%; polyethylene, an XLPE proxy, +35.8%). Raw materials were 75% of FY26 sales; power generation +21.6% YoY in October.
+**Read (10-Dec-2026, mine, not management's):** Metals fell further (copper −13.5% and aluminium −18.9% over three months; −10.1% and −11.8% in the month). Polymers turned down in the month (PVC −4.2%; LDPE, an XLPE proxy, −17.1%) after a strong run. Raw materials were 75% of FY26 sales; power generation +21.6% YoY in October.
 
 **How cost moves reach profit:** Partial. EPC contracts carry price-escalation clauses, key inputs are tied up when large orders are bid, and a hedging desk has run since Jan-2022 (CARE, Feb-2026). The share of the bill that is passed through is not disclosed.
 
-**Sensitivity:** raw materials were **75.0% of sales in FY26** (FY25: 76.0%, Screener). A 10% move across the whole raw-material bill is worth about **750 bps of margin before any pass-through**. The tracked inputs averaged **-7.6% over three months**, which would be roughly **570 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **75.0% of sales in FY26** (FY25: 76.0%, Screener). A 10% move across the whole raw-material bill is worth about **750 bps of margin before any pass-through**. The tracked inputs averaged **-10.5% over three months**, which would be roughly **788 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Copper (COMEX) (5.4275 $/lb) | Input cost | -16.6% | -17.7% | +8.6% | -20.2% | 🟢 tailwind | Yahoo Finance · 25-Nov-2026 |
-| Aluminium (COMEX) (2,872.5 $/t) | Input cost | -12.1% | -16.0% | +4.8% | -31.5% | 🟢 tailwind | Yahoo Finance · 24-Nov-2026 |
-| LDPE | Proxy / context | +5.5% | +35.8% | +75.6% | -1.5% | ⚪ context | Tijori (indianpetrochem.com) · 25 Nov, 09:00 am IST |
-| PVC | Input cost | +1.2% | +10.9% | +49.0% | -33.8% | 🔴 headwind | Tijori (indianpetrochem.com) · 25 Nov, 09:00 am IST |
-| USD/INR (92.26 ₹ per $) | FX (export revenue) | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
-| Production - Electricity (YoY, Oct 26) | Demand driver | — | +14.9% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
+| Copper (COMEX) (5.591 $/lb) | Input cost | -10.1% | -13.5% | +6.0% | -17.8% | 🟢 tailwind | Yahoo Finance · 10-Dec-2026 |
+| Aluminium (COMEX) (2,800.25 $/t) | Input cost | -11.8% | -18.9% | -0.2% | -33.2% | 🟢 tailwind | Yahoo Finance · 10-Dec-2026 |
+| LDPE | Proxy / context | -17.1% | +13.1% | +48.6% | -17.3% | ⚪ context | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
+| PVC | Input cost | -4.2% | +1.0% | +48.1% | -37.3% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
+| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| Production - Electricity (YoY, Oct 26) | Demand driver | — | +15.3% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
 
@@ -102,7 +108,7 @@
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

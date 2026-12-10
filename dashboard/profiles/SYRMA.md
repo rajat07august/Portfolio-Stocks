@@ -12,11 +12,17 @@
 > **Concall gate: ✅ CLEARED.** Q1FY27 call held **30-Jul-2026**, transcript filed **4-Aug-2026** (90,971 chars), on disk with five earlier transcripts (May-2025 → Jun-2026), the deck and the press release. Management: **J.S. Gujral (MD)**, **Jayesh Doshi (WTD)**, **Jaidit Singh Brar (CEO — new)**, **Bijay Agrawal (CFO)**, **Nikhil Gupta (Head IR)**. Analysts included **ICICI Securities, Motilal Oswal, JP Morgan**.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 1,491** · market cap ₹ 28,753 Cr. · P/E 68.1x · ROCE (TTM) 17.0 % · ROE (TTM) 15.1 % · 52-wk ₹ 1,823 / 634 · **vs ₹1,465 at baseline (+1.8%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,661** · market cap ₹ 32,021 Cr. · P/E 75.9x · ROCE (TTM) 17.0 % · ROE (TTM) 15.1 % · 52-wk ₹ 1,823 / 634 · **vs ₹1,465 at baseline (+13.4%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 15-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ Syrma Kaga rights issue done · (earlier: 🆕 ⚪ Official Q2 transcript filed 6-Nov · (earlier: 🆕 🟢 Q2: revenue +73% to ₹2,000cr, PAT +87% · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine; promoter −0.66pp unexplained · (earlier: Trading window closed; the Jodhpur medtech plant still unquantified · (earlier: Subsidiary Syrma Johari MedTech opened a medical plastics and precision moulding plant in Jodhpur; WTD appointment clarification filed · (earlier in window: Elemaster JV plant inaugurated in Bengaluru; Kaga JV company incorporated; Executive Chairman re-appointed; stock +18% to ₹1,729 at 90x)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 15-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ ID resignation; new Elcome step-down subsidiary · (earlier: 🆕 ⚪ Syrma Kaga rights issue done · (earlier: 🆕 ⚪ Official Q2 transcript filed 6-Nov · (earlier: 🆕 🟢 Q2: revenue +73% to ₹2,000cr, PAT +87% · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine; promoter −0.66pp unexplained · (earlier: Trading window closed; the Jodhpur medtech plant still unquantified · (earlier: Subsidiary Syrma Johari MedTech opened a medical plastics and precision moulding plant in Jodhpur; WTD appointment clarification filed · (earlier in window: Elemaster JV plant inaugurated in Bengaluru; Kaga JV company incorporated; Executive Chairman re-appointed; stock +18% to ₹1,729 at 90x))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — Independent director resigns; new marine-electronics step-down subsidiary**
+**9-Dec: Independent Director Bharat Anand (Audit Committee member) resigned citing professional commitments, confirming no other reason.** 9-Dec: subsidiary Elcome Integrated Systems incorporated Autocomm Navigation Pvt Ltd (₹10 lakh; marine navigation, communication and defence electronics). Media: JPMorgan upgraded to Neutral on valuation (27-Nov).
+> **Why it matters:** Routine board churn and a shell subsidiary.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — Syrma Kaga rights issue completed (60:40)**
 **18-Nov: Syrma Kaga Electronics completed a ₹24.99cr rights issue** at ₹496 — Syrma ₹14.99cr, Kaga ₹9.99cr; Syrma stays at 60%.
@@ -95,10 +101,10 @@ Screener P/E 89.8x (was 76.1x), ROCE 16.8%, ROE 14.0%; market cap ₹33,338cr; p
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago; components are dollar-priced, so this is context.
+**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; components are dollar-priced, so this is context.
 
 **How cost moves reach profit:** Management was asked whether rising memory prices are a pass-through (profile); components are mostly imported.
 
@@ -106,14 +112,14 @@ Screener P/E 89.8x (was 76.1x), ROCE 16.8%, ROE 14.0%; market cap ₹33,338cr; p
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.26 ₹ per $) | Proxy / context | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ context | Yahoo Finance · 25-Nov-2026 |
+| USD/INR (92.705 ₹ per $) | Proxy / context | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ context | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Imports components in dollars and exports 24% of revenue; the net effect is not disclosed.
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

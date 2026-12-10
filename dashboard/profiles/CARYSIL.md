@@ -14,11 +14,17 @@
 > **🆕 What the official transcript adds, and it is substantial:** **FY27 capex of ₹80–90 crore**, 80% of it into core kitchen sinks · **the factory is running seven days a week and management calls it *"a serious stress"*** · **the US tariff discount rollback is ~90% complete and is a price restoration, not a one-off credit** · **a Lowe's display-cost share of USD 3–4 million that "will not happen now"** · and Q1's soft quartz growth explained by **container delays, not demand**.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 916** · market cap ₹ 2,606 Cr. · P/E 24.2x · ROCE (TTM) 18.2 % · ROE (TTM) 16.6 % · 52-wk ₹ 1,281 / 732 · **vs ₹1,155 at baseline (-20.7%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 860** · market cap ₹ 2,447 Cr. · P/E 22.7x · ROCE (TTM) 18.2 % · ROE (TTM) 16.6 % · 52-wk ₹ 1,281 / 732 · **vs ₹1,155 at baseline (-25.5%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 🟢 German retailer framework agreement (no value stated) · (earlier: 🆕 ⚪ Official Q2 transcript filed 9-Nov · (earlier: 🆕 🔴 Executive Director & Group CFO resigned (effective 16-Nov); Q2 revenue +15%, PAT +7%; postal ballot passed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Bobby Deol brand endorsement; Q2 call 5-Nov · (earlier: ✅ The undisclosed postal ballot resolves to something benign — a special resolution for Prayasvin Patel's ID appointment; result due 2-Nov · (earlier: Prayasvin B. Patel appointed additional independent director; AGM held 22-Sep with all resolutions passed; postal ballot notice to follow · (earlier in window: New Chief Technology Officer; FY26 annual report and dividend payment date; nothing else filed; stock −2%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 🟢 German retailer framework agreement (no value stated) · (earlier: 🆕 ⚪ Official Q2 transcript filed 9-Nov · (earlier: 🆕 🔴 Executive Director & Group CFO resigned (effective 16-Nov); Q2 revenue +15%, PAT +7%; postal ballot passed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Bobby Deol brand endorsement; Q2 call 5-Nov · (earlier: ✅ The undisclosed postal ballot resolves to something benign — a special resolution for Prayasvin Patel's ID appointment; result due 2-Nov · (earlier: Prayasvin B. Patel appointed additional independent director; AGM held 22-Sep with all resolutions passed; postal ballot notice to follow · (earlier in window: New Chief Technology Officer; FY26 annual report and dividend payment date; nothing else filed; stock −2%))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
+**Routine filings only:** two officials ceased to be senior management after a reorganisation of the CMD's office (27-Nov); an unsolicited CFC Finlease ESG rating (10-Dec).
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟢 18 → 25-Nov-2026 — Framework supply agreement with a German bathroom/kitchen retailer for EU + Switzerland**
 **24-Nov: framework supply agreement (Carysil + Carysilnox) with an unnamed Germany-based specialist retailer** for 11 SKUs of quartz and stainless-steel sinks, sold in the EU and Switzerland under 'a leading international premium kitchen and bathroom brand'; DAP basis against purchase orders; terminable on 12 months' notice. The company says the customer could become a top-ten customer in the medium term and top-five in the long term — *'subject to actual orders'*.
@@ -85,10 +91,10 @@ Screener P/E 29.9x, ROCE 18.0%, ROE 17.4%; market cap ₹3,218cr; promoter 41.34
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Methyl-methacrylate −10.6% in the month (−4.2% over three months), a tailwind for acrylic sinks; quartz is not tracked. the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago.
+**Read (10-Dec-2026, mine, not management's):** Methyl-methacrylate −7.9% in the month (−2.7% over three months), a tailwind for acrylic sinks; quartz is not tracked. the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago.
 
 **How cost moves reach profit:** Not disclosed. Pricing to IKEA and Lowe's is contractual (my inference).
 
@@ -96,8 +102,8 @@ Screener P/E 29.9x, ROCE 18.0%, ROE 17.4%; market cap ₹3,218cr; promoter 41.34
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Methyl-Methacrylate | Input cost | -10.6% | -4.2% | +55.3% | -28.9% | 🟢 tailwind | Tijori (indianpetrochem.com) · 25 Nov, 09:00 am IST |
-| USD/INR (92.26 ₹ per $) | FX (export revenue) | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
+| Methyl-Methacrylate | Input cost | -7.9% | -2.7% | +46.2% | -29.9% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
+| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
@@ -105,7 +111,7 @@ Screener P/E 29.9x, ROCE 18.0%, ROE 17.4%; market cap ₹3,218cr; promoter 41.34
 - **USD/INR**: Export-led: IKEA, Lowe's and other global retailers (profile §1).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

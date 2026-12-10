@@ -8,11 +8,17 @@
 > **Structural note that governs how this profile should be read: CARE holds ONE earnings call a year, after Q4 only.** Its transcript filings run May-2026, May-2025, May-2024 — nothing in between. There is no Q1FY27 concall and there never will be. Three transcripts is therefore **the complete available universe, not a fetch gap** — but it is also the thinnest investor-communication cadence of any high-conviction name in this library, and that is a choice rather than a constraint. This profile is grounded in the **full Q4FY26 annual call (14-May-2026, 87,518 chars)**, the **Q1FY27 investor deck + press release (7-Aug-2026)**, the **audited FY26 results filing (13-May-2026)**, and **17 NSE/BSE filings read individually**.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 1,561** · market cap ₹ 4,707 Cr. · P/E 24.3x · ROCE (TTM) 26.4 % · ROE (TTM) 19.5 % · 52-wk ₹ 1,838 / 1,393 · **vs ₹1,687 at baseline (-7.5%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,643** · market cap ₹ 4,956 Cr. · P/E 25.6x · ROCE (TTM) 26.4 % · ROE (TTM) 19.5 % · 52-wk ₹ 1,838 / 1,393 · **vs ₹1,687 at baseline (-2.6%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 12-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ Operus JV incorporated · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: income +20%, EBITDA +23% (52% margin), PAT +26%; ₹10 interim dividend · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 SBI and NSEIX each to take 9.9% of CareEdge Global IFSC; CARE keeps 80.2% · (earlier: Routine ESOP allotment and meet schedule · (earlier: No material filings in the window; 1 routine item(s) · (earlier in window: No material company event: investor-meet schedule and ESOP allotments only; stock −1%)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 12-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Operus JV incorporated · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: income +20%, EBITDA +23% (52% margin), PAT +26%; ₹10 interim dividend · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 SBI and NSEIX each to take 9.9% of CareEdge Global IFSC; CARE keeps 80.2% · (earlier: Routine ESOP allotment and meet schedule · (earlier: No material filings in the window; 1 routine item(s) · (earlier in window: No material company event: investor-meet schedule and ESOP allotments only; stock −1%))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
+**Routine filings only:** investor-meet intimations; ESOP allotment (3-Dec).
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — Operus Consulting JV incorporated**
 **20-Nov: Operus Consulting Limited, the 50:50 JV with Vestian approved in March, incorporated.**
@@ -76,10 +82,10 @@ Screener P/E 28.3x, ROCE 26.3%, ROE 19.7%; 52-week range ₹1,393–1,838.
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Credit to large industry +8.8% YoY (Sep), down from 16.6% in August: fewer new bank facilities to rate.
+**Read (10-Dec-2026, mine, not management's):** Credit to large industry +8.8% YoY (Sep), down from 16.6% in August: fewer new bank facilities to rate.
 
 **How cost moves reach profit:** No commodity inputs.
 
@@ -93,7 +99,7 @@ Screener P/E 28.3x, ROCE 26.3%, ROE 19.7%; 52-week range ₹1,393–1,838.
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

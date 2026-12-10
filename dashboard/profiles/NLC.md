@@ -12,11 +12,17 @@
 > **🔴 The single rule for this company: tax-normalise every profit comparison.** FY26's effective tax rate was **2.7%**; FY25's was 26.6%; Q1FY27's was 33%. **Reported PAT is not comparable across any two periods here without adjustment**, and the headline records that justified a High conviction at initiation were substantially an accounting event. **Read the PBT line first.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 227** · market cap ₹ 31,498 Cr. · P/E 9.5x · ROCE (TTM) 9.6 % · ROE (TTM) 17.0 % · 52-wk ₹ 388 / 222 · **vs ₹275 at baseline (-17.5%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 230** · market cap ₹ 31,930 Cr. · P/E 9.6x · ROCE (TTM) 9.6 % · ROE (TTM) 17.0 % · 52-wk ₹ 388 / 222 · **vs ₹275 at baseline (-16.4%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 15-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 🟡 NIRL DRHP filed (₹3,300cr fresh + NLC OFS); NALCO power JV; call transcript pending · (earlier: 🆕 ⚪ PPA for 100 MW of the SJVN wind award · (earlier: 🆕 🔴 Q2: PBT −50%; PAT +83% only via a ₹988cr deferred-tax credit; NIRL IPO with 10cr-share OFS; +660 MW at Ghatampur · (earlier: 🆕 ⚪ Non-binding Odisha MoUs (3,200 MW thermal, ~₹35,000cr potential); ESG upgrade · (earlier: 🟢 50 MW/200 MWh BESS award (WBSEDCL); ₹1,000cr CP; Board asks the Ministry of Coal to fill board seats · (earlier: 🟢 50:50 JV with NALCO approved for a 1080 MW captive thermal plant; ₹500cr CP; a new Executive Director · (earlier: ₹500cr commercial paper issued; the CMD is given additional charge of Director (Finance) for three months — a second portfolio on one office · (earlier in window: Permanent CMD appointed (the CFO, who vacates his seat); US$100m ECB approved; CRISIL AAA reaffirmed; 110 MW solar PPA signed; new joint auditors)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 15-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟡 Official call: FY27 under-recovery > FY26; e-auction ₹2,800/t windfall; ₹1.6 lakh cr capex plan · (earlier: 🆕 🟡 NIRL DRHP filed (₹3,300cr fresh + NLC OFS); NALCO power JV; call transcript pending · (earlier: 🆕 ⚪ PPA for 100 MW of the SJVN wind award · (earlier: 🆕 🔴 Q2: PBT −50%; PAT +83% only via a ₹988cr deferred-tax credit; NIRL IPO with 10cr-share OFS; +660 MW at Ghatampur · (earlier: 🆕 ⚪ Non-binding Odisha MoUs (3,200 MW thermal, ~₹35,000cr potential); ESG upgrade · (earlier: 🟢 50 MW/200 MWh BESS award (WBSEDCL); ₹1,000cr CP; Board asks the Ministry of Coal to fill board seats · (earlier: 🟢 50:50 JV with NALCO approved for a 1080 MW captive thermal plant; ₹500cr CP; a new Executive Director · (earlier: ₹500cr commercial paper issued; the CMD is given additional charge of Director (Finance) for three months — a second portfolio on one office · (earlier in window: Permanent CMD appointed (the CFO, who vacates his seat); US$100m ECB approved; CRISIL AAA reaffirmed; 110 MW solar PPA signed; new joint auditors))))))))</span></summary>
 <div class="upd-body">
+
+**🟡 24-Nov → 10-Dec-2026 — Official transcript read: under-recovery will be HIGHER this year; coal e-auction windfall; ₹1.6 lakh cr plan**
+**The official transcript of the 20-Nov institutional meet was filed on 25-Nov (as a web link) and has been read in full** (`Fetched Concalls/NLC/NLC_Transcript_2026-11.pdf`). H1 group revenue ₹9,449cr (+18%), PAT ₹1,764cr (+12.8%). **The CMD: *"So definitely, this year under recovery will be more than the last year on a group level ... But next year onwards ... it will substantially come down"*** (FY26 ~₹800cr). Ghatampur ~₹490cr to September (coal short for 6–7 months, two of three units ran); one NUPPL unit shut for seven months. The fix is Pachwara rail evacuation from February–March. **Coal e-auction: last price close to ₹2,800/t vs ₹1,500–1,600 before and ₹800–900 in Q1 — "a little bit irrational"**; about half of coal goes to e-auction. **Corporate Plan 2032: ₹1.6 lakh crore capex**; RE 1.8 → 16.2 GW, thermal 6.6 → 14.9 GW, mining 50 → 122 MTPA. FY27 RE COD target 950 MW; FY28 onward 2 GW a year. **28-Nov: BSE and NSE fined ₹10.48 lakh each for board-composition non-compliance;** waiver sought.
+> **Why it matters:** **A worse FY27 on under-recovery, partly hidden by a coal-price windfall management itself expects to fade.** The recovery story moves to FY28 and depends on one rail link. The capex plan is very large against ₹23,400cr of group net worth.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟡 18 → 25-Nov-2026 — NIRL files its IPO DRHP (₹3,300cr fresh + 10 crore shares OFS by NLC); NALCO captive-power JV; GUVNL BESS PPA**
 **19-Nov: NLC India Renewables (NIRL, 100% subsidiary) filed its DRHP — fresh issue up to ₹3,300cr plus an offer for sale of up to 10,00,00,000 shares held by NLC India.** 23-Nov: **NLC NALCO Power Private Limited incorporated (50:50)** for a 4 × 270 MW (1,080 MW) captive thermal plant at Angul for NALCO. 18-Nov: NIRL signed the BESPA with GUVNL for **275 MW / 550 MWh** of standalone storage. The Q2FY27 call was held 20-Nov; **no official transcript is filed yet — StockScans holds only an automated transcript.**
@@ -105,16 +111,18 @@ Screener P/E 11.6x, ROCE 8.4%, ROE 11.9%; promoter (President of India) 69.47%; 
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** Power generation +21.6% and coal output +23.1% YoY in October: demand is strong for a thermal and lignite generator.
+**Read (10-Dec-2026, mine, not management's):** Power generation +21.6% and coal output +23.1% YoY in October: demand is strong for a thermal and lignite generator. Coal e-auction prices (~₹2,800/t, per the CMD) are a windfall the company expects to fade.
 
 **How cost moves reach profit:** Power is sold under regulated, cost-plus tariffs, so fuel prices pass through (my inference).
 
+**Sensitivity:** raw materials were **1.0% of sales in FY23** (FY22: 4.0%, Screener). A 10% move across the whole raw-material bill is worth about **10 bps of margin before any pass-through**.
+
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Production - Electricity (YoY, Oct 26) | Demand driver | — | +14.9% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
+| Production - Electricity (YoY, Oct 26) | Demand driver | — | +15.3% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 | Production - Coal (YoY, Oct 26) | Proxy / context | — | +10.0% | +23.1% | — | ⚪ context | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
@@ -124,7 +132,7 @@ Screener P/E 11.6x, ROCE 8.4%, ROE 11.9%; promoter (President of India) 69.47%; 
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -250,6 +258,11 @@ Screener P/E 11.6x, ROCE 8.4%, ROE 11.9%; promoter (President of India) 69.47%; 
 | **"GoI holding stable post-Mar-24 OFS"** *(the initiation claim)* | initiation | 🔴 **No longer true — 72.20% → 69.47%** | 🔴 **Falsified** |
 | Leadership | — | **CMD held in additional charge** by the Additional Secretary, Ministry of Coal | 🟡 |
 | Investor engagement | — | **No Q1FY27 earnings call**; last transcript 2-Jun-2026 | 🟡 |
+| **Group under-recovery FY27 vs FY26 (~₹800cr)** | FY27 | **CMD, 20-Nov: "more than the last year on a group level"** | 🔴 **Worse, by management's own word** |
+| **Pachwara coal evacuation** | "February, March" 2027 | Railway siding not ready | 🕐 |
+| **TS2 second expansion (2×500 MW) award** | "by December end" 2026 | Technical evaluation | 🕐 |
+| **950 MW RE COD** | by Mar-2027 | 500 MW Kawada nearly ready; transmission line pending | 🕐 |
+| **Investor engagement (Q2)** | — | **Institutional meet 20-Nov; official transcript filed 25-Nov** | ✅ |
 
 **Verdict on management:** *The operating record is real and improving — coal production +7.84%, group generation +25%, operating margin at the best level in the visible series, 100% debtor collection, a AAA rating, and two well-structured growth additions in a single quarter. For a lignite PSU, that is good execution. **What this review exposes is a disclosure and evidence problem rather than an operating one:** the FY26 profit record rested on a 2.7% tax rate that nobody flagged, the Q1FY27 press release reports down to PBT and omits the one line that fell, no earnings call was held this quarter, and the CMD's chair is filled in additional charge. **None of that is disqualifying — but a High conviction needs evidence that survives being checked, and the original evidence did not.***
 
@@ -333,6 +346,27 @@ Screener P/E 11.6x, ROCE 8.4%, ROE 11.9%; promoter (President of India) 69.47%; 
 **FY26 CFO ₹5,166cr at 108% of operating profit**, and above 75% in seven of the last eight years. **But investing outflow was ₹7,549cr, giving free cash flow of −₹2,474cr**, funded by ₹2,907cr of financing inflow. **This is a company in a heavy build phase — appropriate for a AAA-rated PSU adding capacity, but it is not self-funding today.**
 
 ---
+
+### 📊 Q2FY27 Refresh — official transcript of the 20-Nov institutional meet (10-Dec-2026)
+
+*Sources: the official transcript (15 pages), filed with the exchanges on 25-Nov-2026 as a web link and saved as `Fetched Concalls/NLC/NLC_Transcript_2026-11.pdf`, **read in full**; StockScans' call summary was checked against it and the quotes below are from the official text. Exchange fines letter 28-Nov-2026.*
+
+| ₹cr (group) | H1FY27 | H1FY26 | YoY |
+|---|---|---|---|
+| Revenue from operations | **9,449** | 8,004 | **+18.1%** |
+| PAT | **1,764** | 1,564 | **+12.8%** |
+| EBITDA (approx., deck) | ~3,300 (35%) | — | — |
+| Net worth (30-Sep) | **23,401** | 19,996 | +17.2% |
+
+**Under-recovery is the quarter's story, and it gets worse before it gets better.** The CMD, on the group: *"So definitely, this year under recovery will be more than the last year on a group level ... But next year onwards, financial year onwards, it will substantially come down."* FY26 was ~₹800cr (the analyst's figure, not contested). **Ghatampur ~₹490cr to September** — coal was short for six to seven months and only two of three units ran though COD was declared on all three; it needs ~7–7.5 rakes a day and gets 3–4. **NUPPL had one unit shut for all seven months.** TS2 expansion's second-unit modification starts February–March (four months). NNTPS availability ~60% against 72% a year ago. **The fix is logistics:** Pachwara's rail evacuation is not ready — *"maybe last February or March month, we can start some activity"* — plus 2–3 rakes from Talabira by road-cum-rail. Full-fledged Ghatampur is two to three quarters away *(the analyst's framing, which the CMD did not contest)*.
+
+**The offset is a coal-price windfall management calls "irrational".** Last e-auction *"close to ₹2,800"* a tonne, against ₹1,500–1,600 in the prior period and ₹800–900 in Q1 — eastern-India output fell after a long monsoon; *"maybe this price will remain for some period, and again, it will taper down"*. About half of coal is sold by e-auction. **FY27's reported profit therefore mixes a larger under-recovery with a temporary coal windfall; neither is the run-rate.**
+
+**Corporate Plan 2032 (board-approved): ₹1.6 lakh crore of capex** — green ₹78,000cr, thermal ₹66,000cr, mining ₹11,000cr, diversification ₹6,500cr — taking mining 50 → 122 MTPA, thermal 6.6 → 14.9 GW and renewables 1.8 → 16.2 GW in six years; regulated equity ₹33,500cr of ₹51,270cr by 2032. Thermal pipeline: Ghatampur U4 (660 MW), Talabira 3×800 MW (BHEL), TS2 second expansion 2×500 MW (*award "by December end"*), Bijnag 2×125 MW, the NALCO JV ~4×270 MW, and 4×800 MW in Madhya Pradesh. Renewables: 950 MW COD targeted in FY27 (600 MW Kawada + 350 MW wind); *"we are planning to add every year 2 GW capacity"* from FY28. NIRL H1 revenue ₹462cr, PAT ₹150cr.
+
+**Exchange fines (28-Nov):** BSE and NSE fined ₹10,47,840 each for board and committee composition (independent and women directors); NLC sought a waiver as appointments rest with the President through the Ministry of Coal.
+
+**Read for the thesis:** the FY26 "record PAT" was already shown to be ~30% tax-inflated (§4); FY27 now carries a heavier under-recovery partly masked by a coal windfall, and the capex plan is ~7x group net worth. **The recovery case has moved to FY28 and rests on one rail link and a coal price that management expects to fall.** *(My reading; no conviction change.)*
 
 ## 5. Connecting the Dots
 
@@ -466,6 +500,8 @@ FY26's effective rate was **2.7%** (₹106cr on ₹3,875cr of PBT) against 26.6%
 
 **Risk 3 — 🔴 Free cash flow is negative and the build phase has not peaked.** FY26 FCF **−₹2,474cr** on ₹7,549cr of investing. **Watch:** when capex turns.
 
+> ⚠️ **ACCUMULATING (10-Dec-2026):** Corporate Plan 2032 sets **₹1.6 lakh crore** of capex over six years against ₹23,401cr of group net worth — the build phase has not peaked, it has been extended.
+
 **Risk 4 — 🟡 Other income is normalising down** — ₹497cr → ₹228cr in a single quarter, and it drove most of the reported EBITDA shortfall. **A large and unexplained swing factor.**
 
 **Risk 5 — ✅ RESOLVED 17-Sep-2026 (was 🟡 No permanent CMD)**, with the role in additional charge by a Ministry official, during a 1,080 MW JV and a ₹7,500cr programme.
@@ -473,11 +509,17 @@ FY26's effective rate was **2.7%** (₹106cr on ₹3,875cr of PBT) against 26.6%
 
 **Risk 6 — 🟡 No Q1FY27 earnings call** against a quarterly cadence. **A skipped call is how a 2.7% tax rate goes unexamined for a year.**
 
+> ✅ **RESOLVED for Q2 (10-Dec-2026):** the 20-Nov institutional meet has an official transcript (filed 25-Nov), read in full.
+
 **Risk 7 — 🟡 ROCE of 10.4% against ROE of 17.5%** — the gap is leverage, and leverage is what funds the build.
 
 **Risk 8 — 🟡 Regulatory and tariff reset risk.** A discom-facing generator's realisations are set administratively, not commercially.
 
+> ⚠️ **MATERIALIZED in FY27 (10-Dec-2026):** the CMD said group under-recovery *"will be more than the last year"* (FY26 ~₹800cr) — Ghatampur ~₹490cr to September, NUPPL added; relief is promised only from FY28.
+
 **Risk 9 — ⚪ Lignite and coal price volatility**, and environmental compliance costs on an ageing thermal fleet.
+
+> ⚠️ **ACCUMULATING — but upward for now (10-Dec-2026):** e-auction coal at ~₹2,800/t vs ₹800–900 in Q1. The CMD called it *"a little bit irrational"* and expects it to taper — **a windfall that flatters FY27 and should not be capitalised.**
 
 **Risk 10 — ⚪ NALCO JV execution.** No financial close, capex quantum, equity commitment or timeline has been disclosed.
 
@@ -513,6 +555,8 @@ FY26's effective rate was **2.7%** (₹106cr on ₹3,875cr of PBT) against 26.6%
 ---
 
 ## Source Appendix
+
+- **🆕 10-Dec-2026:** official transcript of the 20-Nov-2026 institutional investors' meet (filed 25-Nov as a link; `Fetched Concalls/NLC/NLC_Transcript_2026-11.pdf`, 15 pp, read in full); BSE/NSE fine letter and waiver request, 28-Nov-2026.
 
 **Primary documents:**
 - **Q1FY27 press release and results, 7-Aug-2026** — source for generation, revenue, the company-basis EBITDA and PBT, standalone coal and thermal figures, and the 100% collection efficiency. **Note: it does not report PAT.**

@@ -13,11 +13,17 @@
 > **📌 And the stock is up 28% since that refresh** — ₹4,364 on 28-Jul to **₹5,601** today, **1.3% below its 52-week high and 156% above its low.** Every one of the four watch items the refresh set has resolved *favourably on operations*. The expected return has still gone from **+21% to roughly zero**, because the price moved further than the news did.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 4,011** · market cap ₹ 23,843 Cr. · P/E 62.8x · ROCE (TTM) 22.1 % · ROE (TTM) 17.4 % · 52-wk ₹ 5,813 / 2,920 · **vs ₹5,601 at baseline (-28.4%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 4,453** · market cap ₹ 26,472 Cr. · P/E 69.7x · ROCE (TTM) 22.1 % · ROE (TTM) 17.4 % · 52-wk ₹ 5,813 / 3,006 · **vs ₹5,601 at baseline (-20.5%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: revenue +336%, PAT +335% (14.9% EBITDA margin); H1 PAT > FY26; order book ₹2,629cr + L1 ₹653cr · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Q2 call 26-Oct · (earlier: ESG rating and trading-window closure only · (earlier: AGM passed cleanly; ESG rating and meet schedule · (earlier in window: Stock −17% to ₹4,664, now below the ₹4,790 QIP price; QIP press release confirms the proceeds are for working capital, not capex; nothing else filed)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: revenue +336%, PAT +335% (14.9% EBITDA margin); H1 PAT > FY26; order book ₹2,629cr + L1 ₹653cr · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Q2 call 26-Oct · (earlier: ESG rating and trading-window closure only · (earlier: AGM passed cleanly; ESG rating and meet schedule · (earlier in window: Stock −17% to ₹4,664, now below the ₹4,790 QIP price; QIP press release confirms the proceeds are for working capital, not capex; nothing else filed))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
+**Routine filings only:** launched Skylus Workspace, an enterprise digital-workspace platform (27-Nov); two unsolicited ESG ratings.
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -83,10 +89,10 @@ Screener P/E 106x (was ~127x on the same earnings), ROCE 37.5%, ROE 32.8%; marke
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago; imported GPUs and CPUs get slightly cheaper.
+**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; imported GPUs and CPUs get slightly cheaper.
 
 **How cost moves reach profit:** GPU prices and allocation are not tracked; inventory days rose 86 → 110 to secure GPU supply (profile).
 
@@ -94,14 +100,14 @@ Screener P/E 106x (was ~127x on the same earnings), ROCE 37.5%, ROE 32.8%; marke
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.26 ₹ per $) | Input cost | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
+| USD/INR (92.705 ₹ per $) | Input cost | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: GPUs and servers are imported (my inference).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>

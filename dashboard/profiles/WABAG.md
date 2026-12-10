@@ -4,11 +4,17 @@
 **Thesis current as of: 18-Sep-2026 · Tracking since: 18-Sep-2026**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 23-Nov-2026 close (StockScans):** CMP **₹ 1,841** · market cap ₹ 11,514 Cr. · P/E 26.2x · ROCE (TTM) 21.0 % · ROE (TTM) 15.1 % · 52-wk ₹ 2,319 / 1,033 · **vs ₹2,110 at baseline (-12.7%)**
+**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,860** · market cap ₹ 11,632 Cr. · P/E 26.5x · ROCE (TTM) 21.0 % · ROE (TTM) 15.1 % · 52-wk ₹ 2,319 / 1,033 · **vs ₹2,110 at baseline (-11.8%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 18-Sep-2026 → 25-Nov-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: revenue +20%, PAT +22%; order book ~₹20,200cr; net cash >₹1,100cr · (earlier: 🆕 🟢 'Mega' (>₹1,000cr) RIL Jamnagar 302 MLD desalination order · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ ESOP allotment only · (earlier: Trading window closed; Q2FY27 ex-forex margin is the test · (earlier: No filings since the profile was written))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 18-Sep-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟡 IFC/Norfund/WaterEquity water platform (≤26%, ≤US$26.5m; exclusive EPC+O&M); Bahrain JV buyout · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: revenue +20%, PAT +22%; order book ~₹20,200cr; net cash >₹1,100cr · (earlier: 🆕 🟢 'Mega' (>₹1,000cr) RIL Jamnagar 302 MLD desalination order · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ ESOP allotment only · (earlier: Trading window closed; Q2FY27 ex-forex margin is the test · (earlier: No filings since the profile was written)))))))</span></summary>
 <div class="upd-body">
+
+**🟡 24-Nov → 10-Dec-2026 — Joins IFC, Norfund and WaterEquity in a US$100m+ water-infrastructure platform; buys out the Bahrain JV**
+**9-Dec: signed the shareholders' agreement (UN Water Conference, Abu Dhabi) for a municipal water and wastewater infrastructure investment platform with IFC, Norfund and WaterEquity — targeted equity US$100m+, for PPP treatment, reuse and wastewater projects in India and select overseas markets.** WABAG takes **up to 26%, up to US$26.52m in tranches**, and is the **exclusive technical partner for EPC and long-term O&M** of the projects (related-party once the platform invests). **7-Dec: Board approved buying the other 50% of WABAG Belhasa JV (Bahrain) for ≤US$18,500 → 99% subsidiary**; JV turnover ₹31.8cr FY26; completion by 31-Jan-2027.
+> **Why it matters:** **A pipeline of EPC + O&M work financed by others' equity** — the asset-light route into PPP that peers took with their own balance sheets. The cost is up to ~₹245cr of WABAG equity over time *(US$26.52m at ₹92, my arithmetic)* and related-party flows to watch. The Bahrain buyout is nominal.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 24-Nov → 10-Dec-2026 (sweep run 10-Dec IST); market data StockScans 9-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 18 → 25-Nov-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries across all 62 main-board and BSE names ("Limited" and "Ltd", grouped by company) returned nothing for this name, while the same queries found 33 other companies — a verified negative (§0A rule 6).
@@ -80,17 +86,17 @@ Swept both NSE and BSE: zero announcements.
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 25-Nov-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (25-Nov-2026, mine, not management's):** the rupee is ₹92.3/$, 2.8% stronger in the month and 1.4% over three months, 3.5% weaker than a year ago; the euro is 9.3% weaker over three months, a translation headwind on European and Middle-East work.
+**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; the euro is 9.0% weaker over three months, a translation headwind on European and Middle-East work.
 
 **How cost moves reach profit:** Management counts forex gains inside EBITDA; the rupee's slide to ~₹95/$ has been carrying reported margin (profile §4).
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.26 ₹ per $) | FX (export revenue) | -2.8% | -1.4% | +3.5% | -4.8% | ⚪ flat | Yahoo Finance · 25-Nov-2026 |
-| EUR/INR (100.9601 ₹ per €) | FX (export revenue) | -4.6% | -9.3% | -1.6% | -10.2% | 🔴 headwind | Yahoo Finance · 25-Nov-2026 |
+| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| EUR/INR (100.5664 ₹ per €) | FX (export revenue) | -4.5% | -9.0% | -3.7% | -10.6% | 🔴 headwind | Yahoo Finance · 10-Dec-2026 |
 
 **Why each factor is here:**
 
@@ -98,7 +104,7 @@ Swept both NSE and BSE: zero announcements.
 - **EUR/INR**: European contracts (my inference; the profile gives no currency split).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 25-Nov-2026 14:40 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -474,7 +480,7 @@ The Wriddhi strategy is a chain, and every link has held: **filter for payment s
 
 **1. 🔴 Forex reverses.** Q1FY27's ₹36.8cr gain was ~31% of PAT. **A flat rupee removes it; a rising rupee turns it into a loss** — as in Q1FY26 (−₹13.6cr). The natural hedge covers much of the exposure, but the size of the gains shows it does not cover all of it.
 
-> 📈 **Factor check 25-Nov-2026:** The euro is 9.3% weaker against the rupee over three months to 25-Nov: a translation headwind. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 10-Dec-2026:** The euro is 9.0% weaker against the rupee over three months to 10-Dec: a translation headwind. *(Numbers and sources: Input & factor check, at the top.)*
 
 **2. 🔴 The margin is weaker than it is presented.** Ex-forex EBITDA: FY25 12.8% → FY26 12.1% → Q1FY27 9.0%. **Management's guidance is being met on a reported basis while the underlying margin has trended down for five quarters.**
 
