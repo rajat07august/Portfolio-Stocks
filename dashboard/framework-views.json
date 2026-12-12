@@ -2,8 +2,8 @@
  "asof": {
   "fisher": "9-Dec-2026 (close)",
   "lynch": "9-Dec-2026 (close)",
-  "weinstein": "2026-12-05",
-  "indices": "2026-12-04"
+  "weinstein": "2026-12-12",
+  "indices": "2026-12-11"
  },
  "market": {
   "stage": "S1",
@@ -13,14 +13,14 @@
   "63moons": {
    "w": {
     "stage": "S2",
-    "sub": "S2-early",
-    "v": "WATCH",
-    "close": 893.0,
-    "ma": 793.79,
+    "sub": "S2-late",
+    "v": "HOLD-ONLY",
+    "close": 969.85,
+    "ma": 804.58,
     "stop": 756.2,
-    "risk": 15.3,
-    "entry": 893.0,
-    "asof": "2026-12-04",
+    "risk": 22.0,
+    "entry": null,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -41,15 +41,15 @@
     "upd": null
    },
    "w": {
-    "stage": "TRANS",
-    "sub": null,
-    "v": "HOLD-ONLY",
-    "close": 543.0,
-    "ma": 562.92,
+    "stage": "S2",
+    "sub": "S2-early",
+    "v": "BUY",
+    "close": 569.65,
+    "ma": 567.2,
     "stop": 557.2,
-    "risk": -2.6,
-    "entry": null,
-    "asof": "2026-12-04",
+    "risk": 2.2,
+    "entry": 569.65,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -79,14 +79,14 @@
    },
    "w": {
     "stage": "S2",
-    "sub": "S2-late",
-    "v": "HOLD-ONLY",
-    "close": 1892.35,
-    "ma": 1564.09,
+    "sub": "S2-early",
+    "v": "WATCH",
+    "close": 1849.95,
+    "ma": 1588.74,
     "stop": 1542.25,
-    "risk": 18.5,
-    "entry": null,
-    "asof": "2026-12-04",
+    "risk": 16.6,
+    "entry": 1849.95,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -121,12 +121,12 @@
     "stage": "S2",
     "sub": "S2-early",
     "v": "BUY",
-    "close": 2213.95,
-    "ma": 2002.56,
+    "close": 2314.85,
+    "ma": 2026.52,
     "stop": 1990.0,
-    "risk": 10.1,
-    "entry": 2213.95,
-    "asof": "2026-12-04",
+    "risk": 14.0,
+    "entry": 2314.85,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -153,12 +153,12 @@
     "stage": "S2",
     "sub": "S2-late",
     "v": "HOLD-ONLY",
-    "close": 1042.4,
-    "ma": 850.78,
+    "close": 1022.0,
+    "ma": 858.74,
     "stop": 796.0,
-    "risk": 23.6,
+    "risk": 22.1,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -199,9 +199,9 @@
      {
       "name": "NIFTY MIDSMALLCAP 400",
       "kind": "broad",
-      "stage": "S2",
-      "sub": "S2-early",
-      "verdict": "S2 · LAGGING"
+      "stage": "S3",
+      "sub": null,
+      "verdict": "NO NEW BUYS"
      },
      {
       "name": "NIFTY MIDSMALLCAP400 50:50",
@@ -220,9 +220,9 @@
      {
       "name": "NIFTY500 LARGEMIDSMALL EQUAL-CAP WEIGHTED",
       "kind": "broad",
-      "stage": "S3",
-      "sub": null,
-      "verdict": "NO NEW BUYS"
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      }
     ]
    }
@@ -249,12 +249,12 @@
     "stage": "S3",
     "sub": null,
     "v": "AVOID",
-    "close": 1386.5,
-    "ma": 1248.59,
+    "close": 1425.4,
+    "ma": 1250.24,
     "stop": 1094.5,
-    "risk": 21.1,
+    "risk": 23.2,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -267,9 +267,9 @@
      {
       "name": "NIFTY MIDSMALLCAP 400",
       "kind": "broad",
-      "stage": "S2",
-      "sub": "S2-early",
-      "verdict": "S2 · LAGGING"
+      "stage": "S3",
+      "sub": null,
+      "verdict": "NO NEW BUYS"
      },
      {
       "name": "NIFTY MIDSMALLCAP400 50:50",
@@ -283,14 +283,14 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY SMALLCAP 500",
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -302,9 +302,9 @@
      {
       "name": "NIFTY500 LARGEMIDSMALL EQUAL-CAP WEIGHTED",
       "kind": "broad",
-      "stage": "S3",
-      "sub": null,
-      "verdict": "NO NEW BUYS"
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      }
     ]
    }
@@ -328,15 +328,15 @@
     "upd": null
    },
    "w": {
-    "stage": "S1",
+    "stage": "S4",
     "sub": null,
-    "v": "WATCH-base",
-    "close": 569.35,
-    "ma": 663.83,
-    "stop": 537.3,
-    "risk": 5.6,
-    "entry": 799.5,
-    "asof": "2026-12-04",
+    "v": "EXIT",
+    "close": 532.85,
+    "ma": 659.07,
+    "stop": 527.35,
+    "risk": 1.0,
+    "entry": null,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -360,12 +360,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 1401.8,
-    "ma": 1690.42,
+    "close": 1308.6,
+    "ma": 1676.28,
     "stop": 1393.0,
-    "risk": 0.6,
+    "risk": -6.4,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -387,7 +387,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -418,12 +418,12 @@
     "stage": "S4",
     "sub": null,
     "v": "EXIT",
-    "close": 554.85,
-    "ma": 706.85,
+    "close": 659.0,
+    "ma": 703.79,
     "stop": 537.3,
-    "risk": 3.2,
+    "risk": 18.5,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -438,7 +438,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -471,13 +471,13 @@
    "w": {
     "stage": "S2",
     "sub": "S2-early",
-    "v": "BUY",
-    "close": 1974.8,
-    "ma": 1919.97,
+    "v": "WATCH",
+    "close": 2120.4,
+    "ma": 1946.55,
     "stop": 1691.5,
-    "risk": 14.3,
-    "entry": 1974.8,
-    "asof": "2026-12-04",
+    "risk": 20.2,
+    "entry": 2120.4,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -492,7 +492,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -526,12 +526,12 @@
     "stage": "S2",
     "sub": "S2-early",
     "v": "BUY",
-    "close": 1899.9,
-    "ma": 1817.51,
+    "close": 1879.0,
+    "ma": 1811.54,
     "stop": 1791.0,
-    "risk": 5.7,
-    "entry": 1899.9,
-    "asof": "2026-12-04",
+    "risk": 4.7,
+    "entry": 1879.0,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -553,7 +553,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -586,13 +586,13 @@
    "w": {
     "stage": "S2",
     "sub": "S2-early",
-    "v": "BUY",
-    "close": 2602.5,
-    "ma": 2470.0,
+    "v": "WATCH",
+    "close": 2707.0,
+    "ma": 2490.29,
     "stop": 2288.5,
-    "risk": 12.1,
-    "entry": 2602.5,
-    "asof": "2026-12-04",
+    "risk": 15.5,
+    "entry": 2707.0,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -607,7 +607,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -641,12 +641,12 @@
     "stage": "S1",
     "sub": null,
     "v": "WATCH-base",
-    "close": 1553.8,
-    "ma": 1647.16,
+    "close": 1655.6,
+    "ma": 1642.34,
     "stop": 1492.5,
-    "risk": 3.9,
+    "risk": 9.9,
     "entry": 1805,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -670,12 +670,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 865.05,
-    "ma": 1075.74,
-    "stop": 895.5,
-    "risk": -3.5,
+    "close": 870.9,
+    "ma": 1074.15,
+    "stop": 845.75,
+    "risk": 2.9,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -702,12 +702,12 @@
     "stage": "S2",
     "sub": "S2-late",
     "v": "HOLD-ONLY",
-    "close": 1181.25,
-    "ma": 948.24,
+    "close": 1346.0,
+    "ma": 968.06,
     "stop": 895.5,
-    "risk": 24.2,
+    "risk": 33.5,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -731,12 +731,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 567.35,
-    "ma": 652.13,
+    "close": 594.9,
+    "ma": 653.03,
     "stop": 537.3,
-    "risk": 5.3,
+    "risk": 9.7,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -756,9 +756,9 @@
      {
       "name": "NIFTY MIDSMALLCAP 400",
       "kind": "broad",
-      "stage": "S2",
-      "sub": "S2-early",
-      "verdict": "S2 · LAGGING"
+      "stage": "S3",
+      "sub": null,
+      "verdict": "NO NEW BUYS"
      },
      {
       "name": "NIFTY MIDSMALLCAP400 50:50",
@@ -772,14 +772,14 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY SMALLCAP 500",
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -791,9 +791,9 @@
      {
       "name": "NIFTY500 LARGEMIDSMALL EQUAL-CAP WEIGHTED",
       "kind": "broad",
-      "stage": "S3",
-      "sub": null,
-      "verdict": "NO NEW BUYS"
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      }
     ]
    }
@@ -814,15 +814,15 @@
     "upd": null
    },
    "w": {
-    "stage": "S2",
-    "sub": "S2-early",
-    "v": "WATCH",
-    "close": 2647.25,
-    "ma": 2549.53,
+    "stage": "TRANS",
+    "sub": null,
+    "v": "HOLD-ONLY",
+    "close": 2509.4,
+    "ma": 2547.25,
     "stop": 2189.0,
-    "risk": 17.3,
-    "entry": 2647.25,
-    "asof": "2026-12-04",
+    "risk": 12.8,
+    "entry": null,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -846,12 +846,12 @@
     "stage": "S1",
     "sub": null,
     "v": "WATCH-base",
-    "close": 700.4,
-    "ma": 781.13,
+    "close": 705.6,
+    "ma": 779.93,
     "stop": 686.55,
-    "risk": 2.0,
+    "risk": 2.7,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -866,7 +866,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -897,12 +897,12 @@
     "stage": "S4",
     "sub": null,
     "v": "EXIT",
-    "close": 881.5,
-    "ma": 995.92,
+    "close": 876.65,
+    "ma": 987.57,
     "stop": 845.75,
-    "risk": 4.1,
+    "risk": 3.5,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -915,9 +915,9 @@
      {
       "name": "NIFTY MIDSMALLCAP 400",
       "kind": "broad",
-      "stage": "S2",
-      "sub": "S2-early",
-      "verdict": "S2 · LAGGING"
+      "stage": "S3",
+      "sub": null,
+      "verdict": "NO NEW BUYS"
      },
      {
       "name": "NIFTY MIDSMALLCAP400 50:50",
@@ -931,14 +931,14 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY SMALLCAP 500",
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -950,9 +950,9 @@
      {
       "name": "NIFTY500 LARGEMIDSMALL EQUAL-CAP WEIGHTED",
       "kind": "broad",
-      "stage": "S3",
-      "sub": null,
-      "verdict": "NO NEW BUYS"
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      }
     ]
    }
@@ -979,12 +979,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 501.8,
-    "ma": 609.73,
-    "stop": 497.5,
-    "risk": 0.9,
+    "close": 555.45,
+    "ma": 611.53,
+    "stop": 427.85,
+    "risk": 23.0,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1008,15 +1008,15 @@
     "upd": null
    },
    "w": {
-    "stage": "S2",
-    "sub": "S2-early",
-    "v": "BUY",
-    "close": 615.95,
-    "ma": 612.35,
+    "stage": "TRANS",
+    "sub": null,
+    "v": "HOLD-ONLY",
+    "close": 614.25,
+    "ma": 617.97,
     "stop": 606.95,
-    "risk": 1.5,
-    "entry": 615.95,
-    "asof": "2026-12-04",
+    "risk": 1.2,
+    "entry": null,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1043,12 +1043,12 @@
     "stage": "S2",
     "sub": "S2-late",
     "v": "HOLD-ONLY",
-    "close": 381.95,
-    "ma": 304.67,
-    "stop": 298.5,
-    "risk": 21.8,
+    "close": 417.15,
+    "ma": 312.03,
+    "stop": 308.45,
+    "risk": 26.1,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -1063,7 +1063,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -1097,12 +1097,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 328.25,
-    "ma": 384.98,
+    "close": 331.6,
+    "ma": 385.77,
     "stop": 308.45,
-    "risk": 6.0,
+    "risk": 7.0,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1129,12 +1129,12 @@
     "stage": "S2",
     "sub": "S2-late",
     "v": "HOLD-ONLY",
-    "close": 14707.0,
-    "ma": 11824.07,
+    "close": 14284.0,
+    "ma": 11942.33,
     "stop": 11542.0,
-    "risk": 21.5,
+    "risk": 19.2,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -1156,7 +1156,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -1187,12 +1187,12 @@
     "stage": "S4",
     "sub": null,
     "v": "EXIT",
-    "close": 62.14,
-    "ma": 73.56,
+    "close": 62.11,
+    "ma": 72.89,
     "stop": 59.7,
     "risk": 3.9,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -1207,7 +1207,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -1238,12 +1238,12 @@
     "stage": "S2",
     "sub": "S2-early",
     "v": "WATCH",
-    "close": 299.05,
-    "ma": 260.41,
+    "close": 307.1,
+    "ma": 262.42,
     "stop": 238.8,
-    "risk": 20.1,
-    "entry": 299.05,
-    "asof": "2026-12-04",
+    "risk": 22.2,
+    "entry": 307.1,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -1263,9 +1263,9 @@
      {
       "name": "NIFTY MIDSMALLCAP 400",
       "kind": "broad",
-      "stage": "S2",
-      "sub": "S2-early",
-      "verdict": "S2 · LAGGING"
+      "stage": "S3",
+      "sub": null,
+      "verdict": "NO NEW BUYS"
      },
      {
       "name": "NIFTY MIDSMALLCAP400 50:50",
@@ -1279,14 +1279,14 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY SMALLCAP 500",
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -1298,9 +1298,9 @@
      {
       "name": "NIFTY500 LARGEMIDSMALL EQUAL-CAP WEIGHTED",
       "kind": "broad",
-      "stage": "S3",
-      "sub": null,
-      "verdict": "NO NEW BUYS"
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      }
     ]
    }
@@ -1324,15 +1324,15 @@
     "upd": null
    },
    "w": {
-    "stage": "TRANS",
+    "stage": "S3",
     "sub": null,
-    "v": "HOLD-ONLY",
-    "close": 231.76,
-    "ma": 232.24,
+    "v": "AVOID",
+    "close": 221.1,
+    "ma": 232.43,
     "stop": 208.95,
-    "risk": 9.8,
+    "risk": 5.5,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -1347,7 +1347,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -1381,12 +1381,12 @@
     "stage": "S2",
     "sub": "S2-early",
     "v": "BUY",
-    "close": 7504.5,
-    "ma": 6873.79,
+    "close": 7174.5,
+    "ma": 6932.83,
     "stop": 6567.0,
-    "risk": 12.5,
-    "entry": 7504.5,
-    "asof": "2026-12-04",
+    "risk": 8.5,
+    "entry": 7174.5,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -1401,7 +1401,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -1432,12 +1432,12 @@
     "stage": "S4",
     "sub": null,
     "v": "EXIT",
-    "close": 452.85,
-    "ma": 549.15,
+    "close": 437.05,
+    "ma": 541.96,
     "stop": 407.95,
-    "risk": 9.9,
+    "risk": 6.7,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -1450,9 +1450,9 @@
      {
       "name": "NIFTY MIDSMALLCAP 400",
       "kind": "broad",
-      "stage": "S2",
-      "sub": "S2-early",
-      "verdict": "S2 · LAGGING"
+      "stage": "S3",
+      "sub": null,
+      "verdict": "NO NEW BUYS"
      },
      {
       "name": "NIFTY MIDSMALLCAP400 50:50",
@@ -1473,14 +1473,14 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY SMALLCAP 500",
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -1492,9 +1492,9 @@
      {
       "name": "NIFTY500 LARGEMIDSMALL EQUAL-CAP WEIGHTED",
       "kind": "broad",
-      "stage": "S3",
-      "sub": null,
-      "verdict": "NO NEW BUYS"
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      }
     ]
    }
@@ -1521,12 +1521,12 @@
     "stage": "S4",
     "sub": null,
     "v": "EXIT",
-    "close": 216.63,
-    "ma": 240.34,
+    "close": 213.13,
+    "ma": 237.85,
     "stop": 189.05,
-    "risk": 12.7,
+    "risk": 11.3,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -1539,9 +1539,9 @@
      {
       "name": "NIFTY MIDSMALLCAP 400",
       "kind": "broad",
-      "stage": "S2",
-      "sub": "S2-early",
-      "verdict": "S2 · LAGGING"
+      "stage": "S3",
+      "sub": null,
+      "verdict": "NO NEW BUYS"
      },
      {
       "name": "NIFTY MIDSMALLCAP400 50:50",
@@ -1562,14 +1562,14 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY SMALLCAP 500",
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -1581,9 +1581,9 @@
      {
       "name": "NIFTY500 LARGEMIDSMALL EQUAL-CAP WEIGHTED",
       "kind": "broad",
-      "stage": "S3",
-      "sub": null,
-      "verdict": "NO NEW BUYS"
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      }
     ]
    }
@@ -1605,14 +1605,14 @@
    },
    "w": {
     "stage": "S2",
-    "sub": "S2-late",
-    "v": "HOLD-ONLY",
-    "close": 162.33,
-    "ma": 131.25,
+    "sub": "S2-early",
+    "v": "WATCH",
+    "close": 151.03,
+    "ma": 132.74,
     "stop": 124.38,
-    "risk": 23.4,
-    "entry": null,
-    "asof": "2026-12-04",
+    "risk": 17.6,
+    "entry": 151.03,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1639,12 +1639,12 @@
     "stage": "S2",
     "sub": "S2-early",
     "v": "BUY",
-    "close": 1911.7,
-    "ma": 1785.18,
+    "close": 1862.6,
+    "ma": 1801.04,
     "stop": 1691.5,
-    "risk": 11.5,
-    "entry": 1911.7,
-    "asof": "2026-12-04",
+    "risk": 9.2,
+    "entry": 1862.6,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1671,12 +1671,12 @@
     "stage": "S4",
     "sub": null,
     "v": "EXIT",
-    "close": 543.85,
-    "ma": 621.85,
+    "close": 532.25,
+    "ma": 615.5,
     "stop": 507.45,
-    "risk": 6.7,
+    "risk": 4.7,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1703,12 +1703,12 @@
     "stage": "S4",
     "sub": null,
     "v": "EXIT",
-    "close": 314.25,
-    "ma": 343.24,
+    "close": 301.7,
+    "ma": 341.51,
     "stop": 288.55,
-    "risk": 8.2,
+    "risk": 4.4,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1732,12 +1732,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 514.8,
-    "ma": 528.81,
-    "stop": 517.4,
-    "risk": -0.5,
+    "close": 509.95,
+    "ma": 532.72,
+    "stop": 497.5,
+    "risk": 2.4,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1764,12 +1764,12 @@
     "stage": "S2",
     "sub": "S2-late",
     "v": "HOLD-ONLY",
-    "close": 725.3,
-    "ma": 547.02,
-    "stop": 537.3,
-    "risk": 25.9,
+    "close": 708.05,
+    "ma": 557.44,
+    "stop": 547.25,
+    "risk": 22.7,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1793,12 +1793,12 @@
     "stage": "S2",
     "sub": "S2-early",
     "v": "BUY",
-    "close": 457.8,
-    "ma": 417.04,
+    "close": 472.35,
+    "ma": 420.29,
     "stop": 407.95,
-    "risk": 10.9,
-    "entry": 457.8,
-    "asof": "2026-12-04",
+    "risk": 13.6,
+    "entry": 472.35,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1822,12 +1822,12 @@
     "stage": "S2",
     "sub": "S2-late",
     "v": "HOLD-ONLY",
-    "close": 2501.4,
-    "ma": 1688.65,
-    "stop": 1641.75,
-    "risk": 34.4,
+    "close": 2504.3,
+    "ma": 1735.85,
+    "stop": 1691.5,
+    "risk": 32.5,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1854,12 +1854,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 677.15,
-    "ma": 749.72,
-    "stop": 696.5,
-    "risk": -2.9,
+    "close": 650.2,
+    "ma": 750.45,
+    "stop": 636.8,
+    "risk": 2.1,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1883,12 +1883,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 332.95,
-    "ma": 352.17,
+    "close": 311.9,
+    "ma": 352.58,
     "stop": 318.4,
-    "risk": 4.4,
+    "risk": -2.1,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1912,15 +1912,15 @@
     "upd": null
    },
    "w": {
-    "stage": "S2",
-    "sub": "S2-early",
-    "v": "BUY",
-    "close": 89.14,
-    "ma": 84.41,
+    "stage": "TRANS",
+    "sub": null,
+    "v": "HOLD-ONLY",
+    "close": 82.91,
+    "ma": 85.77,
     "stop": 79.6,
-    "risk": 10.7,
-    "entry": 89.14,
-    "asof": "2026-12-04",
+    "risk": 4.0,
+    "entry": null,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1947,12 +1947,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 1977.3,
-    "ma": 2303.68,
-    "stop": 2089.5,
-    "risk": -5.7,
+    "close": 2074.3,
+    "ma": 2311.73,
+    "stop": 1990.0,
+    "risk": 4.1,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -1976,12 +1976,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 4404.5,
-    "ma": 4560.41,
+    "close": 4372.1,
+    "ma": 4578.13,
     "stop": 3880.5,
-    "risk": 11.9,
+    "risk": 11.2,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -2001,9 +2001,9 @@
      {
       "name": "NIFTY MIDSMALLCAP 400",
       "kind": "broad",
-      "stage": "S2",
-      "sub": "S2-early",
-      "verdict": "S2 · LAGGING"
+      "stage": "S3",
+      "sub": null,
+      "verdict": "NO NEW BUYS"
      },
      {
       "name": "NIFTY MIDSMALLCAP400 50:50",
@@ -2024,14 +2024,14 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY SMALLCAP 500",
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -2043,9 +2043,9 @@
      {
       "name": "NIFTY500 LARGEMIDSMALL EQUAL-CAP WEIGHTED",
       "kind": "broad",
-      "stage": "S3",
-      "sub": null,
-      "verdict": "NO NEW BUYS"
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      }
     ]
    }
@@ -2069,12 +2069,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 1663.8,
-    "ma": 1671.42,
+    "close": 1620.5,
+    "ma": 1681.15,
     "stop": 1442.75,
-    "risk": 13.3,
+    "risk": 11.0,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2101,12 +2101,12 @@
     "stage": "S4",
     "sub": null,
     "v": "EXIT",
-    "close": 229.28,
-    "ma": 280.97,
+    "close": 224.02,
+    "ma": 276.67,
     "stop": 218.9,
-    "risk": 4.5,
+    "risk": 2.3,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -2154,9 +2154,9 @@
      {
       "name": "NIFTY MIDSMALLCAP 400",
       "kind": "broad",
-      "stage": "S2",
-      "sub": "S2-early",
-      "verdict": "S2 · LAGGING"
+      "stage": "S3",
+      "sub": null,
+      "verdict": "NO NEW BUYS"
      },
      {
       "name": "NIFTY MIDSMALLCAP400 50:50",
@@ -2175,9 +2175,9 @@
      {
       "name": "NIFTY500 LARGEMIDSMALL EQUAL-CAP WEIGHTED",
       "kind": "broad",
-      "stage": "S3",
-      "sub": null,
-      "verdict": "NO NEW BUYS"
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      }
     ]
    }
@@ -2203,13 +2203,13 @@
    "w": {
     "stage": "S2",
     "sub": "S2-early",
-    "v": "BUY",
-    "close": 478.2,
-    "ma": 446.12,
+    "v": "WATCH",
+    "close": 502.8,
+    "ma": 451.32,
     "stop": 417.9,
-    "risk": 12.6,
-    "entry": 478.2,
-    "asof": "2026-12-04",
+    "risk": 16.9,
+    "entry": 502.8,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2233,12 +2233,12 @@
     "stage": "S2",
     "sub": "S2-early",
     "v": "BUY",
-    "close": 755.6,
-    "ma": 718.73,
+    "close": 815.15,
+    "ma": 733.38,
     "stop": 706.45,
-    "risk": 6.5,
-    "entry": 755.6,
-    "asof": "2026-12-04",
+    "risk": 13.3,
+    "entry": 815.15,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -2273,12 +2273,12 @@
     "stage": "S4",
     "sub": null,
     "v": "EXIT",
-    "close": 193.85,
-    "ma": 280.22,
+    "close": 186.5,
+    "ma": 274.31,
     "stop": 184.07,
-    "risk": 5.0,
+    "risk": 1.3,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -2310,12 +2310,12 @@
     "stage": "S2",
     "sub": "S2-early",
     "v": "BUY",
-    "close": 446.95,
-    "ma": 440.16,
+    "close": 447.15,
+    "ma": 445.18,
     "stop": 398.0,
     "risk": 11.0,
-    "entry": 446.95,
-    "asof": "2026-12-04",
+    "entry": 447.15,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2342,12 +2342,12 @@
     "stage": "S2",
     "sub": "S2-late",
     "v": "HOLD-ONLY",
-    "close": 1533.5,
-    "ma": 1243.18,
+    "close": 1530.6,
+    "ma": 1269.09,
     "stop": 1144.25,
-    "risk": 25.4,
+    "risk": 25.2,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -2369,7 +2369,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -2400,12 +2400,12 @@
     "stage": "S4",
     "sub": null,
     "v": "EXIT",
-    "close": 808.1,
-    "ma": 814.24,
+    "close": 767.0,
+    "ma": 811.52,
     "stop": 726.35,
-    "risk": 10.1,
+    "risk": 5.3,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2432,12 +2432,12 @@
     "stage": "S2",
     "sub": "S2-late",
     "v": "HOLD-ONLY",
-    "close": 1535.2,
-    "ma": 1205.6,
+    "close": 1638.8,
+    "ma": 1230.65,
     "stop": 1194.0,
-    "risk": 22.2,
+    "risk": 27.1,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2461,12 +2461,12 @@
     "stage": "S2",
     "sub": "S2-late",
     "v": "HOLD-ONLY",
-    "close": 5100.1,
-    "ma": 3769.7,
-    "stop": 3681.5,
-    "risk": 27.8,
+    "close": 5404.1,
+    "ma": 3870.34,
+    "stop": 3781.0,
+    "risk": 30.0,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -2481,7 +2481,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -2512,12 +2512,12 @@
     "stage": "S1",
     "sub": null,
     "v": "WATCH-base",
-    "close": 330.45,
-    "ma": 355.32,
-    "stop": 338.3,
-    "risk": -2.4,
+    "close": 336.15,
+    "ma": 354.19,
+    "stop": 328.35,
+    "risk": 2.3,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -2549,12 +2549,12 @@
     "stage": "S2",
     "sub": "S2-early",
     "v": "BUY",
-    "close": 465.25,
-    "ma": 448.14,
-    "stop": 437.8,
-    "risk": 5.9,
-    "entry": 465.25,
-    "asof": "2026-12-04",
+    "close": 482.45,
+    "ma": 451.2,
+    "stop": 447.75,
+    "risk": 7.2,
+    "entry": 482.45,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2578,12 +2578,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 300.9,
-    "ma": 334.77,
+    "close": 282.1,
+    "ma": 336.43,
     "stop": 268.65,
-    "risk": 10.7,
+    "risk": 4.8,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2610,12 +2610,12 @@
     "stage": "S2",
     "sub": "S2-late",
     "v": "HOLD-ONLY",
-    "close": 439.95,
-    "ma": 344.86,
-    "stop": 338.3,
-    "risk": 23.1,
+    "close": 439.55,
+    "ma": 352.63,
+    "stop": 348.25,
+    "risk": 20.8,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2639,15 +2639,15 @@
     "upd": null
    },
    "w": {
-    "stage": "S2",
-    "sub": "S2-early",
-    "v": "BUY",
-    "close": 977.55,
-    "ma": 951.26,
+    "stage": "TRANS",
+    "sub": null,
+    "v": "HOLD-ONLY",
+    "close": 909.25,
+    "ma": 954.82,
     "stop": 945.25,
-    "risk": 3.3,
-    "entry": 977.55,
-    "asof": "2026-12-04",
+    "risk": -4.0,
+    "entry": null,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2657,12 +2657,12 @@
     "stage": "S2",
     "sub": "S2-late",
     "v": "HOLD-ONLY",
-    "close": 29.95,
-    "ma": 17.96,
-    "stop": 17.41,
-    "risk": 41.9,
+    "close": 27.5,
+    "ma": 18.42,
+    "stop": 17.91,
+    "risk": 34.9,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2686,12 +2686,12 @@
     "stage": "S2",
     "sub": "S2-early",
     "v": "BUY",
-    "close": 1608.3,
-    "ma": 1443.27,
+    "close": 1637.5,
+    "ma": 1464.08,
     "stop": 1393.0,
-    "risk": 13.4,
-    "entry": 1608.3,
-    "asof": "2026-12-04",
+    "risk": 14.9,
+    "entry": 1637.5,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -2704,9 +2704,9 @@
      {
       "name": "NIFTY MIDSMALLCAP 400",
       "kind": "broad",
-      "stage": "S2",
-      "sub": "S2-early",
-      "verdict": "S2 · LAGGING"
+      "stage": "S3",
+      "sub": null,
+      "verdict": "NO NEW BUYS"
      },
      {
       "name": "NIFTY MIDSMALLCAP400 50:50",
@@ -2720,14 +2720,14 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY SMALLCAP 500",
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -2739,9 +2739,9 @@
      {
       "name": "NIFTY500 LARGEMIDSMALL EQUAL-CAP WEIGHTED",
       "kind": "broad",
-      "stage": "S3",
-      "sub": null,
-      "verdict": "NO NEW BUYS"
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "S2 · LAGGING"
      }
     ]
    }
@@ -2768,12 +2768,12 @@
     "stage": "S4",
     "sub": null,
     "v": "EXIT",
-    "close": 417.15,
-    "ma": 467.09,
+    "close": 410.15,
+    "ma": 463.65,
     "stop": 398.0,
-    "risk": 4.6,
+    "risk": 3.0,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -2788,7 +2788,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -2819,12 +2819,12 @@
     "stage": "S2",
     "sub": "S2-early",
     "v": "BUY",
-    "close": 4526.6,
-    "ma": 4324.23,
+    "close": 4577.6,
+    "ma": 4357.04,
     "stop": 3980.0,
-    "risk": 12.1,
-    "entry": 4526.6,
-    "asof": "2026-12-04",
+    "risk": 13.1,
+    "entry": 4577.6,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2851,12 +2851,12 @@
     "stage": "S2",
     "sub": "S2-late",
     "v": "HOLD-ONLY",
-    "close": 1902.7,
-    "ma": 1451.2,
+    "close": 1896.2,
+    "ma": 1483.03,
     "stop": 1442.75,
-    "risk": 24.2,
+    "risk": 23.9,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2880,12 +2880,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 1112.7,
-    "ma": 1305.13,
+    "close": 1077.6,
+    "ma": 1307.6,
     "stop": 1094.5,
-    "risk": 1.6,
+    "risk": -1.6,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2909,12 +2909,12 @@
     "stage": "TRANS",
     "sub": null,
     "v": "HOLD-ONLY",
-    "close": 1842.4,
-    "ma": 1907.08,
+    "close": 1853.1,
+    "ma": 1922.64,
     "stop": 1691.5,
-    "risk": 8.2,
+    "risk": 8.7,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": [
      {
@@ -2929,7 +2929,7 @@
       "kind": "broad",
       "stage": "S2",
       "sub": "S2-early",
-      "verdict": "HUNT HERE"
+      "verdict": "S2 · LAGGING"
      },
      {
       "name": "NIFTY TOTAL MARKET",
@@ -2958,14 +2958,14 @@
    },
    "w": {
     "stage": "S2",
-    "sub": "S2-late",
-    "v": "HOLD-ONLY",
-    "close": 2218.7,
-    "ma": 1837.2,
-    "stop": 1791.0,
-    "risk": 19.3,
-    "entry": null,
-    "asof": "2026-12-04",
+    "sub": "S2-early",
+    "v": "BUY",
+    "close": 2164.3,
+    "ma": 1860.43,
+    "stop": 1840.75,
+    "risk": 14.9,
+    "entry": 2164.3,
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
@@ -2992,12 +2992,12 @@
     "stage": "S2",
     "sub": "S2-late",
     "v": "HOLD-ONLY",
-    "close": 1340.25,
-    "ma": 997.32,
-    "stop": 895.5,
-    "risk": 33.2,
+    "close": 1382.15,
+    "ma": 1019.82,
+    "stop": 995.0,
+    "risk": 28.0,
     "entry": null,
-    "asof": "2026-12-04",
+    "asof": "2026-12-11",
     "chart": true,
     "ix": []
    }
