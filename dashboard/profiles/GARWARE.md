@@ -15,11 +15,17 @@
 > **🆕 AND THE TRANSCRIPT CONTAINS THE ONE THING THAT MOST CHANGES HOW Q2FY27 SHOULD BE READ.** **A US tariff refund of *"anywhere around ₹50 crores plus"* net lands in Q2FY27 and is NOT in guidance.** ~~CFO~~ Deepak Joshi *(⤴ corrected 5-Nov-2026: he is Director, Sales and Marketing; Prashant L. Pai is interim CFO)*: *"the quarter 1… **there was no impact of tariff. We didn't receive anything in the quarter 1.** However, we have received roughly **30% to 40%** of what we are expecting in quarter 2… **we will get full in Q2. That is my expectation.**"* **The refresh's own downgrade trigger is *"operating margin falls back below 24%"* at Q2 — and a Q2 flattered by a ₹50cr one-off could hide exactly the deterioration that trigger is designed to catch.** *That is now flagged explicitly in §6.*
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 7,154** · market cap ₹ 16,621 Cr. · P/E 39.0x · ROCE (TTM) 19.8 % · ROE (TTM) 14.7 % · 52-wk ₹ 8,080 / 2,691 · **vs ₹7,124 at baseline (+0.4%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 7,174** · market cap ₹ 16,668 Cr. · P/E 39.1x · ROCE (TTM) 19.8 % · ROE (TTM) 14.7 % · 52-wk ₹ 8,080 / 2,691 · **vs ₹7,124 at baseline (+0.7%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟡 Monika Garware CMD (founder to Emeritus); new CFO; HC interim order on ADD; minor PIT breach · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟡 Tier-A completed on the official transcript: scenarios re-derived (≈ +3% at ₹7,630); customer concentration surfaced; GHS target walked to Dec-2027; CFO label corrected · (earlier: 🆕 🟢 Official Q2 transcript filed and checked — refund ~₹27cr net confirmed; Finance Ministry did not approve the anti-dumping duty · (earlier: 🆕 🔴 Q2FY27: revenue +22%, PAT +42%, but ex-OI margin 27.2% → 24.4% QoQ, ~22.8% ex-refund; refund ~₹27cr net vs "₹50cr+"; H1 CFO 57% of EBITDA; duty "not applied" per mgmt → MH → M (Under Watch) · (earlier: ⚪ Q2 call 23-Oct; immaterial insider-code breach (₹5,000 penalty) · (earlier: AGM passed cleanly; no further detail on the Lubrizol TPU MoU, whose first test is December commissioning · (earlier: 🟢 MoU with Lubrizol (Berkshire Hathaway) to build India's first dedicated TPU extrusion platform — ₹118cr, live by Dec-2026, management expects 150-200bps of consolidated EBITDA; AGM held 23-Sep · (earlier in window: No company event beyond FY26 annual report and dividend-tax notice; stock −5.6% to ₹6,724)))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟡 Monika Garware CMD (founder to Emeritus); new CFO; HC interim order on ADD; minor PIT breach · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟡 Tier-A completed on the official transcript: scenarios re-derived (≈ +3% at ₹7,630); customer concentration surfaced; GHS target walked to Dec-2027; CFO label corrected · (earlier: 🆕 🟢 Official Q2 transcript filed and checked — refund ~₹27cr net confirmed; Finance Ministry did not approve the anti-dumping duty · (earlier: 🆕 🔴 Q2FY27: revenue +22%, PAT +42%, but ex-OI margin 27.2% → 24.4% QoQ, ~22.8% ex-refund; refund ~₹27cr net vs "₹50cr+"; H1 CFO 57% of EBITDA; duty "not applied" per mgmt → MH → M (Under Watch) · (earlier: ⚪ Q2 call 23-Oct; immaterial insider-code breach (₹5,000 penalty) · (earlier: AGM passed cleanly; no further detail on the Lubrizol TPU MoU, whose first test is December commissioning · (earlier: 🟢 MoU with Lubrizol (Berkshire Hathaway) to build India's first dedicated TPU extrusion platform — ₹118cr, live by Dec-2026, management expects 150-200bps of consolidated EBITDA; AGM held 23-Sep · (earlier in window: No company event beyond FY26 annual report and dividend-tax notice; stock −5.6% to ₹6,724))))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟡 24-Nov → 10-Dec-2026 — Founder steps down; Monika Garware becomes CMD; court order on anti-dumping duty; a small insider-code breach**
 **1-Dec: Dr. Shashikant B. Garware resigned as Chairman & Managing Director and director (letter cites advanced age) and was named Chairman Emeritus; Monika Garware was designated Chairman & Managing Director with immediate effect.** 26-Nov: Anand H. Sharma appointed CFO (interim CFO Prashant Pai ceases). **26-Nov: the Bombay High Court (Aurangabad bench) ordered provisional assessment of imports of the subject product pending its decision, putting importers on notice that anti-dumping duty may be imposed per the DGTR recommendation** — no financial figure given. **5-Dec: insider-code violation report on Monika Garware's account** — 19 shares bought on 2-Dec (₹1.45 lakh) and sold on 3-Dec (₹1.44 lakh), a contra-trade placed by her PMS (Xponent Tribe LLP); the scrip is now on the PMS's restricted list and the matter goes to the Audit Committee.
@@ -100,10 +106,10 @@ Screener P/E 40.3x, ROCE 18.1%, ROE 13.5%; 52-week range ₹2,691–7,990. Jun-2
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** PTA fell again, −18.5% in the month (−15.8% over three months); MEG −10.9% over three months. On these prices Q3 film input costs are lower than Q2's peak. the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago, a small headwind on exports.
+**Read (13-Dec-2026, mine, not management's):** PTA fell again, −18.5% in the month (−15.8% over three months); MEG −10.9% over three months. On these prices Q3 film input costs sit below Q2's peak (my inference). the rupee is 1.7% stronger against the dollar in the month and 3.4% over three months, 2.4% weaker than a year ago, a small headwind on exports.
 
 **How cost moves reach profit:** Not disclosed. It sells branded films (window, paint-protection, sun-control) at premium prices, so polyester feedstock is a smaller lever than for a commodity film maker (my inference).
 
@@ -114,7 +120,7 @@ Screener P/E 40.3x, ROCE 18.1%, ROE 13.5%; 52-week range ₹2,691–7,990. Jun-2
 | Purified terephthalic acid (PTA) | Input cost | -18.5% | -15.8% | +31.2% | -22.9% | 🟢 tailwind | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
 | Monoethylene glycol(MEG) | Input cost | +3.5% | -10.9% | +77.5% | -11.6% | 🟢 tailwind | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
 | Polyurethane | Proxy / context | +2.5% | +14.9% | +52.1% | -1.9% | ⚪ context | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| USD/INR (92.42 ₹ per $) | FX (export revenue) | -1.7% | -3.4% | +2.4% | -4.6% | 🔴 headwind | Yahoo Finance · 13-Dec-2026 |
 
 **Why each factor is here:**
 
@@ -123,8 +129,10 @@ Screener P/E 40.3x, ROCE 18.1%, ROE 13.5%; 52-week range ₹2,691–7,990. Jun-2
 - **Polyurethane**: Paint-protection film's key input is a bought-in urethane (TPU) film until Garware's own TPU line commissions in Q3FY27 (profile Force 3). Tijori has no TPU-film series; this is the nearest proxy.
 - **USD/INR**: ~75% of revenue is exports (profile Risk 3).
 
+* [public page now shows 1M -19.35483870967742%: premium file is older]*
+* [public page now shows 1M 2.934898612593383%: premium file is older]*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -579,7 +587,7 @@ Values unchanged.
 
 **⚠️ Risk 2 — Commodity BOPET price volatility.** *(No update. Speciality mix insulates but does not eliminate.)*
 
-> 📈 **Factor check 10-Dec-2026:** PTA fell again in the month to 10-Dec (−18.5%; −15.8% over three months); MEG −10.9% over three months. Q3 input costs are below Q2's peak. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 13-Dec-2026:** PTA fell again in the month to 10-Dec (−18.5%; −15.8% over three months); MEG −10.9% over three months. Q3 input costs are below Q2's peak (my inference). *(Numbers and sources: Input & factor check, at the top.)*
 
 > 🟢 **SIZED (5-Nov-2026):** management puts crude correlation at 10–12% for sun control, 5–7% for PPF; IPD (25% of revenue, 10–12% margin) passes through.
 

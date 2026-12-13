@@ -13,11 +13,17 @@
 > **And the thing the downgrade actually feared — dilution with promoters standing aside — has happened in reverse.** On **19-Aug-2026** the board approved a **₹180cr preferential issue in which every single allottee is a promoter**, taking promoter holding **UP from 58.31% to ~60.4%**. ⤴ **UPDATE 31-Aug/17-Sep-2026: the price was raised to ₹1,461 on NSE's valuation observations (same ₹180cr, 12,32,031 shares), and the EGM approved it with 99.99% of votes. The stock has since run to ₹2,176, so the issue is now ~33% below market. See the refresh block.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 2,296** · market cap ₹ 6,167 Cr. · P/E 29.3x · ROCE (TTM) 17.2 % · ROE (TTM) 12.9 % · 52-wk ₹ 2,549 / 706 · **vs ₹1,513 at baseline (+51.8%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 2,164** · market cap ₹ 5,814 Cr. · P/E 27.6x · ROCE (TTM) 17.2 % · ROE (TTM) 12.9 % · 52-wk ₹ 2,549 / 706 · **vs ₹1,513 at baseline (+43.0%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟡 Q2: revenue +35%, PAT +88%, ICRA A+; OPM 7.49% vs the 7.5% trigger — fired by 1bp, conviction left for Rajat · (earlier: 🆕 ⚪ Q2 call 29-Oct · (earlier: ⚪ Routine; promoter move = QIP/preferential already recorded · (earlier: 🟢🟢 ₹250cr QIP allotted at ₹2,088 on 25-Sep — four days after promoters subscribed their preferential at ₹1,461. ₹430cr raised in a week · (earlier: Promoter preferential COMPLETED — 12,32,031 shares at ₹1,461 for ₹180cr; TSF Investments 25.01% → 27.81%, priced ~33% below market · (earlier in window: Stock +44% in four weeks to ₹2,176 with an NSE price query and no disclosed cause; promoter preferential issue repriced to ₹1,461 and approved at the EGM))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟡 Q2: revenue +35%, PAT +88%, ICRA A+; OPM 7.49% vs the 7.5% trigger — fired by 1bp, conviction left for Rajat · (earlier: 🆕 ⚪ Q2 call 29-Oct · (earlier: ⚪ Routine; promoter move = QIP/preferential already recorded · (earlier: 🟢🟢 ₹250cr QIP allotted at ₹2,088 on 25-Sep — four days after promoters subscribed their preferential at ₹1,461. ₹430cr raised in a week · (earlier: Promoter preferential COMPLETED — 12,32,031 shares at ₹1,461 for ₹180cr; TSF Investments 25.01% → 27.81%, priced ~33% below market · (earlier in window: Stock +44% in four weeks to ₹2,176 with an NSE price query and no disclosed cause; promoter preferential issue repriced to ₹1,461 and approved at the EGM)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 24-Nov → 10-Dec-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 49 other companies — a verified negative (§0A rule 6).
@@ -116,19 +122,19 @@ Market cap ₹5,316cr; Screener P/E 32.5x (was 22.6x); ROCE 18.8%, ROE 15.8%; 52
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Steel and aluminium still diverge: flat steel +2.6% over three months and 2% off its high, aluminium −18.9% (−11.8% in the month). Both pass through to OEMs with a lag. Trucks +3.5% YoY in November; tractors −15.5% (Sep).
+**Read (13-Dec-2026, mine, not management's):** Steel and aluminium still diverge: flat steel +2.6% over three months and 2% off its high, aluminium −14.2% (−10.1% in the month). Both pass through to OEMs with a lag. Trucks +3.5% YoY in November; tractors −15.5% (Sep).
 
 **How cost moves reach profit:** Steel and aluminium are passed through to OEMs with a lag, and in windmill machining the customer supplies the metal, so metal moves show up in revenue more than margin (profile §1, §4).
 
-**Sensitivity:** raw materials were **68.0% of sales in FY26** (FY25: 70.0%, Screener). A 10% move across the whole raw-material bill is worth about **680 bps of margin before any pass-through**. The tracked inputs averaged **-8.1% over three months**, which would be roughly **551 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **68.0% of sales in FY26** (FY25: 70.0%, Screener). A 10% move across the whole raw-material bill is worth about **680 bps of margin before any pass-through**. The tracked inputs averaged **-5.8% over three months**, which would be roughly **394 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
 | Steel Flat | Input cost | -0.9% | +2.6% | +38.5% | -2.2% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
-| Aluminium (COMEX) (2,800.25 $/t) | Input cost | -11.8% | -18.9% | -0.2% | -33.2% | 🟢 tailwind | Yahoo Finance · 10-Dec-2026 |
+| Aluminium (COMEX) (2,901.0 $/t) | Input cost | -10.1% | -14.2% | +2.7% | -30.8% | 🟢 tailwind | Yahoo Finance · 11-Dec-2026 |
 | Commercial Vehicles - Retail Sales (YoY, Nov 26) | Demand driver | — | +14.5% | +3.5% | — | ⚪ flat | Tijori macro (India) · Nov 26 |
 | Tractor Sales (YoY, Sep 26) | Demand driver | — | +3.8% | -15.5% | — | 🔴 headwind | Tijori macro (India) · Sep 26 |
 
@@ -139,9 +145,10 @@ Market cap ₹5,316cr; Screener P/E 32.5x (was 22.6x); ROCE 18.8%, ROE 15.8%; 52
 - **Commercial Vehicles - Retail Sales (YoY, Nov 26)**: Truck and bus wheels are the core OEM book (profile §1).
 - **Tractor Sales (YoY, Sep 26)**: Tractor wheels (profile §1).
 
+* [public page now shows 1M -1.4084507042253522%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

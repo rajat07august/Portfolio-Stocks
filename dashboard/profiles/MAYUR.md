@@ -8,11 +8,17 @@
 > **🎧 Sourcing note. Mayur is a HELD POSITION and falls under the §4A "transcribe immediately" tier.** It also **files no investor decks — it is transcript-only.** The Q1FY27 call (6-Aug-2026) was machine-transcribed the same day from company audio; **the official transcript was filed on 10-Aug-2026 and the machine version has now been verified against it.** **All quotes in this profile are from the official transcript** — which turned out to contain **three material disclosures the machine version had lost entirely**, including multi-year revenue guidance. See §9 data-quality note 1.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 669** · market cap ₹ 2,906 Cr. · P/E 13.0x · ROCE (TTM) 24.8 % · ROE (TTM) 18.3 % · 52-wk ₹ 907 / 471 · **vs ₹757 at baseline (-11.6%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 650** · market cap ₹ 2,825 Cr. · P/E 12.6x · ROCE (TTM) 24.8 % · ROE (TTM) 18.3 % · 52-wk ₹ 907 / 471 · **vs ₹757 at baseline (-14.1%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟡 Q2: cons PAT +42%, OPM 28%; standalone export share 35.8% (<38% trigger) from a US-warehouse sell-down — flagged for Rajat, not applied · (earlier: 🆕 ⚪ Quiet — verified on the exchange feed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ GM-Marketing (SMP) resigned 9-Oct; still no filing on the defeated WTD resolution · (earlier: Fifteen days on, STILL NOTHING FILED about Bagaria's position; the 28-Sep board change is Roongta's scheduled retirement, not him · (earlier: 🔴 The WTD's re-appointment was DEFEATED at the AGM (70.44% for, needed 75%) and the promoter block split 70/30 against itself; earlier, shareholders voted down the family pay resolution and the founder-CMD could not speak · (earlier in window: Shareholders voted DOWN the promoter-family related-party remuneration (62.9% against); founder-CMD could not speak at the 18-Sep AGM; stock −2%))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 🟡 12-Nov fire on Line 3: ₹5.48cr loss (insured, ₹1cr received); line restarted — missed by earlier sweeps · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟡 Q2: cons PAT +42%, OPM 28%; standalone export share 35.8% (<38% trigger) from a US-warehouse sell-down — flagged for Rajat, not applied · (earlier: 🆕 ⚪ Quiet — verified on the exchange feed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ GM-Marketing (SMP) resigned 9-Oct; still no filing on the defeated WTD resolution · (earlier: Fifteen days on, STILL NOTHING FILED about Bagaria's position; the 28-Sep board change is Roongta's scheduled retirement, not him · (earlier: 🔴 The WTD's re-appointment was DEFEATED at the AGM (70.44% for, needed 75%) and the promoter block split 70/30 against itself; earlier, shareholders voted down the family pay resolution and the founder-CMD could not speak · (earlier in window: Shareholders voted DOWN the promoter-family related-party remuneration (62.9% against); founder-CMD could not speak at the 18-Sep AGM; stock −2%)))))))))</span></summary>
 <div class="upd-body">
+
+**🟡 10-Dec-2026 → 13-Dec-2026 — Fire at Jaitpura Line 3 (12-Nov): ₹5.48cr loss, insured; line back in production**
+**12-Dec: update on a fire on 12-Nov-2026 at Line No. 3 of the Jaitpura plant.** Manufacturing on the line has resumed. Management puts the loss at **₹5.48cr** (plant, inventory and incidental charges) and has claimed the full amount from the insurer; **₹1cr has been received on account** on the surveyor's interim report. No one was hurt. The company says the fire is *"not expected to have a material impact on the overall production or financials"*. **The original 12-Nov intimation was not picked up by the 18-Nov, 25-Nov or 10-Dec sweeps** — it is recorded here for the first time.
+> **Why it matters:** **Small and insured** — but one line was out for up to a month in Q3 (the restart date is not given), the quarter Rajat's export-share rule is re-tested on. Read Q3 volumes with this in mind. No trigger is touched.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 24-Nov → 10-Dec-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 49 other companies — a verified negative (§0A rule 6).
@@ -89,10 +95,10 @@ Screener P/E 15.6x, ROCE 24.5%, ROE 18.0%; 52-week range ₹471–907. FII holdi
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Inputs are easing: PVC −4.2% in the month (+1.0% over three months), DOP −9.7% (−7.6%); polyurethane is the exception, +14.9% over three months and at its high. Q2 gross margin was ~57%, with 55–56% guided as sustainable. November vehicle retail rose YoY (two-wheelers +28.0%, cars +10.7%, trucks +3.5%).
+**Read (13-Dec-2026, mine, not management's):** Inputs are easing: PVC −4.2% in the month (+1.0% over three months), DOP −9.7% (−7.6%); polyurethane is the exception, +14.9% over three months and 2% off its high. the rupee is 1.7% stronger against the dollar in the month and 3.4% over three months, 2.4% weaker than a year ago, a headwind on export realisations. Cars +10.7% YoY in November.
 
 **How cost moves reach profit:** Partial and lagged. Management described raw materials going 'up very sharply… then a fall… then again up' since March 2026, with shipping costs up 4x (profile Risk 4). No contractual pass-through is disclosed.
 
@@ -103,8 +109,8 @@ Screener P/E 15.6x, ROCE 24.5%, ROE 18.0%; 52-week range ₹471–907. FII holdi
 | PVC | Input cost | -4.2% | +1.0% | +48.1% | -37.3% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
 | DOP ( Dioctyl Phthalate ) | Input cost | -9.7% | -7.6% | +55.7% | -17.3% | 🟢 tailwind | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
 | Polyurethane | Input cost | +2.5% | +14.9% | +52.1% | -1.9% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| Brent crude (87.6 $/bbl) | Proxy / context | -4.3% | -18.6% | +40.8% | -26.0% | ⚪ context | Yahoo Finance · 10-Dec-2026 |
-| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| Brent crude (84.77 $/bbl) | Proxy / context | -8.6% | -19.0% | +38.3% | -28.4% | ⚪ context | Yahoo Finance · 11-Dec-2026 |
+| USD/INR (92.42 ₹ per $) | FX (export revenue) | -1.7% | -3.4% | +2.4% | -4.6% | 🔴 headwind | Yahoo Finance · 13-Dec-2026 |
 | Passenger Car - Retail Sales (YoY, Nov 26) | Demand driver | — | +9.5% | +10.7% | — | 🟢 tailwind | Tijori macro (India) · Nov 26 |
 
 **Why each factor is here:**
@@ -116,9 +122,10 @@ Screener P/E 15.6x, ROCE 24.5%, ROE 18.0%; 52-week range ₹471–907. FII holdi
 - **USD/INR**: ~42.5% of standalone revenue is USD-invoiced exports; FY26 carried a ₹30cr forex gain (profile Moat 5).
 - **Passenger Car - Retail Sales (YoY, Nov 26)**: Domestic auto OEM is one of its six verticals (profile §1).
 
+* [public page now shows 1M -10.585305105853053%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -613,7 +620,7 @@ Values and probabilities unchanged; no filing in the window changed the inputs (
 
 **Risk 4 — 🟡 Raw material and freight volatility.** Petrochemical inputs *"went up very sharply… then a fall… then again up"*, and **shipping costs rose 4x** in Q1FY27 on the war situation. Management will not call the freight increase permanent, but nor can they call it temporary.
 
-> 📈 **Factor check 10-Dec-2026:** Easing to 10-Dec: PVC −4.2% and DOP −9.7% in the month; polyurethane +14.9% over three months is the exception. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 13-Dec-2026:** Easing to 10-Dec (Tijori): PVC −4.2% and DOP −9.7% in the month; polyurethane +14.9% over three months is the exception. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 5 — 🟡 Volume growth is ~2%.** The +24.5% revenue came almost entirely from price and mix. **The value/volume gap is deliberate and management says so — but a mix shift is finite, and at some point volume has to do the work.** *This is what the capacity additions are for; it is also why they matter.*
 

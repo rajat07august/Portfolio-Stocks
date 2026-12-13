@@ -30,11 +30,17 @@
 ---
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 28.31** · market cap ₹ 2,662 Cr. · P/E 28.0x · ROCE (TTM) 26.4 % · ROE (TTM) 20.3 % · 52-wk ₹ 30.98 / 10.21 · **vs ₹20.40 at baseline (+38.8%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 27.50** · market cap ₹ 2,585 Cr. · P/E 27.2x · ROCE (TTM) 26.4 % · ROE (TTM) 20.3 % · 52-wk ₹ 30.98 / 10.21 · **vs ₹20.40 at baseline (+34.8%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 29-Oct-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Quiet — verified)))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 29-Oct-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Quiet — verified))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 24-Nov → 10-Dec-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 49 other companies — a verified negative (§0A rule 6).
@@ -66,10 +72,10 @@
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; exports are ~83% of sales.
+**Read (13-Dec-2026, mine, not management's):** the rupee is 1.7% stronger against the dollar in the month and 3.4% over three months, 2.4% weaker than a year ago; exports are most of sales.
 
 **How cost moves reach profit:** Generic formulations; APIs are bought in India (forex outgo ₹1cr in FY26) and are not tracked. Pass-through terms on export contracts are not disclosed.
 
@@ -77,14 +83,14 @@
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| USD/INR (92.42 ₹ per $) | FX (export revenue) | -1.7% | -3.4% | +2.4% | -4.6% | 🔴 headwind | Yahoo Finance · 13-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Exports were 83% of FY26 sales, to markets the company does not name (profile §4).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

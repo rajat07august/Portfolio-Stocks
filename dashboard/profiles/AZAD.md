@@ -12,11 +12,17 @@
 > **The tension to hold throughout: this is an elite manufacturing franchise attached to a valuation and a cash-flow record that do not match it.** The engineering is world-class and got better this quarter. **Operating cash flow has been positive in one of the last five years.** Both statements are true, and the profile is written to keep them side by side rather than resolve them.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 2,710** · market cap ₹ 17,503 Cr. · P/E 127.7x · ROCE (TTM) 10.2 % · ROE (TTM) 8.6 % · 52-wk ₹ 3,128 / 1,360 · **vs ₹2,718 at baseline (-0.3%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 2,707** · market cap ₹ 17,482 Cr. · P/E 127.5x · ROCE (TTM) 10.2 % · ROE (TTM) 8.6 % · 52-wk ₹ 3,128 / 1,360 · **vs ₹2,718 at baseline (-0.4%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 15-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🔴 MD resigned (3-Dec) two weeks after the Chairman's 5.42% sale · (earlier: 🆕 🔴 Chairman sold 5.42% (₹800cr bulk deal at ₹2,286); promoter group 55.84% → 50.42% · (earlier: 🆕 🟡 Q2: revenue +31%, PAT −5%; ramp dated Q3–Q4FY27, ₹1,300cr run-rate by end-FY28 · (earlier: 🆕 ⚪ Quiet; Q2 due 6-Nov · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 BHEL two-year rate contract (~₹52.68cr) for gas-turbine blades · (earlier: 🟢 AGM re-appointed the Chairman-CEO and two whole-time directors for five years, all passed cleanly — notable against two promoter-pay defeats elsewhere this month · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: No company event beyond the FY26 annual report; stock +2.6% to ₹2,790 at ~130x))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 15-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🔴 MD resigned (3-Dec) two weeks after the Chairman's 5.42% sale · (earlier: 🆕 🔴 Chairman sold 5.42% (₹800cr bulk deal at ₹2,286); promoter group 55.84% → 50.42% · (earlier: 🆕 🟡 Q2: revenue +31%, PAT −5%; ramp dated Q3–Q4FY27, ₹1,300cr run-rate by end-FY28 · (earlier: 🆕 ⚪ Quiet; Q2 due 6-Nov · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 BHEL two-year rate contract (~₹52.68cr) for gas-turbine blades · (earlier: 🟢 AGM re-appointed the Chairman-CEO and two whole-time directors for five years, all passed cleanly — notable against two promoter-pay defeats elsewhere this month · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: No company event beyond the FY26 annual report; stock +2.6% to ₹2,790 at ~130x)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🔴 24-Nov → 10-Dec-2026 — Managing Director resigns, two weeks after the Chairman sold 5.42%**
 **3-Dec: Managing Director Muralikrishna Bhupatiraju resigned as MD and from the Board with immediate effect, "for pursuing other interests".** The Board appointed **Ashok Gentyala** as Additional Director and Whole-time Director for five years (subject to shareholders). This follows the **18-Nov bulk sale of 5.42% by Rakesh Chopdar, Chairman & CEO** (₹800cr; logged 25-Nov). Investor-meet intimations on 3-Dec and 7-Dec. Stock ₹2,710 (9-Dec close).
@@ -89,10 +95,10 @@ Screener P/E 130x, ROCE 11.9%, ROE 9.1%; market cap ₹18,020cr; promoter 55.84%
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; raw materials are under 10% of sales.
+**Read (13-Dec-2026, mine, not management's):** the rupee is 1.7% stronger against the dollar in the month and 3.4% over three months, 2.4% weaker than a year ago; raw materials are under 10% of sales.
 
 **How cost moves reach profit:** Sales are largely dollar-denominated, but the CFO says rupee moves flow below EBITDA and declined to claim a benefit (profile).
 
@@ -100,14 +106,14 @@ Screener P/E 130x, ROCE 11.9%, ROE 9.1%; market cap ₹18,020cr; promoter 55.84%
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| USD/INR (92.42 ₹ per $) | FX (export revenue) | -1.7% | -3.4% | +2.4% | -4.6% | 🔴 headwind | Yahoo Finance · 13-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Dollar-denominated turbine and aero sales (profile).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

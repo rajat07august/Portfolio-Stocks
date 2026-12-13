@@ -10,11 +10,17 @@
 > **📌 Basis note: Interarch reports STANDALONE only.** Screener's consolidated page is empty and the board resolution reads *"Standalone Unaudited Financial Results"*. **Every figure in this profile is standalone.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 303** · market cap ₹ 2,725 Cr. · P/E 19.2x · ROCE (TTM) 19.7 % · ROE (TTM) 14.4 % · 52-wk ₹ 505 / 290 · **vs ₹338 at baseline, adjusted (1:5 split ex 30-Nov-26) (-10.4%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 302** · market cap ₹ 2,713 Cr. · P/E 19.1x · ROCE (TTM) 19.7 % · ROE (TTM) 14.4 % · 52-wk ₹ 505 / 290 · **vs ₹338 at baseline (-10.7%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟡 ₹175cr QIP at ₹300 (6.5% dilution); 1:5 split effective — dashboard post-split · (earlier: 🆕 🔴 Tax show-cause notice: ₹11.46cr proposed addition; contractors' statements of cash returned; reply due 27-Nov · (earlier: 🆕 🟢 Kheda Phase 2 commercial (5-Nov), capacity +20,000 MT · (earlier: 🆕 🔴 Q2: revenue +2.9%, PAT −4.9%; independent chair out, MD → Executive Chairperson; tax-search EoM continues · (earlier: 🆕 ⚪ Split record date 30-Nov; income-tax matter still dark · (earlier: 🟡 Two orders; President-Corporate Finance retired; income-tax matter still undisclosed · (earlier: 🟡 ₹8.30cr GST demand for FY2022-23 (1-Oct) — NOT the income-tax matter, which is still unaddressed; heavy-structures plant commissioned and new orders · (earlier: Nothing filed — but the 29-Sep income-tax document deadline is live and undisclosed · (earlier in window: 🔴 OMISSION CORRECTED: the profile never carried the August-2025 income-tax search; a block-assessment notice for 2019-2025 was received 15-Sep with documents due 29-Sep; conviction moved to Under Watch))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟡 ₹175cr QIP at ₹300 (6.5% dilution); 1:5 split effective — dashboard post-split · (earlier: 🆕 🔴 Tax show-cause notice: ₹11.46cr proposed addition; contractors' statements of cash returned; reply due 27-Nov · (earlier: 🆕 🟢 Kheda Phase 2 commercial (5-Nov), capacity +20,000 MT · (earlier: 🆕 🔴 Q2: revenue +2.9%, PAT −4.9%; independent chair out, MD → Executive Chairperson; tax-search EoM continues · (earlier: 🆕 ⚪ Split record date 30-Nov; income-tax matter still dark · (earlier: 🟡 Two orders; President-Corporate Finance retired; income-tax matter still undisclosed · (earlier: 🟡 ₹8.30cr GST demand for FY2022-23 (1-Oct) — NOT the income-tax matter, which is still unaddressed; heavy-structures plant commissioned and new orders · (earlier: Nothing filed — but the 29-Sep income-tax document deadline is live and undisclosed · (earlier in window: 🔴 OMISSION CORRECTED: the profile never carried the August-2025 income-tax search; a block-assessment notice for 2019-2025 was received 15-Sep with documents due 29-Sep; conviction moved to Under Watch)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟡 24-Nov → 10-Dec-2026 — ₹175cr QIP at ₹300 (6.5% new shares); 1:5 split took effect — dashboard now post-split**
 **4-Dec: QIP closed — 58,33,333 shares at ₹300 (4.82% below the ₹315.20 floor), ₹175cr.** Shares 8,40,85,160 → 8,99,18,493; the new shares are 6.5% of the enlarged equity *(my arithmetic)*. Allottees over 5%: Magnum Equity ex-Top-100 L/S (22.9%), HDFC Infrastructure Fund (14.3%), SBI Conservative Hybrid and SBI LT Advantage V (11.4% each), Subhkam Ventures (10.9%), Bajaj Life (10.3%), Astorne Capital (5.7%), Bandhan Small Cap and Nuvama (5.1% each). **The 1:5 split (₹10 → ₹2) is in effect (new ISIN, 26-Nov). StockScans has now caught up on book value (₹122), so from this refresh the dashboard is post-split: price history ÷5, ₹303 on 9-Dec.**
@@ -104,10 +110,10 @@ Screener P/E 21.0x, ROCE 23.7%, ROE 16.8%; market cap ₹2,869cr; promoter 59.44
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Flat steel +2.6% over three months, 2% off its high: the main pre-engineered-building input, now steady. Credit to large industry +8.8% YoY (Sep).
+**Read (13-Dec-2026, mine, not management's):** Flat steel +2.6% over three months, 2% off its high: the main pre-engineered-building input, now steady. Credit to large industry +8.8% YoY (Sep).
 
 **How cost moves reach profit:** Not disclosed in the profile. Pre-engineered buildings are quoted per project, so steel moves between bid and purchase hit margin (my inference).
 
@@ -123,9 +129,10 @@ Screener P/E 21.0x, ROCE 23.7%, ROE 16.8%; market cap ₹2,869cr; promoter 59.44
 - **Steel Flat**: Pre-engineered buildings are made from steel plate and coil (profile §1).
 - **Credit to Large Industry - Outstanding (YoY, Sep 26)**: PEB demand follows industrial capex (my inference).
 
+* [public page now shows 1M -1.4084507042253522%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

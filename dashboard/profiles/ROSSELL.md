@@ -8,11 +8,17 @@
 > **How to read this profile:** Every meaningful claim is either sourced from a concall (quarter noted) or a filing. Where I've made a judgment I've flagged it. Not a buy/sell recommendation.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,693** · market cap ₹ 6,816 Cr. · P/E 214.8x · ROCE (TTM) 12.1 % · ROE (TTM) 17.5 % · 52-wk ₹ 1,768 / 552 · **vs ₹1,067 at baseline (+58.7%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 1,639** · market cap ₹ 6,599 Cr. · P/E 208.0x · ROCE (TTM) 12.1 % · ROE (TTM) 17.5 % · 52-wk ₹ 1,768 / 552 · **vs ₹1,067 at baseline (+53.6%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 12-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Repeat space-harness orders (one >₹50cr, 4–6 months) · (earlier: 🆕 🔴 M → ML: Q2 ₹185.7cr (<₹200cr) at a 13.8% margin (<15%) — two explicit triggers; ₹300cr preferential done · (earlier: 🆕 ⚪ NSE-directed clarifications to the preferential notice; Q2 due 6-Nov · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 EGM approved the SBI MF preferential (25.7 lakh shares) · (earlier: AGM passed; the ₹300cr SBI MF preferential goes to EGM on 15-Oct · (earlier: ₹300cr preferential to SBI Mutual Fund confirmed at ₹1,166 (25,72,898 shares); EGM to approve it on 15-Oct · (earlier in window: ₹300cr preferential issue to SBI Mutual Fund at ₹1,166 (6.39%) approved by the Board — the QIP the profile expected, as a preferential; stock +29% to ₹1,374 at ~196x))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 12-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 🟢 US$6.7m+ semiconductor EWIS order (new customer, 3–12 months) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Repeat space-harness orders (one >₹50cr, 4–6 months) · (earlier: 🆕 🔴 M → ML: Q2 ₹185.7cr (<₹200cr) at a 13.8% margin (<15%) — two explicit triggers; ₹300cr preferential done · (earlier: 🆕 ⚪ NSE-directed clarifications to the preferential notice; Q2 due 6-Nov · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 EGM approved the SBI MF preferential (25.7 lakh shares) · (earlier: AGM passed; the ₹300cr SBI MF preferential goes to EGM on 15-Oct · (earlier: ₹300cr preferential to SBI Mutual Fund confirmed at ₹1,166 (25,72,898 shares); EGM to approve it on 15-Oct · (earlier in window: ₹300cr preferential issue to SBI Mutual Fund at ₹1,166 (6.39%) approved by the Board — the QIP the profile expected, as a preferential; stock +29% to ₹1,374 at ~196x)))))))))</span></summary>
 <div class="upd-body">
+
+**🟢 10-Dec-2026 → 13-Dec-2026 — US$6.7m+ semiconductor wiring order from a new overseas customer**
+**10-Dec: an order "valued at over USD 6.7 million" from "a major overseas customer recently onboarded in the semiconductor segment"** for electrical wiring interconnection systems, to be executed in 3–12 months. Customer not named; not related. About ₹62cr at ~₹92/$ *(my arithmetic)* — roughly a third of Q2 revenue (₹185.7cr).
+> **Why it matters:** **A first order from a new semiconductor customer diversifies away from the aerospace/defence base** — useful for the Q3 test (revenue ≥ ₹230cr). The ML triggers are margin and cash tests; this order does not decide them.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 24-Nov → 10-Dec-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 49 other companies — a verified negative (§0A rule 6).
@@ -89,10 +95,10 @@ Screener P/E 196x (was 152x), ROCE 11.5%, ROE 15.7%; market cap ₹5,181cr; prom
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** No traded input is tracked; the driver is aerospace harness orders.
+**Read (13-Dec-2026, mine, not management's):** No traded input is tracked; the driver is aerospace harness orders.
 
 **How cost moves reach profit:** No tracked price or macro series drives this business directly. The driver is aerospace and defence orders.
 
@@ -100,7 +106,7 @@ Screener P/E 196x (was 152x), ROCE 11.5%, ROE 15.7%; market cap ₹5,181cr; prom
 
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

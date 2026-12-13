@@ -13,11 +13,17 @@
 > **📋 WHAT THIS REFRESH FOUND.** The prior profile (4-Jul-2026, v2) was thorough and got most of the business right — it correctly identified the FY25 other-income distortion, the FY25 revenue decline, the ₹96.88cr warrant issue, the Amic Engg Tech subsidiary and the 30-Jun BSE notice. **What has changed is the weight of what sits around the numbers.** Since v2 I have established: **an arithmetic error in the audited consolidated results that survived a BSE discrepancy notice and a re-filing**; that the subsidiary is consolidated on **unaudited** figures; **three CFOs in seven months with the chair empty since 1-Apr-2026**; **a second BSE query, on a disclosure-timeliness breach the company admitted**; **a working-capital cycle that has more than doubled to 184 days**; **three consecutive and worsening years of negative free cash flow**; and **a serial preferential-issue programme that has raised ~₹151cr and diluted the share count 10.4%.** **The multiple has gone from 72x to 79.9x while FY26 earnings fell 20%.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 2,234** · market cap ₹ 2,580 Cr. · P/E 52.0x · ROCE (TTM) 18.8 % · ROE (TTM) 12.4 % · 52-wk ₹ 2,605 / 1,065 · **vs ₹1,957 at baseline (+14.2%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 2,315** · market cap ₹ 2,673 Cr. · P/E 53.9x · ROCE (TTM) 18.8 % · ROE (TTM) 12.4 % · 52-wk ₹ 2,605 / 1,065 · **vs ₹1,957 at baseline (+18.3%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 31-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ H1 board 12-Nov · (earlier: 🆕 ⚪ Quiet — verified on the exchange feed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: AGM passed; FY26 results error and the CFO vacancy still open · (earlier: Nothing filed; the FY26 results arithmetic error and the CFO vacancy remain open · (earlier in window: FY26 annual report read: the related-party note the profile called its top queue item is now answered (Dakor ₹4.65cr unchanged, Mackeil ₹2.04cr, family pay up five-fold); still no CFO; stock +17% to 87x))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 31-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 🟡 Fund-raise board 15-Dec (instrument open); CFO joined 1-Dec · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ H1 board 12-Nov · (earlier: 🆕 ⚪ Quiet — verified on the exchange feed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: AGM passed; FY26 results error and the CFO vacancy still open · (earlier: Nothing filed; the FY26 results arithmetic error and the CFO vacancy remain open · (earlier in window: FY26 annual report read: the related-party note the profile called its top queue item is now answered (Dakor ₹4.65cr unchanged, Mackeil ₹2.04cr, family pay up five-fold); still no CFO; stock +17% to 87x)))))))))</span></summary>
 <div class="upd-body">
+
+**🟡 10-Dec-2026 → 13-Dec-2026 — Board meets 15-Dec to raise money; new CFO in seat from 1-Dec**
+**10-Dec: the Board meets on Tuesday 15-Dec-2026 to consider raising funds** — shares or warrants, by rights, preferential issue, QIP or other routes — and the EGM or postal-ballot notice for it; trading window closed. **11-Dec: CA Nidhi Loharuka has joined as CFO from 1-Dec** (appointed by the 12-Nov board).
+> **Why it matters:** **Another fund-raise, after the FY25 warrant issue and the FY26 preferential issues,** from a company whose cash cycle and free cash flow are what the profile's last trigger watches. Price, allottees and use of money on 15-Dec decide the read. The CFO seat is filled, as already recorded.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 24-Nov → 10-Dec-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 49 other companies — a verified negative (§0A rule 6).
@@ -93,10 +99,10 @@ Screener P/E 86.7x, ROCE 25.2%, ROE 18.1%; market cap ₹2,643cr; promoter 57.96
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Forging inputs are flat: billet +0.3% and scrap −5.0% over three months (+1.4% and +2.6% in the month). End markets are firm: cement output +15.4% and steel +7.3% YoY in October.
+**Read (13-Dec-2026, mine, not management's):** Forging inputs are flat: billet +0.3% and scrap −5.0% over three months (+1.4% and +2.6% in the month). End markets are firm: cement output +15.4% and steel +7.3% YoY in October.
 
 **How cost moves reach profit:** Not disclosed. Bespoke forgings are quoted per order (my inference); Phase 1 adds 48,000 MTPA of in-house ingot, so from FY27 it buys scrap and melts its own steel (profile §3).
 
@@ -116,9 +122,11 @@ Screener P/E 86.7x, ROCE 25.2%, ROE 18.1%; market cap ₹2,643cr; promoter 57.96
 - **Production - Cement (YoY, Oct 26)**: End markets are steel, cement, sugar, power, oil & gas and hydel, all in capacity addition (profile §2).
 - **Production - Steel (YoY, Oct 26)**: Same end-market list (profile §2).
 
+* [public page now shows 1M 0.5807200929152149%: premium file is older]*
+* [public page now shows 1M 2.284263959390863%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

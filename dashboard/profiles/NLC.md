@@ -12,11 +12,17 @@
 > **🔴 The single rule for this company: tax-normalise every profit comparison.** FY26's effective tax rate was **2.7%**; FY25's was 26.6%; Q1FY27's was 33%. **Reported PAT is not comparable across any two periods here without adjustment**, and the headline records that justified a High conviction at initiation were substantially an accounting event. **Read the PBT line first.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 230** · market cap ₹ 31,930 Cr. · P/E 9.6x · ROCE (TTM) 9.6 % · ROE (TTM) 17.0 % · 52-wk ₹ 388 / 222 · **vs ₹275 at baseline (-16.4%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 224** · market cap ₹ 31,063 Cr. · P/E 9.4x · ROCE (TTM) 9.6 % · ROE (TTM) 17.0 % · 52-wk ₹ 388 / 222 · **vs ₹275 at baseline (-18.5%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 15-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟡 Official call: FY27 under-recovery > FY26; e-auction ₹2,800/t windfall; ₹1.6 lakh cr capex plan · (earlier: 🆕 🟡 NIRL DRHP filed (₹3,300cr fresh + NLC OFS); NALCO power JV; call transcript pending · (earlier: 🆕 ⚪ PPA for 100 MW of the SJVN wind award · (earlier: 🆕 🔴 Q2: PBT −50%; PAT +83% only via a ₹988cr deferred-tax credit; NIRL IPO with 10cr-share OFS; +660 MW at Ghatampur · (earlier: 🆕 ⚪ Non-binding Odisha MoUs (3,200 MW thermal, ~₹35,000cr potential); ESG upgrade · (earlier: 🟢 50 MW/200 MWh BESS award (WBSEDCL); ₹1,000cr CP; Board asks the Ministry of Coal to fill board seats · (earlier: 🟢 50:50 JV with NALCO approved for a 1080 MW captive thermal plant; ₹500cr CP; a new Executive Director · (earlier: ₹500cr commercial paper issued; the CMD is given additional charge of Director (Finance) for three months — a second portfolio on one office · (earlier in window: Permanent CMD appointed (the CFO, who vacates his seat); US$100m ECB approved; CRISIL AAA reaffirmed; 110 MW solar PPA signed; new joint auditors))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 15-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 🟢 1 GW solar + 2,640 MWh BESS award (Rajasthan); 530 MWh BESS deal with SJVN · (earlier: 🆕 🟡 Official call: FY27 under-recovery > FY26; e-auction ₹2,800/t windfall; ₹1.6 lakh cr capex plan · (earlier: 🆕 🟡 NIRL DRHP filed (₹3,300cr fresh + NLC OFS); NALCO power JV; call transcript pending · (earlier: 🆕 ⚪ PPA for 100 MW of the SJVN wind award · (earlier: 🆕 🔴 Q2: PBT −50%; PAT +83% only via a ₹988cr deferred-tax credit; NIRL IPO with 10cr-share OFS; +660 MW at Ghatampur · (earlier: 🆕 ⚪ Non-binding Odisha MoUs (3,200 MW thermal, ~₹35,000cr potential); ESG upgrade · (earlier: 🟢 50 MW/200 MWh BESS award (WBSEDCL); ₹1,000cr CP; Board asks the Ministry of Coal to fill board seats · (earlier: 🟢 50:50 JV with NALCO approved for a 1080 MW captive thermal plant; ₹500cr CP; a new Executive Director · (earlier: ₹500cr commercial paper issued; the CMD is given additional charge of Director (Finance) for three months — a second portfolio on one office · (earlier in window: Permanent CMD appointed (the CFO, who vacates his seat); US$100m ECB approved; CRISIL AAA reaffirmed; 110 MW solar PPA signed; new joint auditors)))))))))</span></summary>
 <div class="upd-body">
+
+**🟢 10-Dec-2026 → 13-Dec-2026 — Wins 1 GW solar + 2,640 MWh battery storage in Rajasthan; signs a 530 MWh BESS deal with SJVN**
+**10-Dec: NLC India Renewables (WOS) won RSDCL's tender for 1,000 MW of solar with 660 MW / 2,640 MWh of battery storage at Pugal Solar Park, Bikaner** (Letters of Award received). **11-Dec: it signed a 12-year Battery Energy Storage Purchase Agreement with SJVN for a 265 MW / 530 MWh standalone BESS at Panipat Thermal Power Station.** Neither filing gives a tariff, project cost or commissioning date.
+> **Why it matters:** **Pipeline for the Corporate Plan's 16.2 GW renewables target**, with contracted offtake. It also adds to a capex plan (₹1.6 lakh crore to 2032) that is already very large against ~₹23,400cr of group net worth; the downgrade line 'FCF negative into FY28 with capex rising' is touched, not decided.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟡 24-Nov → 10-Dec-2026 — Official transcript read: under-recovery will be HIGHER this year; coal e-auction windfall; ₹1.6 lakh cr plan**
 **The official transcript of the 20-Nov institutional meet was filed on 25-Nov (as a web link) and has been read in full** (`Fetched Concalls/NLC/NLC_Transcript_2026-11.pdf`). H1 group revenue ₹9,449cr (+18%), PAT ₹1,764cr (+12.8%). **The CMD: *"So definitely, this year under recovery will be more than the last year on a group level ... But next year onwards ... it will substantially come down"*** (FY26 ~₹800cr). Ghatampur ~₹490cr to September (coal short for 6–7 months, two of three units ran); one NUPPL unit shut for seven months. The fix is Pachwara rail evacuation from February–March. **Coal e-auction: last price close to ₹2,800/t vs ₹1,500–1,600 before and ₹800–900 in Q1 — "a little bit irrational"**; about half of coal goes to e-auction. **Corporate Plan 2032: ₹1.6 lakh crore capex**; RE 1.8 → 16.2 GW, thermal 6.6 → 14.9 GW, mining 50 → 122 MTPA. FY27 RE COD target 950 MW; FY28 onward 2 GW a year. **28-Nov: BSE and NSE fined ₹10.48 lakh each for board-composition non-compliance;** waiver sought.
@@ -111,10 +117,10 @@ Screener P/E 11.6x, ROCE 8.4%, ROE 11.9%; promoter (President of India) 69.47%; 
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Power generation +21.6% and coal output +23.1% YoY in October: demand is strong for a thermal and lignite generator. Coal e-auction prices (~₹2,800/t, per the CMD) are a windfall the company expects to fade.
+**Read (13-Dec-2026, mine, not management's):** Power generation +21.6% and coal output +23.1% YoY in October: demand is strong for a thermal and lignite generator. Coal e-auction prices are a windfall the company expects to fade.
 
 **How cost moves reach profit:** Power is sold under regulated, cost-plus tariffs, so fuel prices pass through (my inference).
 
@@ -132,7 +138,7 @@ Screener P/E 11.6x, ROCE 8.4%, ROE 11.9%; promoter (President of India) 69.47%; 
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

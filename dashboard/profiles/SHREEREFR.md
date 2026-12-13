@@ -13,11 +13,17 @@
 > **📌 SECTOR NOTE.** Placed in **Sector 1 (Aerospace & Defence)** at Rajat's instruction, 1-Sep-2026, **with the sector definition widened from *"Defence electronics, aerospace forging, avionics, drones"* to include defence platform systems and equipment.** ***Its customer, its qualification barrier and its margin structure are naval-platform economics — the same thing that groups PARAS, AZAD, AXISCADES, DYNAMATIC, ROSSELL and UNIMECH — even though it makes none of the four things the old definition listed.***
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 279** · market cap ₹ 999 Cr. · P/E 35.2x · ROCE (TTM) 15.6 % · ROE (TTM) 12.0 % · 52-wk ₹ 439 / 161 · **vs ₹410 at baseline (-32.0%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 282** · market cap ₹ 1,010 Cr. · P/E 35.6x · ROCE (TTM) 15.6 % · ROE (TTM) 12.0 % · 52-wk ₹ 439 / 161 · **vs ₹410 at baseline (-31.2%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 1-Sep-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 🟢 ₹26.44cr GRSE order · (earlier: 🆕 🟢 H1: revenue +86%, PAT 3.5x; data-centre cooling push; transcript filed · (earlier: 🆕 ⚪ H1 board 28-Oct · (earlier: 🟢 ₹7.86cr Indian Navy order; Aquilon Ltd subsidiary incorporated · (earlier: A trading-window closure only · (earlier: Participation in an Arihant virtual conference; nothing else · (earlier in window: CARE upgrades the bank rating to BBB-/Stable (from BB+) and cites a ₹279.67cr order book; AGM approves the new Whole-Time Director; stock −3.7%))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 1-Sep-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 🟢 ₹26.44cr GRSE order · (earlier: 🆕 🟢 H1: revenue +86%, PAT 3.5x; data-centre cooling push; transcript filed · (earlier: 🆕 ⚪ H1 board 28-Oct · (earlier: 🟢 ₹7.86cr Indian Navy order; Aquilon Ltd subsidiary incorporated · (earlier: A trading-window closure only · (earlier: Participation in an Arihant virtual conference; nothing else · (earlier in window: CARE upgrades the bank rating to BBB-/Stable (from BB+) and cites a ₹279.67cr order book; AGM approves the new Whole-Time Director; stock −3.7%)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
 **Routine filings only:** investor-meet intimations (25-Nov to 8-Dec).
@@ -93,10 +99,10 @@ Screener P/E 65.7x, ROCE 13.8%, ROE 13.0%; market cap ₹1,415cr; promoter 44.60
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** No traded input or demand series is tracked; the driver is naval shipbuilding.
+**Read (13-Dec-2026, mine, not management's):** No traded input or demand series is tracked; the driver is naval shipbuilding.
 
 **How cost moves reach profit:** No tracked price or macro series drives this business directly. The driver is naval shipbuilding orders.
 
@@ -104,7 +110,7 @@ Screener P/E 65.7x, ROCE 13.8%, ROE 13.0%; market cap ₹1,415cr; promoter 44.60
 
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

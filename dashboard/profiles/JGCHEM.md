@@ -4,11 +4,17 @@
 **Thesis current as of: 17-Sep-2026 · Tracking since: 17-Sep-2026**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 516** · market cap ₹ 2,021 Cr. · P/E 23.1x · ROCE (TTM) 20.6 % · ROE (TTM) 15.7 % · 52-wk ₹ 695 / 298 · **vs ₹583 at baseline (-11.5%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 510** · market cap ₹ 1,998 Cr. · P/E 22.9x · ROCE (TTM) 20.6 % · ROE (TTM) 15.7 % · 52-wk ₹ 695 / 298 · **vs ₹583 at baseline (-12.5%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 17-Sep-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Official Q2 transcript filed 6-Nov · (earlier: 🆕 🟢 Q2: revenue +64%, PAT +87%, OPM 11%; two IDs added; Dahej commissioning Q3FY27 · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Investor meetings only · (earlier: CARE Edge ASSIGNS CARE A+ (Stable) / A1+ on ₹19.75cr of bank facilities — a notch above the existing CRISIL A · (earlier: No filings since the profile was written)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 17-Sep-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Official Q2 transcript filed 6-Nov · (earlier: 🆕 🟢 Q2: revenue +64%, PAT +87%, OPM 11%; two IDs added; Dahej commissioning Q3FY27 · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Investor meetings only · (earlier: CARE Edge ASSIGNS CARE A+ (Stable) / A1+ on ₹19.75cr of bank facilities — a notch above the existing CRISIL A · (earlier: No filings since the profile was written))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
 **Routine filings only:** investor-meet intimations (2-Dec, 7-Dec).
@@ -95,10 +101,10 @@ Swept both feeds: zero announcements.
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Zinc −3.6% over three months (−2.2% in the month). Zinc is most of the cost of zinc oxide, so a gentle fall helps spreads if prices pass through with a lag.
+**Read (13-Dec-2026, mine, not management's):** Zinc −3.6% over three months (−2.2% in the month). Zinc is most of the cost of zinc oxide, so a gentle fall helps spreads if prices pass through with a lag.
 
 **How cost moves reach profit:** Zinc oxide is priced off zinc, so the metal moves both cost and price; the spread over dross is the margin (my inference).
 
@@ -114,7 +120,7 @@ Swept both feeds: zero announcements.
 
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -501,7 +507,7 @@ Values and probabilities unchanged; no filing in the window changed the inputs (
 
 **1. 🔴 The zinc cycle turns.** The pass-through model protects the spread, not the inventory. **A fast LME fall converts ~2 months of stock into losses** — Jun-2023 quarter OPM 3.2%, FY24 PAT −44%. Q1FY27 was helped by rising zinc; that tailwind reverses mechanically.
 
-> 📈 **Factor check 10-Dec-2026:** Zinc −3.6% over three months to 10-Dec (−2.2% in the month), the main input of zinc oxide. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 13-Dec-2026:** Zinc −3.6% over three months (World Bank, November; −2.2% in the month), the main input of zinc oxide. *(Numbers and sources: Input & factor check, at the top.)*
 
 > ⚠️ **LIVE (10-Nov-2026):** the October LME zinc average fell 5.0% (World Bank); Q2 volume grew mid-teens while revenue grew 64%, so most of the growth is price — the part that reverses.
 

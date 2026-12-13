@@ -10,11 +10,17 @@
 > ***The consequence: the entire CDMO transformation this profile describes happened in the window during which the company stopped taking analyst questions. The word "CDMO" appears zero times in the May-2025 transcript.*** **Everything about the new strategy in §4 is management's own written framing, unchallenged. It is labelled as such throughout.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 82.88** · market cap ₹ 4,542 Cr. · P/E 24.2x · ROCE (TTM) 15.9 % · ROE (TTM) 13.6 % · 52-wk ₹ 151 / 33.05 · **vs ₹104 at baseline (-20.3%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 82.91** · market cap ₹ 4,543 Cr. · P/E 24.2x · ROCE (TTM) 15.9 % · ROE (TTM) 13.6 % · 52-wk ₹ 151 / 33.05 · **vs ₹104 at baseline (-20.3%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 1-Sep-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟡 Official transcript: ₹825cr CDMO order runs out by Q4; renewal awaited · (earlier: 🆕 🟢 Conviction ML → M (Under Watch: borrowings); H1 free cash positive · (earlier: 🆕 🟢 ⤴ Q2 call WAS held 25-Nov (first since May-2025); rating upgraded to IVR A · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 🟢 First US Rx generic launched (Desloratadine) · (earlier: 🆕 🟢 Q2 record: revenue +81%, EBITDA +273% (17.45%), PAT +117% on CDMO; VP Finance & IR resigned · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 HP High Court quashed a ₹117.94cr GST show-cause notice (12-Oct) — the profile had never carried it · (earlier: 🟢 First-ever US ANDA filed (Sitagliptin, 3 strengths) — concrete CDMO progress, though still no earnings call · (earlier: CRISIL assigned an unsolicited ESG rating of 60 ('Adequate'); still no earnings call · (earlier in window: First phase of the capacity expansion completed ahead of schedule (API/CDMO reactors 535 KL → 614 KL); stock +16% to ₹121; still no earnings call)))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 1-Sep-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 🟡 Official transcript: ₹825cr CDMO order runs out by Q4; renewal awaited · (earlier: 🆕 🟢 Conviction ML → M (Under Watch: borrowings); H1 free cash positive · (earlier: 🆕 🟢 ⤴ Q2 call WAS held 25-Nov (first since May-2025); rating upgraded to IVR A · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 🟢 First US Rx generic launched (Desloratadine) · (earlier: 🆕 🟢 Q2 record: revenue +81%, EBITDA +273% (17.45%), PAT +117% on CDMO; VP Finance & IR resigned · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 HP High Court quashed a ₹117.94cr GST show-cause notice (12-Oct) — the profile had never carried it · (earlier: 🟢 First-ever US ANDA filed (Sitagliptin, 3 strengths) — concrete CDMO progress, though still no earnings call · (earlier: CRISIL assigned an unsolicited ESG rating of 60 ('Adequate'); still no earnings call · (earlier in window: First phase of the capacity expansion completed ahead of schedule (API/CDMO reactors 535 KL → 614 KL); stock +16% to ₹121; still no earnings call))))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — Routine filings only**
+**Routine filings only:** note on attending the Jefferies healthcare conference in London on 17-Nov (11-Dec).
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟡 24-Nov → 10-Dec-2026 — Official transcript filed: the ₹825cr CDMO order runs out by Q4; renewal not yet in hand**
 **The official Q2FY27 transcript was filed on 30-Nov** (the 27-Nov revision rested on StockScans' automated transcript). It confirms the numbers used then. **It adds one watch item:** an analyst said the ₹825cr CDMO order *"will likely be exhausted by quarter 4"* and management did not dispute it — *"we are fully confident ... if not more, at least the same value would certainly be coming up"*, but *"till the time we get an order in hand, a purchase order ..."*. The company is trying to finish a 15-month schedule in 12 months at the customer's request. Guidance: CDMO +15–20% a year on the run-rate; devices +15–20%. The devices slump sale (₹197cr) to a 51% subsidiary awaits fresh drug licences — "this FY, next FY, or after one year"; an analyst said the AGM resolution *"was not accepted by 99% of the institutional shareholders"*. 9-Dec: investor-meet intimation.
@@ -114,10 +120,10 @@ Screener P/E 56.4x, ROCE 8.1%, ROE 5.3%; market cap ₹6,625cr; promoter 35.66% 
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; API imports and exports roughly offset.
+**Read (13-Dec-2026, mine, not management's):** the rupee is 1.7% stronger against the dollar in the month and 3.4% over three months, 2.4% weaker than a year ago; API imports and exports roughly offset.
 
 **How cost moves reach profit:** API intermediates are not tracked.
 
@@ -125,14 +131,14 @@ Screener P/E 56.4x, ROCE 8.1%, ROE 5.3%; market cap ₹6,625cr; promoter 35.66% 
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| USD/INR (92.42 ₹ per $) | FX (export revenue) | -1.7% | -3.4% | +2.4% | -4.6% | 🔴 headwind | Yahoo Finance · 13-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Export APIs and the CDMO mandate (profile).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

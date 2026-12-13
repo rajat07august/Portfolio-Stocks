@@ -24,11 +24,17 @@
 ---
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 557** · market cap ₹ 1,337 Cr. · P/E 23.3x · ROCE (TTM) 26.5 % · ROE (TTM) 18.7 % · 52-wk ₹ 732 / 303 · **vs ₹500 at baseline (+11.4%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 570** · market cap ₹ 1,367 Cr. · P/E 23.8x · ROCE (TTM) 26.5 % · ROE (TTM) 18.7 % · 52-wk ₹ 732 / 303 · **vs ₹500 at baseline (+14.0%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 3-Jul-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified on NSE) · (earlier: 🆕 ⚪ No filings in the window (verified on NSE) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Quiet — verified on the exchange feed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Nothing since the 15-Oct H1FY27 rewrite · (earlier: H1FY27: revenue +25%, PAT +72%, EBITDA 23.6% with Unit III still not producing; MD & CFO sold 4.07% of the company in Jun–Jul; conviction MH → M (Under Watch) · (earlier in window: 4.45 MW Inox Wind turbine ordered; directors' pay ceilings raised from ₹15 to ₹25 lakh/month each; AGM 31-Jul)))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 3-Jul-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified on NSE) · (earlier: 🆕 ⚪ No filings in the window (verified on NSE) · (earlier: 🆕 ⚪ No filings in the window (verified on NSE) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Quiet — verified on the exchange feed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Nothing since the 15-Oct H1FY27 rewrite · (earlier: H1FY27: revenue +25%, PAT +72%, EBITDA 23.6% with Unit III still not producing; MD & CFO sold 4.07% of the company in Jun–Jul; conviction MH → M (Under Watch) · (earlier in window: 4.45 MW Inox Wind turbine ordered; directors' pay ceilings raised from ₹15 to ₹25 lakh/month each; AGM 31-Jul))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified on NSE**
+**No announcements on NSE's SME feed in the window** (`index=sme`, 10-Dec → 13-Dec; StockScans' SME filings lag, so NSE is the source for this name — CLAUDE.md §4B). SAST and PIT feeds: nothing new.
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: NSE announcements (SME — StockScans lags here, CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 24-Nov → 10-Dec-2026 — No filings in the window — verified on NSE**
 **No announcements on NSE's SME feed in the window** (`index=sme`, 24-Nov → 10-Dec; StockScans' SME filings lag, so NSE is the source for this name — CLAUDE.md §4B). SAST and PIT feeds: nothing new.
@@ -106,10 +112,10 @@ Screener 18-Sep: ₹682, market cap ₹1,635cr, P/E 37.3x (the 19-Sep note round
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** With 63% exports, the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago. Wood pulp is not tracked.
+**Read (13-Dec-2026, mine, not management's):** With most sales exported, the rupee is 1.7% stronger against the dollar in the month and 3.4% over three months, 2.4% weaker than a year ago. Wood pulp is not tracked.
 
 **How cost moves reach profit:** Wood-pulp cost is not tracked.
 
@@ -117,14 +123,14 @@ Screener 18-Sep: ₹682, market cap ₹1,635cr, P/E 37.3x (the 19-Sep note round
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| USD/INR (92.42 ₹ per $) | FX (export revenue) | -1.7% | -3.4% | +2.4% | -4.6% | 🔴 headwind | Yahoo Finance · 13-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Exports are 63% of revenue (profile Moat 3).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

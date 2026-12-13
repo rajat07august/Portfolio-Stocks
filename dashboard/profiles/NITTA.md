@@ -15,11 +15,17 @@
 > **📋 AND A PLAIN STATEMENT ABOUT THIS PASS: the filing sweep found nothing new.** The last BSE filing is **7-Aug-2026** — five days before the previous refresh. **No new results, no new Reg-30 items, no corporate actions.** ***This conversion therefore restructures and re-verifies rather than discovers, and the metrics have moved in the company's favour without any news to explain it.***
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,660** · market cap ₹ 1,507 Cr. · P/E 12.5x · ROCE (TTM) 28.4 % · ROE (TTM) 21.4 % · 52-wk ₹ 2,088 / 765 · **vs ₹1,573 at baseline (+5.5%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 1,627** · market cap ₹ 1,477 Cr. · P/E 12.2x · ROCE (TTM) 28.4 % · ROE (TTM) 21.4 % · 52-wk ₹ 2,088 / 765 · **vs ₹1,573 at baseline (+3.4%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 24-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Nominee-director postal ballot · (earlier: 🆕 🟢 Q2: revenue +22%, PAT +100%, OPM 28% · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Q2 board 30-Oct · (earlier: A KSIDC board-nominee change; no calls exist · (earlier: Routine newspaper notice on dematerialisation of physical shares · (earlier in window: Kerala-government nominee director appointed via postal ballot; nothing else filed; stock +8.8% to ₹1,711))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 24-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Nominee-director postal ballot · (earlier: 🆕 🟢 Q2: revenue +22%, PAT +100%, OPM 28% · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Q2 board 30-Oct · (earlier: A KSIDC board-nominee change; no calls exist · (earlier: Routine newspaper notice on dematerialisation of physical shares · (earlier in window: Kerala-government nominee director appointed via postal ballot; nothing else filed; stock +8.8% to ₹1,711)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
 **Routine filings only:** postal ballot (8-Dec) appointed Snehil Kumar Singh IAS as KSIDC's nominee director, 99.91% in favour.
@@ -91,10 +97,10 @@ Screener P/E 15.0x, ROCE 27.7%, ROE 21.0%; market cap ₹1,554cr; promoter 74.49
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** the rupee is ₹92.7/$, 1.3% stronger in the month and 2.5% over three months, 3.1% weaker than a year ago; gelatin exports earn in dollars and yen.
+**Read (13-Dec-2026, mine, not management's):** the rupee is 1.7% stronger against the dollar in the month and 3.4% over three months, 2.4% weaker than a year ago; gelatin exports earn in dollars and yen.
 
 **How cost moves reach profit:** Bone and hide prices are not tracked; gelbone prices fell as hide became a competing raw material (profile).
 
@@ -102,14 +108,14 @@ Screener P/E 15.0x, ROCE 27.7%, ROE 21.0%; market cap ₹1,554cr; promoter 74.49
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.705 ₹ per $) | FX (export revenue) | -1.3% | -2.5% | +3.1% | -4.3% | ⚪ flat | Yahoo Finance · 10-Dec-2026 |
+| USD/INR (92.42 ₹ per $) | FX (export revenue) | -1.7% | -3.4% | +2.4% | -4.6% | 🔴 headwind | Yahoo Finance · 13-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Meaningful export share (profile).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

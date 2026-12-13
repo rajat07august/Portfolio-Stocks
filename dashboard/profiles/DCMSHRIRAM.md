@@ -10,11 +10,17 @@
 > **✅ Concall gate CLOSED and verified.** The Q1FY27 call (30-Jul-2026) was machine-transcribed from the company's official audio on 1-Aug under §4A, and **verified line-by-line against the official transcript published 6-Aug-2026.** Every load-bearing figure checked out verbatim — the ECU level, the chlorine price, the ₹376cr MAT credit, the 19% cash-tax rate, the demerger commitment, the 85% chlorine tie-up and the Bioseed quote. **All quotes below are from the official transcript.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 890** · market cap ₹ 13,877 Cr. · P/E 10.5x · ROCE (TTM) 11.3 % · ROE (TTM) 16.3 % · 52-wk ₹ 1,325 / 865 · **vs ₹1,082 at baseline (-17.7%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 877** · market cap ₹ 13,671 Cr. · P/E 10.3x · ROCE (TTM) 11.3 % · ROE (TTM) 16.3 % · 52-wk ₹ 1,325 / 865 · **vs ₹1,082 at baseline (-18.9%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟢 2nd CaCl₂ line (133 TPD) commissioned — chlorine integration · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🔴 HELD at M (Under Watch) — ⤴ an ML downgrade applied earlier on 4-Nov was reversed (see the Q2FY27 refresh in §4/§6); Bioseed PBDIT −₹41cr; Q2 PBDIT flat ex last year's one-offs; ₹325cr of new capex; caustic contradiction resolved · (earlier: 🆕 ⚪ Q2 call 28-Oct · (earlier: ⚪ Q2 results 26-Oct; interim dividend record date 30-Oct · (earlier: 🟢 Two chlorine-downstream plants commissioned at Jhagadia (30-Sep) — aluminium chloride and calcium chloride, which is the company acting on the weak leg of the ECU · (earlier: No filings at all on either exchange in the window — verified. The caustic price contradiction stays open to Q2FY27 · (earlier in window: Kota aluminium-extrusion plant commissioned; ICRA AA+/Stable reaffirmed with higher limits; stock −8% toward its 52-week low))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 2nd CaCl₂ line (133 TPD) commissioned — chlorine integration · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🔴 HELD at M (Under Watch) — ⤴ an ML downgrade applied earlier on 4-Nov was reversed (see the Q2FY27 refresh in §4/§6); Bioseed PBDIT −₹41cr; Q2 PBDIT flat ex last year's one-offs; ₹325cr of new capex; caustic contradiction resolved · (earlier: 🆕 ⚪ Q2 call 28-Oct · (earlier: ⚪ Q2 results 26-Oct; interim dividend record date 30-Oct · (earlier: 🟢 Two chlorine-downstream plants commissioned at Jhagadia (30-Sep) — aluminium chloride and calcium chloride, which is the company acting on the weak leg of the ECU · (earlier: No filings at all on either exchange in the window — verified. The caustic price contradiction stays open to Q2FY27 · (earlier in window: Kota aluminium-extrusion plant commissioned; ICRA AA+/Stable reaffirmed with higher limits; stock −8% toward its 52-week low)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟢 24-Nov → 10-Dec-2026 — Second calcium-chloride line commissioned at Bharuch; LIC nominee director proposed**
 **8-Dec: the second 133 TPD line of the calcium-chloride plant at Jhagadia (Bharuch) was commissioned** (line one on 30-Sep), using hydrochloric acid made from chlorine. **26-Nov postal ballot: Salil Vishwanath proposed as LIC's non-executive nominee director.**
@@ -101,10 +107,10 @@ No company filing explains the fall. Reported P/E 11.3x on TTM; on the profile's
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Caustic lye has collapsed — −15.8% in the month and −43.6% over three months, 44% below its high — while flakes are +2.2%. That is the chlor-alkali leg weakening sharply into Q3. PVC is flat (+1.0%) and the PVC-over-EDC spread +2.7% over three months. Australian coal +8.3%; fertiliser output −12.2% YoY in October. The new calcium-chloride lines (8-Dec) are a chlorine sink, not a caustic price fix.
+**Read (13-Dec-2026, mine, not management's):** Caustic lye has collapsed — −15.8% in the month and −43.6% over three months, 44% below its high — while flakes are +6.1% in the month (+2.2% over three months). That is the chlor-alkali price leg weakening sharply into Q3. PVC is flat (+1.0%) and the PVC-over-EDC spread +2.7% over three months. Australian coal +8.3% over three months; fertiliser output −12.2% YoY in October.
 
 **How cost moves reach profit:** Mostly a price-taker on both sides: caustic is priced off chlor-alkali spreads, sugar off a government-set cane price, urea is regulated (profile §2).
 
@@ -132,11 +138,13 @@ No company filing explains the fall. Reported P/E 11.3x on TTM; on the profile's
 - **Sugar, world (monthly avg)**: Context only: Indian sugar prices and cane costs are government-set, so the world price is not the company's realisation.
 - **Production - Fertilizers (YoY, Oct 26)**: Fertiliser business within Agri-Rural (profile Thread F).
 
+* [public page now shows 1M -6.249999999999996%: premium file is older]*
+* [public page now shows 1M 7.792207792207792%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 *Monthly average; lags spot by up to a month.*
-*Spread between two prices: % moves on a spread are huge and flip sign; read the direction, not the size.*
+*Spread between two prices: % moves on a spread are huge and flip sign; read the direction, not the size. [public page now shows 1M -10.484652665589648%: premium file is older]*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -476,7 +484,7 @@ The 30-second snapshot:
 
 ### 🔴 The disclosure that appears nowhere in writing: ECU may be down ~16%
 
-> 📈 **Factor check 10-Dec-2026:** Caustic lye −43.6% over three months to 10-Dec (−15.8% in the month; 44% below its high) while flakes are +2.2% — the chlor-alkali price leg has weakened sharply into Q3. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 13-Dec-2026:** Caustic lye −43.6% over three months to 10-Dec (−15.8% in the month; 44% below its high) while flakes are +2.2% — the chlor-alkali price leg has weakened sharply into Q3. *(Numbers and sources: Input & factor check, at the top.)*
 
 Asked where caustic prices are heading, **Aditya Shriram (Deputy MD)**:
 > *"We normally don't make forward-looking statements, but… **current ECU is in the range of just below INR30,000.** So, we expect it to be in this range or higher. As for the **chlorine price, currently it is in the minus INR7,000 to minus INR8,000 range.**"*

@@ -11,11 +11,17 @@
 > **🔴 WHAT THIS REFRESH FOUND.** Since 28-Jul the company has: **reported a loss-making record quarter**; **had shareholders approve the ₹2,256cr Akkodis divestment (27-Jul)**; **replaced an Independent Director (11-Aug)**; and **agreed to buy 90% of a Bengaluru precision manufacturer for ₹234cr in cash (28-Aug)**. **Most importantly, it has now published four mutually inconsistent figures for how much cash the divestment actually delivers — ₹2,256cr, ₹1,685cr, ~₹910–920cr and ₹715cr — and no one has asked it to reconcile them.** ⤴ **It also corrects a market-cap error — located precisely, because my first draft of this profile blamed the wrong part of the file.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,886** · market cap ₹ 8,066 Cr. · P/E 132.6x · ROCE (TTM) -0.2 % · ROE (TTM) 8.0 % · 52-wk ₹ 2,360 / 1,063 · **vs ₹1,624 at baseline (+16.1%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 1,879** · market cap ₹ 8,040 Cr. · P/E 132.1x · ROCE (TTM) -0.2 % · ROE (TTM) 8.0 % · 52-wk ₹ 2,360 / 1,063 · **vs ₹1,624 at baseline (+15.7%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 31-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟡 Akkodis sale long-stop extended to 31-Mar-2027 · (earlier: 🆕 🔴 Promoter sold ~13.2% (to 44.82%); Phase 2 to Feb; continuing loss — M → ML · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ ESOPs; Canadian aerospace subsidiary incorporated; Q2 pending · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟡 XIDA to buy ITSJ (US AI-hardware supplier) for ≤US$7m; Swiss Ulosia acquisition completed; CFO handover 1-Jan; Akkodis Phase 1 completion still not filed · (earlier: German subsidiary add-solution GmbH put into voluntary solvent liquidation, completing the automotive exit; Phase 1 Akkodis cash now 5 weeks overdue · (earlier: Akkodis AXISCADES Aerospace Engineering incorporated 22-Sep — while the Phase 1 divestment cash is now 3 weeks overdue with no completion filing · (earlier in window: Cloud Wave acquisition COMPLETED 10-Sep (₹234cr, funded by up to ₹200cr of 12.5% NCDs); Phase 1 Akkodis close still not filed 18 days past target; promoter releases part of a pledge; stock +11.5%))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 31-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 🟡 Akkodis sale long-stop extended to 31-Mar-2027 · (earlier: 🆕 🔴 Promoter sold ~13.2% (to 44.82%); Phase 2 to Feb; continuing loss — M → ML · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ ESOPs; Canadian aerospace subsidiary incorporated; Q2 pending · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟡 XIDA to buy ITSJ (US AI-hardware supplier) for ≤US$7m; Swiss Ulosia acquisition completed; CFO handover 1-Jan; Akkodis Phase 1 completion still not filed · (earlier: German subsidiary add-solution GmbH put into voluntary solvent liquidation, completing the automotive exit; Phase 1 Akkodis cash now 5 weeks overdue · (earlier: Akkodis AXISCADES Aerospace Engineering incorporated 22-Sep — while the Phase 1 divestment cash is now 3 weeks overdue with no completion filing · (earlier in window: Cloud Wave acquisition COMPLETED 10-Sep (₹234cr, funded by up to ₹200cr of 12.5% NCDs); Phase 1 Akkodis close still not filed 18 days past target; promoter releases part of a pledge; stock +11.5%)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — Routine filings only**
+**Routine filings only:** ESOP allotment (10-Dec).
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟡 24-Nov → 10-Dec-2026 — Akkodis deal: long-stop date pushed to 31-Mar-2027**
 **27-Nov: AXISCADES, Akkodis Group AG and Akkodis India agreed to extend the long-stop date for the sale of the aerospace engineering-services business to 31-Mar-2027,** to allow the conditions precedent to be met (MFAs of 12-Jun-2026). **30-Nov: Ulosia Holding AG (WOS) incorporated "Akkodis AXISCADES Aerospace Engineering" in France**; a UK entity followed on 23-Nov.
@@ -101,10 +107,10 @@ Screener P/E 235x, ROCE 3.6%, ROE 4.1%; market cap ₹7,704cr; 52-week range ₹
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** No traded input or demand series is tracked; the driver is defence and XiDA execution, and the Akkodis sale (long-stop now 31-Mar-2027).
+**Read (13-Dec-2026, mine, not management's):** No traded input or demand series is tracked; the driver is defence and XiDA execution, and the Akkodis sale.
 
 **How cost moves reach profit:** No tracked price or macro series drives this business directly. After the engineering-services divestment the driver is defence orders.
 
@@ -112,7 +118,7 @@ Screener P/E 235x, ROCE 3.6%, ROE 4.1%; market cap ₹7,704cr; 52-week range ₹
 
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

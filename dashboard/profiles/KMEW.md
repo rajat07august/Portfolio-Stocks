@@ -12,11 +12,17 @@
 > **⤴ CORRECTED 19-Sep-2026 — this caveat no longer holds. KMEW held its first Q1 earnings call on 26-Aug-2026 (Systematix; transcript filed 2-Sep; read in full for this refresh).** *Original text, accurate at 18-Aug:* 🔴 A structural disclosure gap you must hold throughout: KMEW has never held a first-quarter earnings call. Verified across every concall Screener lists (Jun-2023 → Jun-2026) and all 143 NSE filings back to Nov-2024. The cadence is **Jun (Q4/FY), Nov (H1), Feb (Q3)**. **So the largest quarter in company history — Q1FY27, filed 14-Aug-2026 — will not be discussed with shareholders until roughly November.** Management did, however, pre-explain that quarter in detail on the Q4 call. **Six transcripts on disk** (Jun-2023, Nov-2023, Jun-2024, Feb-2026, Jun-2026, **Aug-2026 Q1FY27 — added 19-Sep-2026**); Nov-2024, Feb-2025, Jun-2025 and Nov-2025 produced decks but no transcript.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 723** · market cap ₹ 9,174 Cr. · P/E 72.1x · ROCE (TTM) 15.0 % · ROE (TTM) 17.4 % · 52-wk ₹ 773 / 282 · **vs ₹541 at baseline (+33.6%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 708** · market cap ₹ 8,980 Cr. · P/E 70.5x · ROCE (TTM) 15.0 % · ROE (TTM) 17.4 % · 52-wk ₹ 773 / 282 · **vs ₹541 at baseline (+30.9%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 18-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ NCLT first-motion order on the subsidiary merger · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 H1 revenue +89%; River Pearl 48 acquired (~₹250cr); order book ₹1,733cr · (earlier: 🆕 🟢 Largest-ever dredging order ₹303.17cr (NMPA, 3 yrs); promoter-group reclassification filed · (earlier: 🆕 ⚪ 16 nil-holding promoter-group members to be reclassified; Sep-qtr −1.26pp still unexplained · (earlier: 🟡 Split record date 6-Nov; promoter-group reclassification requests; Sep-qtr promoter −1.26pp unexplained · (earlier: AGM passed; green-tug order and ratings outlook unchanged · (earlier: 🟢 ₹279.33cr 15-year Mumbai Port green-tug charter, and CARE raises the long-term outlook to BBB+/Positive · (earlier in window: 🔴 The profile's 'no Q1 call, ever' caveat is now false: first Q1 call held 26-Aug; FY27 growth potential raised to 'northwards of 60%'; ₹500cr NCD approved 8-Sep; new ₹62cr shipbuilding order; stock +7%))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 18-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ NCLT first-motion order on the subsidiary merger · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 H1 revenue +89%; River Pearl 48 acquired (~₹250cr); order book ₹1,733cr · (earlier: 🆕 🟢 Largest-ever dredging order ₹303.17cr (NMPA, 3 yrs); promoter-group reclassification filed · (earlier: 🆕 ⚪ 16 nil-holding promoter-group members to be reclassified; Sep-qtr −1.26pp still unexplained · (earlier: 🟡 Split record date 6-Nov; promoter-group reclassification requests; Sep-qtr promoter −1.26pp unexplained · (earlier: AGM passed; green-tug order and ratings outlook unchanged · (earlier: 🟢 ₹279.33cr 15-year Mumbai Port green-tug charter, and CARE raises the long-term outlook to BBB+/Positive · (earlier in window: 🔴 The profile's 'no Q1 call, ever' caveat is now false: first Q1 call held 26-Aug; FY27 growth potential raised to 'northwards of 60%'; ₹500cr NCD approved 8-Sep; new ₹62cr shipbuilding order; stock +7%)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 24-Nov → 10-Dec-2026 — NCLT first-motion order on the dredging-subsidiary merger**
 **2-Dec: NCLT Mumbai allowed the first-motion application for the amalgamation of Indian Ports Dredging and Knowledge Infra Ports into KMEW** (scheme disclosed 30-Jan-2026), dispensing with shareholder and creditor meetings. Next: second motion and sanction.
@@ -106,23 +112,23 @@ Contract from the Inland Waterways Authority of India for design, construction a
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Brent front-month ~$88 (−4.3% in the month, −18.6% over three months, 26% below its 52-week high; the World Bank's November average was $95, down from ~$125 in October); dredging fuel cost is context, not a contract term.
+**Read (13-Dec-2026, mine, not management's):** Brent front-month −8.6% in the month and −19.0% over three months, 28% below its 52-week high; dredging fuel cost is context, not a contract term.
 
 **How cost moves reach profit:** Not disclosed; who bears fuel cost on dredging contracts is not stated in the profile.
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Brent crude (87.6 $/bbl) | Proxy / context | -4.3% | -18.6% | +40.8% | -26.0% | ⚪ context | Yahoo Finance · 10-Dec-2026 |
+| Brent crude (84.77 $/bbl) | Proxy / context | -8.6% | -19.0% | +38.3% | -28.4% | ⚪ context | Yahoo Finance · 11-Dec-2026 |
 
 **Why each factor is here:**
 
 - **Brent crude**: Diesel for dredgers and tugs (my inference).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

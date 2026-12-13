@@ -18,11 +18,17 @@
 > **Concall gate: 🟢 GREEN.** Eight transcripts on disk (Oct-2024 → Jul-2026) plus four decks — above the six-concall standard. Every management quote below is verbatim from those transcripts. Where a figure is mine rather than management's, it is labelled.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 337** · market cap ₹ 1,633 Cr. · P/E 17.4x · ROCE (TTM) 25.7 % · ROE (TTM) 18.7 % · 52-wk ₹ 560 / 237
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 332** · market cap ₹ 1,607 Cr. · P/E 17.1x · ROCE (TTM) 25.7 % · ROE (TTM) 18.7 % · 52-wk ₹ 560 / 237
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 18-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟡 Q2: revenue +29%, PAT +13%, margin 10.0% (11.0%); Reengus plant installed; BSE fine for late shareholding filing · (earlier: 🆕 ⚪ Q2 call 27-Oct · (earlier: ⚪ Routine filings only · (earlier: Self-reported 100-share contra trade by a non-promoter AVP — immaterial · (earlier: Head of HR & Corporate Communication resigned (SMP), effective 23-Sep · (earlier in window: FY26 annual report read: the ₹344.75cr related-party guarantee claim finds no support (related-party collateral fell from ₹5cr to nil; total contingent liabilities ₹207.5cr); senior QA manager resigns; stock −1.7%))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 18-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟡 Q2: revenue +29%, PAT +13%, margin 10.0% (11.0%); Reengus plant installed; BSE fine for late shareholding filing · (earlier: 🆕 ⚪ Q2 call 27-Oct · (earlier: ⚪ Routine filings only · (earlier: Self-reported 100-share contra trade by a non-promoter AVP — immaterial · (earlier: Head of HR & Corporate Communication resigned (SMP), effective 23-Sep · (earlier in window: FY26 annual report read: the ₹344.75cr related-party guarantee claim finds no support (related-party collateral fell from ₹5cr to nil; total contingent liabilities ₹207.5cr); senior QA manager resigns; stock −1.7%)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
 **Routine filings only:** reply to a BSE volume query — nothing withheld, "purely market driven" (9-Dec).
@@ -102,19 +108,19 @@ Screener P/E 24.3x, ROCE 26.2%, ROE 19.9%; market cap ₹2,216cr; promoter 68.18
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Copper −13.5% and aluminium −18.9% over three months: revenue deflation more than margin risk on pass-through contracts. power generation +21.6% YoY in October.
+**Read (13-Dec-2026, mine, not management's):** Copper −16.7% and aluminium −14.2% over three months: revenue deflation more than margin risk on pass-through contracts. power generation +21.6% YoY in October.
 
 **How cost moves reach profit:** Management: pass-through is 'total and real-time', so metal prices move revenue, not margin (profile §1).
 
-**Sensitivity:** raw materials were **80.0% of sales in FY26** (FY25: 81.0%, Screener). A 10% move across the whole raw-material bill is worth about **800 bps of margin before any pass-through**. The tracked inputs averaged **-16.2% over three months**, which would be roughly **1296 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **80.0% of sales in FY26** (FY25: 81.0%, Screener). A 10% move across the whole raw-material bill is worth about **800 bps of margin before any pass-through**. The tracked inputs averaged **-15.4% over three months**, which would be roughly **1232 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Aluminium (COMEX) (2,800.25 $/t) | Input cost | -11.8% | -18.9% | -0.2% | -33.2% | 🟢 tailwind | Yahoo Finance · 10-Dec-2026 |
-| Copper (COMEX) (5.591 $/lb) | Input cost | -10.1% | -13.5% | +6.0% | -17.8% | 🟢 tailwind | Yahoo Finance · 10-Dec-2026 |
+| Aluminium (COMEX) (2,901.0 $/t) | Input cost | -10.1% | -14.2% | +2.7% | -30.8% | 🟢 tailwind | Yahoo Finance · 11-Dec-2026 |
+| Copper (COMEX) (5.389 $/lb) | Input cost | -14.1% | -16.7% | -0.7% | -20.8% | 🟢 tailwind | Yahoo Finance · 11-Dec-2026 |
 | Production - Electricity (YoY, Oct 26) | Demand driver | — | +15.3% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
@@ -125,7 +131,7 @@ Screener P/E 24.3x, ROCE 26.2%, ROE 19.9%; market cap ₹2,216cr; promoter 68.18
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

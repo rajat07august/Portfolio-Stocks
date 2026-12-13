@@ -30,11 +30,17 @@
 ---
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,003** · market cap ₹ 4,621 Cr. · P/E — · ROCE (TTM) -2.4 % · ROE (TTM) -2.7 % · 52-wk ₹ 1,037 / 467 · **vs ₹923 at baseline (+8.7%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 970** · market cap ₹ 4,469 Cr. · P/E — · ROCE (TTM) -2.4 % · ROE (TTM) -2.7 % · 52-wk ₹ 1,037 / 467 · **vs ₹923 at baseline (+5.1%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 27-Oct-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🔴 ₹1,950cr NSEL settlement paid 23-Nov (~₹423/share); book value on the card is pre-payout · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟡 Q2 loss ₹28.7cr; SC upholds AT-1 order vs Yes Bank/RBI (write-off not yet reversed); audit qualified; receivables 3x)))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 27-Oct-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🔴 ₹1,950cr NSEL settlement paid 23-Nov (~₹423/share); book value on the card is pre-payout · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟡 Q2 loss ₹28.7cr; SC upholds AT-1 order vs Yes Bank/RBI (write-off not yet reversed); audit qualified; receivables 3x))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 24-Nov → 10-Dec-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 49 other companies — a verified negative (§0A rule 6).

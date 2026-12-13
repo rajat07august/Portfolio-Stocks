@@ -17,11 +17,17 @@
 > - **🟡 But the share price has doubled in seven weeks, from ₹196 to ₹341. *The market capitalisation has already passed the ₹20,000cr that v2's two-year BULL case projected.***
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 395** · market cap ₹ 23,611 Cr. · P/E 77.9x · ROCE (TTM) 12.0 % · ROE (TTM) 35.7 % · 52-wk ₹ 410 / 116 · **vs ₹341 at baseline (+15.8%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 417** · market cap ₹ 24,949 Cr. · P/E 82.3x · ROCE (TTM) 12.0 % · ROE (TTM) 35.7 % · 52-wk ₹ 420 / 116 · **vs ₹341 at baseline (+22.3%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 31-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟢 ₹2,314cr Adani conductor MoU (3 yrs, metal-linked); book ~₹7,564cr · (earlier: 🆕 🟢 ₹708cr HVDC conductor order (Adani), metal pass-through; subsidiary rated BBB+ · (earlier: 🆕 ⚪ Official Q2 transcript filed 7-Nov · (earlier: 🆕 🟢 Q2: revenue +135%, PAT 3.9x; data-centre cables ₹242cr (23%) from nil; order book ₹3,735cr; FY29 target ₹10,000cr · (earlier: 🆕 🟢 6th CCV line (132 kV, ₹25cr) disclosed, commissioning Dec-2027 as guided; EHV utilisation 60%; filing and press release disagree on the line count · (earlier: 🟡 New CFO (Kundip Thakker); predecessor becomes Deputy CFO · (earlier: New Chief Operating Officer appointed (3-Oct); AGM passed · (earlier: A further ₹116.49cr of cable orders — but from a private counterparty, Polite Powertech, not a utility · (earlier in window: ₹519cr of new orders in 15 days (MSEDCL ₹263cr, Adani Electricity Mumbai ₹179cr, 66 kV EHV ₹76cr); NCLT framework fully exited a year early (₹501cr cash prepaid); MPS penalty formalised; stock +7.6% to 112x))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 31-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 ₹2,314cr Adani conductor MoU (3 yrs, metal-linked); book ~₹7,564cr · (earlier: 🆕 🟢 ₹708cr HVDC conductor order (Adani), metal pass-through; subsidiary rated BBB+ · (earlier: 🆕 ⚪ Official Q2 transcript filed 7-Nov · (earlier: 🆕 🟢 Q2: revenue +135%, PAT 3.9x; data-centre cables ₹242cr (23%) from nil; order book ₹3,735cr; FY29 target ₹10,000cr · (earlier: 🆕 🟢 6th CCV line (132 kV, ₹25cr) disclosed, commissioning Dec-2027 as guided; EHV utilisation 60%; filing and press release disagree on the line count · (earlier: 🟡 New CFO (Kundip Thakker); predecessor becomes Deputy CFO · (earlier: New Chief Operating Officer appointed (3-Oct); AGM passed · (earlier: A further ₹116.49cr of cable orders — but from a private counterparty, Polite Powertech, not a utility · (earlier in window: ₹519cr of new orders in 15 days (MSEDCL ₹263cr, Adani Electricity Mumbai ₹179cr, 66 kV EHV ₹76cr); NCLT framework fully exited a year early (₹501cr cash prepaid); MPS penalty formalised; stock +7.6% to 112x)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟢 24-Nov → 10-Dec-2026 — ₹2,314cr conductor MoU with Adani Energy Solutions; outstanding orders ~₹7,564cr**
 **2-Dec: Memorandum of Understanding with Adani Energy Solutions for conductors and related equipment, basic value ~₹2,314.38cr (₹2,730.97cr with GST), executed over three years against purchase orders issued from time to time.** About 51,187 km (~68,541 MT) of AL-59 Zebra and Moose conductor for South Olpad HVDC, South Kalamb Part A, Pendurthi–Vizag, Vizag DC, Satara, Dholera, Pirpainti, Tiroda and Akola. **Prices float with aluminium and USD/INR; the value is at base indices.** Order book ~₹5,250cr before → **~₹7,564cr ex-GST**. It is over and above AESL orders under execution (including the ₹708cr HVDC order logged 25-Nov).
@@ -110,19 +116,19 @@ Screener P/E 112x, ROCE 26.5%; market cap ₹21,937cr; promoter 74.04%; 52-week 
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Metals fell further: copper −13.5% and aluminium −18.9% over three months. The Adani MoU and the HVDC order are priced on aluminium and USD/INR, so the fall flows through to revenue, not margin. power generation +21.6% YoY in October.
+**Read (13-Dec-2026, mine, not management's):** Metals fell further: copper −16.7% and aluminium −14.2% over three months (−14.1% and −10.1% in the month). On metal-linked pricing the fall flows through to revenue more than margin (my inference). power generation +21.6% YoY in October.
 
 **How cost moves reach profit:** Not stated in the profile.
 
-**Sensitivity:** raw materials were **79.0% of sales in FY26** (FY25: 83.0%, Screener). A 10% move across the whole raw-material bill is worth about **790 bps of margin before any pass-through**. The tracked inputs averaged **-16.2% over three months**, which would be roughly **1280 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **79.0% of sales in FY26** (FY25: 83.0%, Screener). A 10% move across the whole raw-material bill is worth about **790 bps of margin before any pass-through**. The tracked inputs averaged **-15.4% over three months**, which would be roughly **1217 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Aluminium (COMEX) (2,800.25 $/t) | Input cost | -11.8% | -18.9% | -0.2% | -33.2% | 🟢 tailwind | Yahoo Finance · 10-Dec-2026 |
-| Copper (COMEX) (5.591 $/lb) | Input cost | -10.1% | -13.5% | +6.0% | -17.8% | 🟢 tailwind | Yahoo Finance · 10-Dec-2026 |
+| Aluminium (COMEX) (2,901.0 $/t) | Input cost | -10.1% | -14.2% | +2.7% | -30.8% | 🟢 tailwind | Yahoo Finance · 11-Dec-2026 |
+| Copper (COMEX) (5.389 $/lb) | Input cost | -14.1% | -16.7% | -0.7% | -20.8% | 🟢 tailwind | Yahoo Finance · 11-Dec-2026 |
 | Production - Electricity (YoY, Oct 26) | Demand driver | — | +15.3% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
@@ -133,7 +139,7 @@ Screener P/E 112x, ROCE 26.5%; market cap ₹21,937cr; promoter 74.04%; 52-week 
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

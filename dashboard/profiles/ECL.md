@@ -12,11 +12,17 @@
 > **This is a cyclical at a trough, and the profile is written that way.** Earnings-based multiples are close to meaningless here; **book value is the informative anchor.** Management files a transcript every quarter and answers directly — which, across this refresh batch, is not the norm.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 62.02** · market cap ₹ 3,834 Cr. · P/E 41.1x · ROCE (TTM) 3.3 % · ROE (TTM) 1.6 % · 52-wk ₹ 95.90 / 60.15 · **vs ₹72 at baseline (-13.9%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 62.11** · market cap ₹ 3,840 Cr. · P/E 41.1x · ROCE (TTM) 3.3 % · ROE (TTM) 1.6 % · 52-wk ₹ 95.90 / 60.15 · **vs ₹72 at baseline (-13.7%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 17-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 🔴 H2 guided flat, 12% margin to FY28 — MH → M (on guidance) · (earlier: 🆕 ⚪ Analyst-meet schedule only · (earlier: 🆕 ⚪ Quiet — verified · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 Promoter group bought 3.09cr shares on market (28–29 Sep) → 54.53%; Belgrave sold 2.89cr the same day · (earlier: Routine PIT disclosure; the Oman acquisition still to consolidate · (earlier: Completed the 70% buy of Arabian Water Tech LLC (Oman) — for OMR 21,000, a nominal sum · (earlier in window: Omani water-technology subsidiary acquisition completed (70% of Arabian Water Tech LLC, OMR 21,000 paid); nothing else material; stock +2%))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 17-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 🔴 H2 guided flat, 12% margin to FY28 — MH → M (on guidance) · (earlier: 🆕 ⚪ Analyst-meet schedule only · (earlier: 🆕 ⚪ Quiet — verified · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 Promoter group bought 3.09cr shares on market (28–29 Sep) → 54.53%; Belgrave sold 2.89cr the same day · (earlier: Routine PIT disclosure; the Oman acquisition still to consolidate · (earlier: Completed the 70% buy of Arabian Water Tech LLC (Oman) — for OMR 21,000, a nominal sum · (earlier in window: Omani water-technology subsidiary acquisition completed (70% of Arabian Water Tech LLC, OMR 21,000 paid); nothing else material; stock +2%)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — Routine filings only**
+**Routine filings only:** revised Reg 52(4) ratios page for Q2 after a BSE observation (11-Dec) — the same reported figures, a compliance re-filing.
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 24-Nov → 10-Dec-2026 — Routine filings only**
 **Routine filings only:** unsolicited ESG rating (1-Dec).
@@ -89,10 +95,10 @@ Screener P/E 28.5x on trough earnings, ROCE 5.0%, ROE 3.0%; market cap ₹4,536c
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Inputs moved apart: iron ore −5.9% over three months (a tailwind) but met coke +6.2% in the month and at its high, and Australian coal +8.3% over three months — the coking-coal squeeze management said hits Q3 and Q4.
+**Read (13-Dec-2026, mine, not management's):** Inputs moved apart: iron ore −5.9% over three months (a tailwind) but met coke +6.2% in the month and at its high, and Australian coal +8.3% over three months — the coking-coal squeeze management said hits Q3 and Q4.
 
 **How cost moves reach profit:** DI pipe is a commodity-linked product; management describes price turning before volume (profile §4).
 
@@ -110,9 +116,10 @@ Screener P/E 28.5x on trough earnings, ROCE 5.0%, ROE 3.0%; market cap ₹4,536c
 - **Met Coke**: Coke making is in-house (profile Moat 2); the market price is the opportunity cost.
 - **Coal, Australian (monthly avg)**: Coking coal feeds the coke ovens (my inference; the grade differs from the tracked thermal series).
 
+* [public page now shows 1M 0.3456221198156682%: premium file is older]*
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

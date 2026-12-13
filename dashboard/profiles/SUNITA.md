@@ -7,11 +7,17 @@
 > **Note on sourcing:** Sunita Tools is a very small SME with limited concall history. Only ONE full concall transcript (H1FY25) is available. Financial data extrapolated from investor deck + BSE filings + Screener. Confidence in numbers is moderate; management-tone reading is based on very limited data points. **This profile carries more uncertainty than others in the watchlist.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 982** · market cap ₹ 616 Cr. · P/E 67.7x · ROCE (TTM) 9.8 % · ROE (TTM) 12.0 % · 52-wk ₹ 1,331 / 553 · **vs ₹741 at baseline (+32.5%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 909** · market cap ₹ 571 Cr. · P/E 62.7x · ROCE (TTM) 9.8 % · ROE (TTM) 12.0 % · 52-wk ₹ 1,331 / 553 · **vs ₹741 at baseline (+22.7%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 3-Jul-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟡 H1 call cancelled; fund-raise board meeting 11-Dec · (earlier: 🆕 🟡 Artillery-shell licence (81–155mm, 3 lakh/yr); ₹550cr order claim unfiled · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟢 50:50 Bulgarian defence JV signed; M1 shell-forging order (6,000 sets) — values undisclosed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: 🟡 Managing Director re-appointed after his term had been EXPIRED since 25-May; three Pandey-family remuneration approvals now go to shareholders · (earlier: Nothing filed; ₹576cr order book vs ~₹47cr revenue from undisclosed counterparties still stands · (earlier in window: ₹576cr order book (₹552cr defence) against ₹32cr of four-month sales, all from undisclosed counterparties; three defence MoUs; unnamed 90% acquisition; equity raise approved; stock +44%))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 3-Jul-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 🟡 ₹75cr rights issue (~13% of mcap); filled-shell plans; H1 call still not held · (earlier: 🆕 🟡 H1 call cancelled; fund-raise board meeting 11-Dec · (earlier: 🆕 🟡 Artillery-shell licence (81–155mm, 3 lakh/yr); ₹550cr order claim unfiled · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟢 50:50 Bulgarian defence JV signed; M1 shell-forging order (6,000 sets) — values undisclosed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: 🟡 Managing Director re-appointed after his term had been EXPIRED since 25-May; three Pandey-family remuneration approvals now go to shareholders · (earlier: Nothing filed; ₹576cr order book vs ~₹47cr revenue from undisclosed counterparties still stands · (earlier in window: ₹576cr order book (₹552cr defence) against ₹32cr of four-month sales, all from undisclosed counterparties; three defence MoUs; unnamed 90% acquisition; equity raise approved; stock +44%)))))))))</span></summary>
 <div class="upd-body">
+
+**🟡 10-Dec-2026 → 13-Dec-2026 — ₹75cr rights issue approved; plans to sell filled 155mm shells; call still not rescheduled**
+**11-Dec board: a rights issue of up to ₹75cr** (price, ratio and record date to be decided) — **about 13% of the ~₹571cr market cap** *(my arithmetic)*. The same meeting recorded plans for **ERFB-BB shell bodies, targeted for Q1 2027**; readiness "with key partners" to take orders for **filled ready-to-fire shells**; a proposal to bring in **a retired Major General (Artillery)** to head that division; and authority for the MD to sign explosive-filling agreements. **A revised outcome the same day clarified that the M107 shells for the existing order book are "approved and in production"** and the ERFB-BB is for future orders. The H1 call cancelled on 2-Dec has not been re-scheduled in any filing.
+> **Why it matters:** **A rights issue is the friendliest dilution route — every holder can take part — and it answers last week's question (instrument).** But the filings still name no customer, and moving into filled ammunition needs explosives licences and partners not yet disclosed. Speculative stands.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟡 24-Nov → 10-Dec-2026 — Earnings call cancelled; board meets 11-Dec to consider raising money**
 **2-Dec: the H1FY27 earnings call set for 4-Dec was cancelled "due to unforeseen circumstances"**; a new date is to follow. **5-Dec: the Board meets on Friday 11-Dec-2026 to consider raising funds** by FPO, rights, ADR/GDR/FCCB, QIP, debt, preferential issue or other routes; the trading window is closed. 25-Nov: investor meet and an aerospace & defence conference.
@@ -104,10 +110,10 @@ Screener P/E 106x, ROCE 10.1%, ROE 10.8%; promoter 62.75% (Mar-2026; was 72.98% 
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Flat steel +2.6% over three months, near its high. The artillery-shell licence will change the input mix once production starts; not yet tracked.
+**Read (13-Dec-2026, mine, not management's):** Flat steel +2.6% over three months, 2% off its high. The artillery-shell licence will change the input mix once production starts; not yet tracked.
 
 **How cost moves reach profit:** Steel is billed through: when steel fell 45%, H1FY25 revenue fell even as volume rose 38–40% (profile §4).
 
@@ -121,8 +127,9 @@ Screener P/E 106x, ROCE 10.1%, ROE 10.8%; promoter 62.75% (Mar-2026; was 72.98% 
 
 - **Steel Flat**: Steel plate machining and mould bases, bought direct from mills (profile Moat 6).
 
+* [public page now shows 1M -1.4084507042253522%: premium file is older]*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

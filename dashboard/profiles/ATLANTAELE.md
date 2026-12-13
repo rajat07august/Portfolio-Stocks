@@ -11,11 +11,17 @@
 > **🔴 THE ONE THING TO CARRY.** Q1FY27 revenue grew **48%** and the CFO's prepared remarks called it *"primarily volume-driven,"* with *"no material changes in pricing or product mix."* **The company's own volume disclosure, given in Q&A twenty minutes later, shows volumes up 21.5% and realisation per MVA up 21.8% — i.e. 45% of the growth was price.** The CMD had explained that exact mechanism himself one quarter earlier. **The growth is real; the characterisation of it is not.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 1,385** · market cap ₹ 10,652 Cr. · P/E 47.4x · ROCE (TTM) 33.0 % · ROE (TTM) 22.3 % · 52-wk ₹ 2,153 / 708 · **vs ₹1,902 at baseline (-27.2%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 1,309** · market cap ₹ 10,063 Cr. · P/E 44.8x · ROCE (TTM) 33.0 % · ROE (TTM) 22.3 % · 52-wk ₹ 2,153 / 708 · **vs ₹1,902 at baseline (-31.2%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 3-Sep-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟢 ₹523cr APTRANSCO LoI (132 kV) — bears on the Q3 ₹600cr inflow test · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Official Q2 transcript filed 6-Nov · (earlier: 🆕 🟡 Q2: revenue +23%, PAT +28%, margin −200bps (cause undisclosed); ₹194cr tanks/radiators capex in a subsidiary · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: AGM passed; 400 kV revenue still zero · (earlier: AGM proceedings and voting results — all resolutions passed · (earlier in window: No company event beyond an investor-meet notice; stock −12.4% to ₹1,666, now 24% below its ₹2,200 52-week high))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 3-Sep-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 ₹523cr APTRANSCO LoI (132 kV) — bears on the Q3 ₹600cr inflow test · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Official Q2 transcript filed 6-Nov · (earlier: 🆕 🟡 Q2: revenue +23%, PAT +28%, margin −200bps (cause undisclosed); ₹194cr tanks/radiators capex in a subsidiary · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: AGM passed; 400 kV revenue still zero · (earlier: AGM proceedings and voting results — all resolutions passed · (earlier in window: No company event beyond an investor-meet notice; stock −12.4% to ₹1,666, now 24% below its ₹2,200 52-week high)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟢 24-Nov → 10-Dec-2026 — ₹523cr APTRANSCO letter of intent — one order larger than all of Q2's inflow**
 **25-Nov (after the 25-Nov sweep): Letter of Intent from APTRANSCO for 95 units of 50 MVA, 132/33 kV power transformers, ₹523.21cr net of GST.** Two lots (50 + 45 units): the first four of each within eight months of the LoI, then four a month. Domestic; not a related party. Investor-meet intimations the same day.
@@ -84,10 +90,10 @@ Only a 15-Sep investor-meet notice. Price ₹1,902 → ₹1,666; Screener P/E 58
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Copper −13.5% over three months (−10.1% in the month); CRGO is not tracked, so the basket line stays off. Revenue per MVA tracks copper, as management says. power generation +21.6% YoY in October.
+**Read (13-Dec-2026, mine, not management's):** Copper −16.7% over three months (−14.1% in the month); CRGO is not tracked, so the basket line stays off. Revenue per MVA tracks copper, as management says. power generation +21.6% YoY in October.
 
 **How cost moves reach profit:** CMD: 'Revenue per MVA is directly related to the commodity pricing… steel, copper, oil' (profile §4). Orders are priced at bid, so the lag matters.
 
@@ -95,9 +101,9 @@ Only a 15-Sep investor-meet notice. Price ₹1,902 → ₹1,666; Screener P/E 58
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Copper (COMEX) (5.591 $/lb) | Input cost | -10.1% | -13.5% | +6.0% | -17.8% | 🟢 tailwind | Yahoo Finance · 10-Dec-2026 |
+| Copper (COMEX) (5.389 $/lb) | Input cost | -14.1% | -16.7% | -0.7% | -20.8% | 🟢 tailwind | Yahoo Finance · 11-Dec-2026 |
 | Steel Flat | Proxy / context | -0.9% | +2.6% | +38.5% | -2.2% | ⚪ context | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
-| Brent crude (87.6 $/bbl) | Proxy / context | -4.3% | -18.6% | +40.8% | -26.0% | ⚪ context | Yahoo Finance · 10-Dec-2026 |
+| Brent crude (84.77 $/bbl) | Proxy / context | -8.6% | -19.0% | +38.3% | -28.4% | ⚪ context | Yahoo Finance · 11-Dec-2026 |
 | Production - Electricity (YoY, Oct 26) | Demand driver | — | +15.3% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
@@ -107,9 +113,10 @@ Only a 15-Sep investor-meet notice. Price ₹1,902 → ₹1,666; Screener P/E 58
 - **Brent crude**: Transformer oil is a crude derivative (profile §4 'oil').
 - **Production - Electricity (YoY, Oct 26)**: Transformer demand follows grid expansion (profile §2).
 
+* [public page now shows 1M -1.4084507042253522%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>

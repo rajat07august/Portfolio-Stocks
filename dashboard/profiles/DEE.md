@@ -27,11 +27,17 @@
 > **3. The recapitalisation is now visible in the register.** A Reg 29(2) filing on 11-Aug confirms **59,76,096 equity shares issued by preferential allotment**, with **Chairman & MD Krishan Lalit Bansal's holding falling by more than 2%**; listing and trading approvals came 23-Jul and 28-Jul. **Screener now carries a July-2026 shareholding column: promoter 70.18% → 65.13%, FII 2.17% → 4.67%, DII 10.79% → 14.16%.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 9-Dec-2026 close (StockScans):** CMP **₹ 548** · market cap ₹ 4,128 Cr. · P/E 45.1x · ROCE (TTM) 9.6 % · ROE (TTM) 7.0 % · 52-wk ₹ 760 / 183 · **vs ₹646 at baseline (-15.2%)**
+**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 555** · market cap ₹ 4,186 Cr. · P/E 45.7x · ROCE (TTM) 9.6 % · ROE (TTM) 7.0 % · 52-wk ₹ 760 / 183 · **vs ₹646 at baseline (-14.1%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 10-Dec-2026</span> <span class="upd-sum">🆕 🟢 ₹30cr + ₹74cr orders; book ₹2,674cr; FY27 inflow ₹1,512cr (76% of guide); Nov billing ₹97cr · (earlier: 🆕 🟡 Q2 ₹293cr (job work), margin 20.1%, interest down — MH → M on the revenue trigger · (earlier: 🆕 ⚪ ESOP allotment and grant · (earlier: 🆕 🟢 CARE upgraded to A (Stable) from A−; Q2 results pending · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 India piping order book ₹2,158cr at 30-Sep; ₹46cr new contracts; nuclear framework agreement (counterparty unnamed) · (earlier: 🔴 AGM DEFEATED the Whole-time Director's pay revision — institutions voted 50.29% against; separately, lenders can convert debt to equity on an event of default · (earlier: AGM held 23-Sep; analyst meet and an Anjar plant visit, no numbers disclosed · (earlier in window: August order update: inflow ₹94cr, executed ₹87cr, book ₹2,436cr (flat); FY27 inflow so far ~₹955–973cr vs ₹2,000cr guide; stock +3.6%))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 ₹30cr + ₹74cr orders; book ₹2,674cr; FY27 inflow ₹1,512cr (76% of guide); Nov billing ₹97cr · (earlier: 🆕 🟡 Q2 ₹293cr (job work), margin 20.1%, interest down — MH → M on the revenue trigger · (earlier: 🆕 ⚪ ESOP allotment and grant · (earlier: 🆕 🟢 CARE upgraded to A (Stable) from A−; Q2 results pending · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 India piping order book ₹2,158cr at 30-Sep; ₹46cr new contracts; nuclear framework agreement (counterparty unnamed) · (earlier: 🔴 AGM DEFEATED the Whole-time Director's pay revision — institutions voted 50.29% against; separately, lenders can convert debt to equity on an event of default · (earlier: AGM held 23-Sep; analyst meet and an Anjar plant visit, no numbers disclosed · (earlier in window: August order update: inflow ₹94cr, executed ₹87cr, book ₹2,436cr (flat); FY27 inflow so far ~₹955–973cr vs ₹2,000cr guide; stock +3.6%)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 10-Dec-2026 → 13-Dec-2026 (unattended weekly run 13-Dec IST); market data StockScans 11-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟢 24-Nov → 10-Dec-2026 — Two new orders (₹30cr export HRSG piping, ₹74cr wind towers); order book ₹2,674cr at November end**
 **30-Nov: two purchase orders from an international power EPC for large-bore HRSG piping on two overseas projects, USD 3.33m (~₹30cr), FOB deliveries July–August 2027.** **3-Dec: DEE Fabricom (WOS) won its second-largest order — 15 wind towers (140 m hub) for a 155 MWAC Madhya Pradesh project, ~₹74cr ex-GST, ex-works February–June 2027.** **8-Dec monthly update: November inflow ₹184.5cr, executed ₹97.1cr, closing book ₹2,673.82cr; FY27 inflow to date ₹1,511.55cr, executed (invoiced) ₹781.65cr.** Media: Equirus initiated 'Long' with a ₹630 target (2-Dec).
@@ -116,10 +122,10 @@ Screener P/E 61.4x, ROCE 10.7%, ROE 9.3%; market cap ₹5,032cr; promoter 65.13%
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 10-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (10-Dec-2026, mine, not management's):** Steel is context only (flat steel +2.6% over three months); about 45% of H1 work was on customer-supplied material. Refinery throughput +3.4% YoY in October.
+**Read (13-Dec-2026, mine, not management's):** Steel is context only (flat steel +2.6% over three months); part of the work is on customer-supplied material. Refinery throughput +3.4% YoY in October.
 
 **How cost moves reach profit:** Reframed in the profile: 'the live margin variable is job-work mix, not steel price'. The alloy pipe is often the customer's (profile Risk 8).
 
@@ -135,9 +141,10 @@ Screener P/E 61.4x, ROCE 10.7%, ROE 9.3%; market cap ₹5,032cr; promoter 65.13%
 - **Steel Flat**: Context only: the profile says steel is not the margin driver (Risk 8).
 - **Production - Petroleum Refinery (YoY, Oct 26)**: Process piping for refineries and petrochemicals (profile §1).
 
+* [public page now shows 1M -1.4084507042253522%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 10-Dec-2026 13:51 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
 
 </div>
 </details>
