@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Middle of the Supply Chain — Arisinfra Solutions Industry Primer</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{--navy:#1F4E79;--blue:#2E75B6;--ink:#16202b;--mut:#5a6a78;--bg:#fafbfc;--card:#ffffff;--line:#e3e8ee;--amber:#a2650a;--amberbg:#fff8e6;--red:#b3261e;--redbg:#fdeceb;--green:#1a6f4a;--greenbg:#ecf7f1;color-scheme:light}
+*{box-sizing:border-box}
+body{max-width:1040px;margin:0 auto;padding:22px 20px 80px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;line-height:1.62;color:var(--ink);background:var(--bg);font-size:15px}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:12px;font-size:13.5px}.nav a{color:var(--navy);font-weight:600;text-decoration:none}.nav a:hover{text-decoration:underline;color:var(--blue)}
+.topbar{background:linear-gradient(135deg,#1F4E79 0%,#2E75B6 100%);color:#fff;padding:20px 24px;border-radius:10px;margin-bottom:22px}.topbar h1{margin:0 0 6px;font-size:25px;line-height:1.25;color:#fff}.topbar .sub{font-size:14.5px;opacity:.92}.topbar .meta{font-size:12.5px;opacity:.8;margin-top:10px}
+h2{color:var(--navy);font-size:20px;margin:44px 0 6px;border-left:4px solid var(--navy);padding-left:12px}h2 .n{color:var(--blue);font-weight:700}h3{color:var(--blue);font-size:16px;margin:26px 0 8px}
+p{margin:11px 0}ul{margin:10px 0;padding-left:22px}li{margin:6px 0}.lede{font-size:15.5px;color:#2c3b49}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:18px 0}.box.warn{background:var(--amberbg);border-color:#f0dcae}.box.red{background:var(--redbg);border-color:#f3cfcb}.box.good{background:var(--greenbg);border-color:#c7e4d5}.box h4{margin:0 0 6px;font-size:14px;color:var(--navy);text-transform:uppercase;letter-spacing:.04em}
+figure.dg{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 16px 12px;margin:22px 0}figure.dg svg{width:100%;height:auto;display:block;color:#3d4b5c}figure.dg figcaption{font-size:13px;color:var(--mut);margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+svg text:not([fill]){fill:currentColor}.t-lg{font-size:15px;font-weight:700}.t-md{font-size:13.5px;font-weight:700}.t{font-size:12.5px}.t-sm{font-size:11px}
+.tw{overflow-x:auto;margin:16px 0}table{border-collapse:collapse;width:100%;min-width:620px;font-size:13.5px;background:var(--card)}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:#eef3f8;color:var(--navy);font-weight:700}td.r,th.r{text-align:right}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 20px;font-size:14px}.toc ol{margin:6px 0;padding-left:22px}.toc li{margin:4px 0}.toc a{color:var(--navy);text-decoration:none}
+.glos{display:grid;grid-template-columns:186px 1fr;gap:6px 14px;font-size:13.5px}.glos dt{font-weight:700;color:var(--navy)}.glos dd{margin:0}@media (max-width:640px){.glos{grid-template-columns:1fr}}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.03em;padding:2px 7px;border-radius:20px;vertical-align:middle}.tag.fact{background:#e8f0f8;color:var(--navy)}.tag.inf{background:var(--amberbg);color:var(--amber);border:1px solid #ecd9a8}
+blockquote{border-left:4px solid #2E75B6;background:#f4f8fc;margin:16px 0;padding:12px 18px;font-size:14px}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <a href="https://portfolio-stocks-chi.vercel.app/index.html">&larr; Dashboard</a>
+  <a href="https://portfolio-stocks-chi.vercel.app/profile.html?stock=ARIS">Full profile — ARIS &rarr;</a>
+</div>
+
+<div class="topbar">
+  <h1>The middle of the supply chain</h1>
+  <div class="sub">An industry primer for Arisinfra Solutions: where a construction-materials middleman sits between the quarry and the building site, why its real product is credit, how it reserves other people's plants without owning them, and why "54 days of working capital", "utilisation" and "deposits down" each need a second look</div>
+  <div class="meta">Built 20-Dec-2026 · Sourced from six official earnings-call transcripts (Jul-2025 → Nov-2026), StockScans' consolidated financials, and Reg 30 filings to 10-Dec-2026 · Companion to <strong>Company Profiles/ARIS.md</strong></div>
+</div>
+
+<p class="lede">This page explains the <strong>business</strong>, not the investment case: no valuation, conviction or target (those are in the profile). It answers one question in detail, <strong>where Aris sits in the chain that turns a hillside of rock into a finished building</strong>, and what that position does to its numbers.</p>
+
+<div class="box warn">
+<h4>How to read this</h4>
+<p style="margin:6px 0"><span class="tag fact">FACT</span> Unmarked statements come from Aris's calls and filings, with the source in the caption. Figures are consolidated.</p>
+<p style="margin:6px 0"><span class="tag inf">MY INFERENCE</span> Framing, derived ratios and industry background that the company has not stated are marked. Where I describe how the wider industry works, it is general background, not a company disclosure.</p>
+</div>
+
+<div class="toc"><strong>Contents</strong>
+<ol>
+<li><a href="#s1">The product, physically: what a building is made of</a></li>
+<li><a href="#s2">The value chain, and Aris's three positions in it</a></li>
+<li><a href="#s3">The real product is credit: the cash wedge</a></li>
+<li><a href="#s4">Reserving a plant without owning it</a></li>
+<li><a href="#s5">Developer-as-a-Service: moving up to the project</a></li>
+<li><a href="#s6">Where the margin comes from</a></li>
+<li><a href="#s7">🔴 How to read the numbers: three that mislead</a></li>
+<li><a href="#s8">The counterweight: who else stands in the middle</a></li>
+<li><a href="#s9">Mechanism → metric table</a></li>
+<li><a href="#s10">What is not disclosed</a></li>
+<li><a href="#s11">Glossary and sources</a></li>
+</ol></div>
+
+<h2 id="s1"><span class="n">1.</span> The product, physically: what a building is made of</h2>
+<p>Most of a building, by weight, is <strong>crushed stone</strong>. Concrete is roughly three-quarters aggregate (crushed rock and sand) bound by cement and water; roads are aggregate bound by bitumen. Steel, cement, tiles, pipes and wiring matter more by value per tonne but much less by weight <span class="tag inf">MY INFERENCE: general engineering background, not a company figure</span>.</p>
+<p>Aris moves all of these, but its growth engine is the three heaviest, most local categories: <strong>stone aggregates, ready-mix concrete (RMC) and asphalt</strong>. Management calls them its "contract manufacturing" products (Q2FY27 call). These are the products where the plant must be close to the site: concrete starts to set within hours, and moving rock far by road costs more than the rock itself <span class="tag inf">MY INFERENCE</span>.</p>
+
+<figure class="dg">
+<svg viewBox="0 0 960 250" role="img" aria-label="What Aris moves, heavy local products to light branded ones">
+  <text x="20" y="24" class="t-md">HEAVY, LOCAL, UNBRANDED  →  where Aris has reserved partner capacity</text>
+  <text x="600" y="24" class="t-md">LIGHTER, BRANDED, TRADED  →  B2B supply</text>
+  <g>
+    <rect x="20" y="40" width="170" height="150" rx="10" fill="#e9edf2" stroke="#8a96a3"/>
+    <path d="M45 170 L90 95 L115 120 L165 170 Z" fill="#b9c2cc" stroke="#5a6a78"/>
+    <text x="105" y="212" text-anchor="middle" class="t-md">Stone aggregates</text>
+    <text x="105" y="230" text-anchor="middle" class="t-sm">quarried, crushed, graded</text>
+  </g>
+  <g>
+    <rect x="205" y="40" width="170" height="150" rx="10" fill="#e9edf2" stroke="#8a96a3"/>
+    <ellipse cx="285" cy="110" rx="52" ry="30" fill="#d7c7a6" stroke="#5a6a78" transform="rotate(-12 285 110)"/>
+    <rect x="245" y="138" width="90" height="22" rx="4" fill="#c4ccd6" stroke="#5a6a78"/>
+    <circle cx="262" cy="166" r="9" fill="#3d4b5c"/><circle cx="318" cy="166" r="9" fill="#3d4b5c"/>
+    <text x="290" y="212" text-anchor="middle" class="t-md">Ready-mix concrete</text>
+    <text x="290" y="230" text-anchor="middle" class="t-sm">must reach site within hours</text>
+  </g>
+  <g>
+    <rect x="390" y="40" width="170" height="150" rx="10" fill="#e9edf2" stroke="#8a96a3"/>
+    <rect x="410" y="120" width="130" height="30" fill="#3d4b5c"/>
+    <path d="M415 135 h20 M450 135 h20 M485 135 h20 M520 135 h15" stroke="#f2d16b" stroke-width="3"/>
+    <text x="475" y="212" text-anchor="middle" class="t-md">Asphalt</text>
+    <text x="475" y="230" text-anchor="middle" class="t-sm">hot-mix, laid while hot (from late 2025)</text>
+  </g>
+  <g>
+    <rect x="600" y="40" width="340" height="150" rx="10" fill="#f4f8fc" stroke="#9cc3f0"/>
+    <text x="620" y="70" class="t">Steel (TMT bars)</text><text x="620" y="92" class="t">Cement (bagged)</text>
+    <text x="620" y="114" class="t">Tiles, laminates</text><text x="620" y="136" class="t">Plumbing, sanitaryware</text><text x="620" y="158" class="t">Electricals</text>
+    <text x="790" y="70" class="t-sm">bought from 2,300+ vendors</text><text x="790" y="92" class="t-sm">resold to 3,500+ customers</text>
+    <text x="790" y="114" class="t-sm">brand-agnostic</text>
+    <text x="770" y="212" text-anchor="middle" class="t-md">~35% of revenue (H1FY27)</text>
+  </g>
+  <text x="290" y="248" text-anchor="middle" class="t-sm" fill="#1a6f4a">contract manufacturing: ~55% of H1FY27 revenue (₹329cr)</text>
+</svg>
+<figcaption>Product categories from the Q2FY27 call (contract manufacturing = aggregates, RMC, asphalt; B2B = the rest). Revenue shares: H1FY27, CFO's opening remarks. Icons are schematic.</figcaption>
+</figure>
+
+<h2 id="s2"><span class="n">2.</span> The value chain, and Aris's three positions in it</h2>
+<p>A building's materials pass through four links: <strong>(1)</strong> the quarry, crusher or batching plant that makes them; <strong>(2)</strong> transport; <strong>(3)</strong> a dealer or trader who holds stock and gives credit; <strong>(4)</strong> the contractor or developer who builds. Aris enters this chain in three places, and each has different economics.</p>
+
+<figure class="dg">
+<svg viewBox="0 0 960 400" role="img" aria-label="Value chain from quarry to building with Aris positions">
+  <defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#5a6a78"/></marker></defs>
+  <g class="t-md">
+    <rect x="20" y="60" width="180" height="90" rx="10" fill="#eef3f8" stroke="#1F4E79"/><text x="110" y="92" text-anchor="middle">1. MAKE</text><text x="110" y="112" text-anchor="middle" class="t">quarry · crusher</text><text x="110" y="130" text-anchor="middle" class="t">batching / asphalt plant</text>
+    <rect x="260" y="60" width="160" height="90" rx="10" fill="#eef3f8" stroke="#1F4E79"/><text x="340" y="92" text-anchor="middle">2. MOVE</text><text x="340" y="112" text-anchor="middle" class="t">tippers, mixer trucks</text><text x="340" y="130" text-anchor="middle" class="t">800+ deliveries/day</text>
+    <rect x="480" y="60" width="180" height="90" rx="10" fill="#eef3f8" stroke="#1F4E79"/><text x="570" y="92" text-anchor="middle">3. TRADE + CREDIT</text><text x="570" y="112" text-anchor="middle" class="t">dealer holds risk</text><text x="570" y="130" text-anchor="middle" class="t">pays vendor, waits for client</text>
+    <rect x="720" y="60" width="220" height="90" rx="10" fill="#eef3f8" stroke="#1F4E79"/><text x="830" y="92" text-anchor="middle">4. BUILD</text><text x="830" y="112" text-anchor="middle" class="t">EPC contractor · developer</text><text x="830" y="130" text-anchor="middle" class="t">landowner (via DaaS)</text>
+  </g>
+  <path d="M200 105 H256" stroke="#5a6a78" stroke-width="2" marker-end="url(#ar)"/><path d="M420 105 H476" stroke="#5a6a78" stroke-width="2" marker-end="url(#ar)"/><path d="M660 105 H716" stroke="#5a6a78" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="20" y="190" width="400" height="70" rx="10" fill="#ecf7f1" stroke="#1a6f4a"/>
+  <text x="34" y="214" class="t-md" fill="#1a6f4a">ARIS POSITION A · Contract manufacturing (~55%)</text>
+  <text x="34" y="234" class="t">Reserves partner output with refundable deposits</text>
+  <text x="34" y="251" class="t">11.7 Mt/yr · 23 plants · 11 partners · 4 markets</text>
+  <path d="M110 190 V154" stroke="#1a6f4a" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <rect x="480" y="190" width="180" height="70" rx="10" fill="#fff8e6" stroke="#a2650a"/>
+  <text x="494" y="214" class="t-md" fill="#a2650a">POSITION B · B2B (~35%)</text>
+  <text x="494" y="234" class="t">Pure trading + credit</text><text x="494" y="251" class="t">3,500+ customers</text>
+  <path d="M570 190 V154" stroke="#a2650a" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <rect x="700" y="190" width="240" height="70" rx="10" fill="#f4eefa" stroke="#7030A0"/>
+  <text x="714" y="214" class="t-md" fill="#7030A0">POSITION C · DaaS (~9–10%)</text>
+  <text x="714" y="234" class="t">Runs the whole project for a fee</text><text x="714" y="251" class="t">₹2,750cr+ GDV, 15 projects</text>
+  <path d="M830 190 V154" stroke="#7030A0" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <rect x="20" y="300" width="920" height="80" rx="10" fill="#fdeceb" stroke="#b3261e"/>
+  <text x="34" y="326" class="t-md" fill="#b3261e">What Aris does NOT own: the quarries, the plants, the trucks</text>
+  <text x="34" y="348" class="t">Fixed assets bought in FY26: ₹6.7cr. "The economics of manufacturing without owning plants, vehicles or carrying the operational burden" (Q3FY26 call).</text>
+  <text x="34" y="368" class="t">The trade-off: what it holds instead are receivables from builders and deposits with plant owners, i.e. credit exposure at both ends of link 3.</text>
+</svg>
+<figcaption>Positions and figures from the Q2FY27 call (capacity, plants, GDV, projects), Q4FY26 call (deliveries per day) and StockScans cash flow (fixed assets). Revenue shares are H1FY27. The layout is mine <span class="tag inf">MY INFERENCE</span>.</figcaption>
+</figure>
+
+<h2 id="s3"><span class="n">3.</span> The real product is credit: the cash wedge</h2>
+<p>Every link in this chain is paid at a different speed. Quarry owners and plant operators are small businesses that want cash quickly; contractors are paid late by their own clients and pay late in turn. Management named this as the one uncertainty that has to be planned for: <em>"The number one thing that can be uncertain and that needs to be planned for is the working capital and the cash flow"</em> (MD, Q2FY27). <strong>A middleman who can fill this gap reliably is selling time as much as stone.</strong></p>
+
+<figure class="dg">
+<svg viewBox="0 0 960 230" role="img" aria-label="Cash timeline: pay vendor, wait for customer">
+  <line x1="60" y1="120" x2="900" y2="120" stroke="#3d4b5c" stroke-width="2"/>
+  <g class="t-sm"><text x="60" y="140" text-anchor="middle">day 0</text><text x="300" y="140" text-anchor="middle">~71</text><text x="660" y="140" text-anchor="middle">~140</text></g>
+  <rect x="60" y="60" width="240" height="40" fill="#9cc3f0" stroke="#1F4E79"/><text x="180" y="85" text-anchor="middle" class="t-md">Aris pays its vendor (~71 days)</text>
+  <rect x="60" y="160" width="600" height="40" fill="#f4a7b3" stroke="#b3261e"/><text x="360" y="185" text-anchor="middle" class="t-md">The builder pays Aris (~140 days)</text>
+  <rect x="300" y="60" width="360" height="40" fill="#fff8e6" stroke="#a2650a" stroke-dasharray="5 4"/><text x="480" y="85" text-anchor="middle" class="t-md" fill="#a2650a">gap Aris must fund: ~69 days</text>
+  <text x="690" y="166" class="t">Funded by: equity (IPO), bank lines,</text><text x="690" y="184" class="t">supply-chain finance (vendor paid on</text><text x="690" y="202" class="t">day 1 by a platform; Aris gets ~90 days)</text>
+</svg>
+<figcaption>Receivable days: trade receivables ₹410cr ÷ FY26 revenue ₹1,067cr × 365 ≈ 140. Payable days: payables ₹173cr ÷ FY26 material cost ₹890cr × 365 ≈ 71 (StockScans, Mar-26; <span class="tag inf">MY ARITHMETIC</span>). The supply-chain finance arrangement is described on the Q1FY27 call. The company's own "net working capital" figure (54 days, Sep-26) is lower; see §7.</figcaption>
+</figure>
+
+<h2 id="s4"><span class="n">4.</span> Reserving a plant without owning it</h2>
+<p>A quarry or batching plant owner has fixed costs and uneven demand. Aris offers to take an agreed share of his output for several years and pays a <strong>refundable deposit</strong> up front. The owner gets a cash cushion and a steady buyer; Aris gets "reserved capacity" it can sell to its own customers, under five-year exclusive contracts that bar the owner from approaching Aris's customers directly (MD, Q2FY27). Deposits are meant to come back once the plant runs above ~80% utilisation and generates cash (Q3FY26 call).</p>
+<p><strong>In 2026 the instrument changed.</strong> Instead of handing over cash, Aris now places a <strong>fixed deposit with a bank</strong> and lets the partner borrow against it. The cash stays on Aris's balance sheet and earns interest, but it is pledged (MD, Q2FY27). On 27-Nov-2026 the company approved FD-backed surety of <strong>up to ₹84.25cr</strong> for "strategic business partners", names withheld for confidentiality.</p>
+
+<figure class="dg">
+<svg viewBox="0 0 960 300" role="img" aria-label="From cash deposits to pledged fixed deposits">
+  <text x="20" y="24" class="t-md">Two ways to reserve the same plant</text>
+  <rect x="20" y="40" width="430" height="230" rx="10" fill="#f4f8fc" stroke="#9cc3f0"/>
+  <text x="40" y="66" class="t-md" fill="#1F4E79">2024–25: CASH DEPOSIT</text>
+  <rect x="50" y="90" width="120" height="50" rx="6" fill="#ecf7f1" stroke="#1a6f4a"/><text x="110" y="120" text-anchor="middle" class="t-md">Aris</text>
+  <rect x="290" y="90" width="140" height="50" rx="6" fill="#e9edf2" stroke="#5a6a78"/><text x="360" y="120" text-anchor="middle" class="t-md">Plant owner</text>
+  <path d="M170 105 H286" stroke="#1a6f4a" stroke-width="3" marker-end="url(#ar)"/><text x="228" y="99" text-anchor="middle" class="t-sm">₹ deposit</text>
+  <path d="M290 130 H174" stroke="#5a6a78" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ar)"/><text x="230" y="148" text-anchor="middle" class="t-sm">reserved tonnes</text>
+  <text x="40" y="190" class="t">Aris's balance sheet: "deposits and advances"</text>
+  <text x="40" y="210" class="t">~₹200cr at Jun-26 → ~₹162cr at Sep-26</text>
+  <text x="40" y="236" class="t" fill="#b3261e">Risk: the plant owner's ability to repay</text>
+  <rect x="510" y="40" width="430" height="230" rx="10" fill="#fff8e6" stroke="#ecd9a8"/>
+  <text x="530" y="66" class="t-md" fill="#a2650a">2026: PLEDGED FIXED DEPOSIT</text>
+  <rect x="530" y="90" width="100" height="50" rx="6" fill="#ecf7f1" stroke="#1a6f4a"/><text x="580" y="120" text-anchor="middle" class="t-md">Aris</text>
+  <rect x="680" y="90" width="90" height="50" rx="6" fill="#eef3f8" stroke="#1F4E79"/><text x="725" y="120" text-anchor="middle" class="t-md">Bank</text>
+  <rect x="810" y="90" width="110" height="50" rx="6" fill="#e9edf2" stroke="#5a6a78"/><text x="865" y="120" text-anchor="middle" class="t-md">Partner</text>
+  <path d="M630 105 H676" stroke="#1a6f4a" stroke-width="3" marker-end="url(#ar)"/><text x="652" y="88" text-anchor="middle" class="t-sm">FD</text>
+  <path d="M770 105 H806" stroke="#1F4E79" stroke-width="3" marker-end="url(#ar)"/><text x="788" y="88" text-anchor="middle" class="t-sm">loan</text>
+  <text x="530" y="180" class="t">Aris's balance sheet: still cash, but pledged</text>
+  <text x="530" y="200" class="t">₹114cr of FDs held as security (Sep-26)</text>
+  <text x="530" y="220" class="t">+ up to ₹84.25cr surety approved 27-Nov-26</text>
+  <text x="530" y="246" class="t" fill="#b3261e">Risk: the same plant owner, now via a guarantee</text>
+</svg>
+<figcaption>Deposit balances and the ₹114cr of pledged FDs: MD, Q2FY27 call (which covered security for Aris's own borrowings, bank guarantees and "the corporate guarantee that we've given to a third party"). ₹84.25cr: Reg 30 filing, 27-Nov-2026. The observation that the credit risk is unchanged in substance is mine <span class="tag inf">MY INFERENCE</span>.</figcaption>
+</figure>
+
+<h2 id="s5"><span class="n">5.</span> Developer-as-a-Service: moving up to the project</h2>
+<p>A landowner or small developer with a plot often lacks one or more of three things the CEO calls "the three M's": <em>"money, material, and management"</em> (Q2FY27). Under DaaS, Aris arranges project finance (the loan sits on the developer's books), supplies materials from its own network, runs construction, and handles sales and collections. It earns <strong>10–14% of gross development value</strong> as a fixed time-based fee, a share of sales and construction milestones (Q2FY27). Management says it puts in no capital: <em>"we do not invest any capital on DaaS"</em>.</p>
+
+<figure class="dg">
+<svg viewBox="0 0 960 260" role="img" aria-label="DaaS fee across a project's life">
+  <text x="20" y="24" class="t-md">One DaaS project, start to finish (6–30 months)</text>
+  <g>
+    <rect x="20" y="50" width="170" height="70" rx="8" fill="#f4eefa" stroke="#7030A0"/><text x="105" y="80" text-anchor="middle" class="t-md">Approvals, RERA</text><text x="105" y="100" text-anchor="middle" class="t-sm">financial closure day one</text>
+    <rect x="210" y="50" width="170" height="70" rx="8" fill="#f4eefa" stroke="#7030A0"/><text x="295" y="80" text-anchor="middle" class="t-md">Construction</text><text x="295" y="100" text-anchor="middle" class="t-sm">materials from Aris</text>
+    <rect x="400" y="50" width="170" height="70" rx="8" fill="#f4eefa" stroke="#7030A0"/><text x="485" y="80" text-anchor="middle" class="t-md">Sales</text><text x="485" y="100" text-anchor="middle" class="t-sm">Aris runs the sales team</text>
+    <rect x="590" y="50" width="170" height="70" rx="8" fill="#f4eefa" stroke="#7030A0"/><text x="675" y="80" text-anchor="middle" class="t-md">Collections, handover</text><text x="675" y="100" text-anchor="middle" class="t-sm">exit</text>
+  </g>
+  <rect x="20" y="140" width="740" height="22" fill="#e8f0f8"/><text x="390" y="156" text-anchor="middle" class="t">fixed monthly fee: "a reflex of time"</text>
+  <rect x="210" y="168" width="360" height="22" fill="#d7e8f7"/><text x="390" y="184" text-anchor="middle" class="t">% of construction milestones</text>
+  <rect x="400" y="196" width="360" height="22" fill="#c4dcf3"/><text x="580" y="212" text-anchor="middle" class="t">% of sales achieved</text>
+  <text x="790" y="70" class="t-md">Mix of the book</text>
+  <text x="790" y="92" class="t">plotted: 45–50%</text><text x="790" y="110" class="t">apartments: ~30%</text><text x="790" y="128" class="t">commercial: ~20%</text>
+  <text x="790" y="160" class="t">towers 10–14 floors</text><text x="790" y="178" class="t">13–18 month turnaround</text>
+  <text x="20" y="246" class="t-sm">Bar widths are illustrative; the split of fee by component is not disclosed.</text>
+</svg>
+<figcaption>Fee structure, durations and portfolio mix: CEO and MD, Q2FY27 call; "financial closure on day one": Q1FY27 call. Widths illustrative <span class="tag inf">NOT TO SCALE</span>.</figcaption>
+</figure>
+
+<h2 id="s6"><span class="n">6.</span> Where the margin comes from</h2>
+<p>The further Aris moves from pure trading, the more it earns on each rupee of revenue. That is why the company keeps describing its strategy as "mix".</p>
+
+<figure class="dg">
+<svg viewBox="0 0 960 270" role="img" aria-label="Margin by segment">
+  <text x="20" y="24" class="t-md">EBITDA margin by segment (H1FY27, company figures where given)</text>
+  <line x1="200" y1="40" x2="200" y2="220" stroke="#3d4b5c"/>
+  <g class="t-sm"><text x="200" y="240" text-anchor="middle">0%</text><text x="380" y="240" text-anchor="middle">20%</text><text x="560" y="240" text-anchor="middle">40%</text><text x="740" y="240" text-anchor="middle">60%</text></g>
+  <text x="190" y="72" text-anchor="end" class="t-md">B2B supply</text><rect x="200" y="55" width="25" height="28" fill="#f7dc6f" stroke="#a2650a"/><text x="232" y="74" class="t">~2–3% (derived, see caption)</text>
+  <text x="190" y="128" text-anchor="end" class="t-md">Contract mfg</text><rect x="200" y="111" width="94.5" height="28" fill="#9cc3f0" stroke="#1F4E79"/><text x="302" y="130" class="t">~10.5% (CFO)</text>
+  <text x="190" y="184" text-anchor="end" class="t-md">DaaS</text><rect x="200" y="167" width="513" height="28" fill="#c9b3e6" stroke="#7030A0"/><text x="720" y="186" class="t">55–60% (~59% in Q1FY27)</text>
+  <text x="20" y="262" class="t-sm">One axis, from zero: 1% = 9 px.</text>
+</svg>
+<figcaption>Contract manufacturing ~10.5%: CFO, Q2FY27 call. DaaS: "59.2%" for the previous quarter (MD, Q2FY27); 55–60% per StockScans' guidance report. <strong>B2B is derived, not disclosed</strong>: management says contract manufacturing and DaaS earn ~92% of segment EBITDA on 64% of revenue, leaving ~8% of EBITDA on ~36% of revenue <span class="tag inf">MY ARITHMETIC</span>.</figcaption>
+</figure>
+
+<h2 id="s7"><span class="n">7.</span> 🔴 How to read the numbers: three that mislead</h2>
+
+<h3>(a) "Net working capital 54 days" sits beside ~140 days of receivables</h3>
+<p>Net working capital nets what customers owe against what Aris owes its vendors. Aris's improvement came mostly from <strong>paying vendors later</strong>, through supply-chain finance and higher payables (payables ₹70cr → ₹173cr in FY26), while receivables stayed high (₹327cr → ₹410cr). The CEO answered "150 days" when asked about debtors on the Q2FY27 call; the MD added "33 to 34%" of revenue (~120 days). <strong>The credit risk sits in receivables, so they are the figure to watch.</strong></p>
+
+<h3>(b) "Utilisation" means different things on different calls</h3>
+<figure class="dg">
+<svg viewBox="0 0 960 300" role="img" aria-label="Stated utilisation versus tonnage-implied utilisation">
+  <text x="20" y="24" class="t-md">Partner-plant utilisation: what was said vs what the delivered tonnes imply</text>
+  <line x1="80" y1="250" x2="900" y2="250" stroke="#3d4b5c"/><line x1="80" y1="50" x2="80" y2="250" stroke="#3d4b5c"/>
+  <g class="t-sm"><text x="72" y="254" text-anchor="end">0%</text><text x="72" y="154" text-anchor="end">50%</text><text x="72" y="54" text-anchor="end">100%</text></g>
+  <line x1="80" y1="150" x2="900" y2="150" stroke="#e3e8ee"/>
+  <g>
+    <rect x="120" y="164" width="60" height="86" fill="#9cc3f0"/><text x="150" y="158" text-anchor="middle" class="t-sm">~43</text><text x="180" y="272" text-anchor="middle" class="t">Q2 FY26</text>
+    <rect x="280" y="140" width="60" height="110" fill="#9cc3f0"/><text x="310" y="134" text-anchor="middle" class="t-sm">55+</text><text x="340" y="272" text-anchor="middle" class="t">Q3 FY26</text>
+    <rect x="440" y="150" width="60" height="100" fill="#9cc3f0"/><text x="470" y="144" text-anchor="middle" class="t-sm">50</text>
+    <rect x="505" y="150" width="60" height="100" fill="#f7dc6f" stroke="#a2650a"/><text x="535" y="144" text-anchor="middle" class="t-sm">50</text><text x="502" y="272" text-anchor="middle" class="t">Q4 FY26</text>
+    <rect x="600" y="115" width="60" height="135" fill="#9cc3f0"/><text x="630" y="109" text-anchor="middle" class="t-sm">65–70</text>
+    <rect x="665" y="174" width="60" height="76" fill="#f7dc6f" stroke="#a2650a"/><text x="695" y="168" text-anchor="middle" class="t-sm">~38</text><text x="662" y="272" text-anchor="middle" class="t">Q1 FY27</text>
+    <rect x="780" y="163" width="60" height="87" fill="#9cc3f0"/><text x="810" y="157" text-anchor="middle" class="t-sm">42–45</text><text x="810" y="272" text-anchor="middle" class="t">Q2 FY27*</text>
+  </g>
+  <rect x="560" y="36" width="14" height="14" fill="#9cc3f0"/><text x="580" y="48" class="t">stated on the call</text>
+  <rect x="690" y="36" width="14" height="14" fill="#f7dc6f" stroke="#a2650a"/><text x="710" y="48" class="t">implied by tonnes (my arithmetic)</text>
+  <text x="80" y="292" class="t-sm">* Q2FY27 is on 11.7 Mt of capacity; the earlier quarters are on ~9 Mt. Heights to scale on one axis from zero.</text>
+</svg>
+<figcaption>Stated figures: Q2FY26 "just over 40%" (Nov-25) and "45% plus" for the same quarter (Feb-26), plotted at ~43; Q3FY26 "55% plus"; Q4FY26 50%; Q1FY27 "65–70%"; Q2FY27 "42–45%". Implied: Q4FY26 delivered 11.29 lakh t ×4 ÷ 90 lakh t = 50%, which matches. Q1FY27 delivered "approximately 8.65 lakh metric tons of construction materials" ×4 ÷ 90 lakh t ≈ 38% <span class="tag inf">MY ARITHMETIC</span>. The Q1 tonnes may cover a different product set from the Q4 tonnes; the company has not reconciled the two.</figcaption>
+</figure>
+
+<h3>(c) "Deposits down ₹13cr" while capacity rose 28%</h3>
+<p>True as stated, and the reason is §4: the cash moved into pledged fixed deposits and a surety. The total of deposits, pledged FDs and guarantees is not reported in one place. <strong>The like-for-like question is "how much Aris money stands behind its partners", not "how big are the deposits".</strong></p>
+
+<h2 id="s8"><span class="n">8.</span> The counterweight: who else stands in the middle</h2>
+<ul>
+<li><strong>Other procurement platforms</strong> run the same model (buy from fragmented vendors, give the buyer credit), and some are larger and privately funded. None is listed in India <span class="tag inf">MY INFERENCE: industry background</span>. Aris's answer is execution data and relationships: <em>"the moat is execution"</em> (Q4FY26).</li>
+<li><strong>Backward integration by big contractors.</strong> Management argues EPCs struggle to do this because the problem is working capital, not access to quarries (Q4FY26). That argument holds only while Aris's own funding is cheaper than the contractor's.</li>
+<li><strong>Plant owners going direct.</strong> Barred by contract for five years (MD, Q2FY27); untested in a dispute.</li>
+<li><strong>The real-estate cycle</strong> reaches every position: materials volumes, DaaS fees, and the creditworthiness of the builders who owe Aris money.</li>
+</ul>
+
+<h2 id="s9"><span class="n">9.</span> Mechanism → metric table</h2>
+<div class="tw"><table>
+<tr><th>Mechanism</th><th>Where it shows up</th><th>Latest reading</th><th>Source</th></tr>
+<tr><td>Credit wedge</td><td>Trade receivables; receivable days</td><td>₹410cr (Mar-26), ~140 days</td><td>StockScans; my arithmetic</td></tr>
+<tr><td>Vendor finance</td><td>Trade payables; supply-chain finance</td><td>₹173cr (Mar-26), from ₹70cr</td><td>StockScans; Q1FY27 call</td></tr>
+<tr><td>Reserved capacity</td><td>Mt/yr reserved; deposits; pledged FDs</td><td>11.7 Mt; ~₹162cr; ₹114cr</td><td>Q2FY27 call</td></tr>
+<tr><td>Partner guarantees</td><td>Contingent liabilities; Reg 30 surety filings</td><td>up to ₹84.25cr (27-Nov); Thalia guarantees (10-Dec)</td><td>Filings</td></tr>
+<tr><td>Mix shift</td><td>CM + DaaS share of revenue; EBITDA margin</td><td>66% (Q2); 11.6%</td><td>Q2FY27 call</td></tr>
+<tr><td>DaaS pipeline</td><td>GDV under execution; projects</td><td>₹2,750cr+; 15</td><td>Q2FY27 call</td></tr>
+<tr><td>Customer concentration</td><td>Top-10 share</td><td>45–50%</td><td>Q1, Q2FY27 calls</td></tr>
+</table></div>
+
+<h2 id="s10"><span class="n">10.</span> What is not disclosed</h2>
+<ul>
+<li>Receivables ageing beyond the "₹40–42cr stuck at 180+ days" mentioned in May-2026, and recoveries against it.</li>
+<li>The names of the partners behind the ₹84.25cr surety, and the amount of the Thalia Steels guarantees.</li>
+<li>A single definition of "utilisation", or tonnes delivered by product each quarter.</li>
+<li>B2B segment margin (derived above, not reported).</li>
+<li>How DaaS fees split between the fixed, sales and construction components, and how much is billed but uncollected.</li>
+</ul>
+
+<h2 id="s11"><span class="n">11.</span> Glossary and sources</h2>
+<dl class="glos">
+<dt>Aggregates</dt><dd>Crushed stone and sand graded by size; the bulk of concrete and road base.</dd>
+<dt>RMC</dt><dd>Ready-mix concrete, batched at a plant and delivered in mixer trucks.</dd>
+<dt>Contract manufacturing</dt><dd>Aris's term for selling output from partner plants it has reserved with deposits.</dd>
+<dt>DaaS</dt><dd>Developer-as-a-Service: Aris runs a property project end to end for a fee.</dd>
+<dt>GDV</dt><dd>Gross development value: the expected total sale value of a project.</dd>
+<dt>Net working capital days</dt><dd>Receivables + inventory − payables, expressed in days of revenue.</dd>
+<dt>Supply-chain finance</dt><dd>A platform or bank pays the vendor early and collects from the buyer later, for a fee.</dd>
+<dt>Surety / corporate guarantee</dt><dd>A promise to pay a lender if the borrower does not; a contingent liability.</dd>
+</dl>
+<p class="src" style="color:#5a6a78;font-size:12.5px"><strong>Sources:</strong> Arisinfra earnings-call transcripts (official, filed with the exchanges): Q4FY25 (Jul-2025), Q2FY26 (Nov-2025), Q3FY26 (Feb-2026), Q4FY26 (May-2026), Q1FY27 (Aug-2026), Q2FY27 (4-Nov-2026). StockScans consolidated financial statements FY22–FY26. Reg 30 filings: surety (27-Nov-2026); Thalia Steels acquisition and guarantees (10-Dec-2026). Industry background marked as inference.</p>
+
+</body>
+</html>

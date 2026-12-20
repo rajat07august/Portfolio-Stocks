@@ -2,7 +2,7 @@
  "asof": {
   "fisher": "18-Dec-2026 (close)",
   "lynch": "18-Dec-2026 (close)",
-  "weinstein": "2026-12-19",
+  "weinstein": "2026-12-20",
   "indices": "2026-12-18"
  },
  "market": {
@@ -97,6 +97,35 @@
       "verdict": "BETWEEN STAGES"
      }
     ]
+   }
+  },
+  "alicon": {
+   "f": {
+    "v": "EXCLUDED",
+    "at": "Operations (D1)",
+    "rule": "D1.1 + D1.2 + D1.4",
+    "why": "Dimension 1 broken (3 FAILs): operating margin ~11% below aluminium-casting peers Endurance and Craftsman (D1.1); a loss in FY21 (D1.2); margin falling 12.5% → 9.7% with the improvement promised since FY22 never delivered (D1.4)…",
+    "upd": null
+   },
+   "l": {
+    "v": "EXCLUDED",
+    "cat": "Cyclical",
+    "at": "Debt structure",
+    "why": "Debt structure — 63% of borrowings are short-term (₹223cr of ₹354cr, Mar-26 balance-sheet split, the reading used for all debt-carrying names…",
+    "upd": null
+   },
+   "w": {
+    "stage": "S2",
+    "sub": "S2-late",
+    "v": "HOLD-ONLY",
+    "close": 1020.65,
+    "ma": 782.23,
+    "stop": 726.35,
+    "risk": 28.8,
+    "entry": null,
+    "asof": "2026-12-18",
+    "chart": true,
+    "ix": []
    }
   },
   "amic": {
@@ -307,6 +336,35 @@
       "verdict": "NO NEW BUYS"
      }
     ]
+   }
+  },
+  "aris": {
+   "f": {
+    "v": "EXCLUDED",
+    "at": "Business (D3)",
+    "rule": "D3.2 (+ D1.2)",
+    "why": "Gates pass (calls since listing disclose adverse items such as stuck receivables and ECL; promoter pledge 5.3% < 10%). Excluded on D3.2, entry barriers: the model…",
+    "upd": null
+   },
+   "l": {
+    "v": "HOLD-ONLY",
+    "cat": "Turnaround",
+    "at": null,
+    "why": "Turnaround that has already turned: losses FY22–FY24 (PAT −₹17cr in FY24) to ₹60cr in FY26 and ₹83cr TTM, after the Jun-2025 IPO repaid ₹203cr of debt…",
+    "upd": null
+   },
+   "w": {
+    "stage": "S2",
+    "sub": "S2-late",
+    "v": "HOLD-ONLY",
+    "close": 212.3,
+    "ma": 140.57,
+    "stop": 129.35,
+    "risk": 39.1,
+    "entry": null,
+    "asof": "2026-12-18",
+    "chart": true,
+    "ix": []
    }
   },
   "astec": {
@@ -1742,6 +1800,35 @@
     "ix": []
    }
   },
+  "kalyanifrg": {
+   "f": {
+    "v": "EXCLUDED",
+    "at": "Operations (D1)",
+    "rule": "D1.1 + D1.2 + D1.3 + D1.7",
+    "why": "Dimension 1 broken (4 FAILs): margin below forging peers (D1.1); losses in FY21 and FY23 (D1.2); three-year operating cash ₹39cr against ₹84cr of capex, with an equity raise now approved (D1.3)…",
+    "upd": null
+   },
+   "l": {
+    "v": "EXCLUDED",
+    "cat": "Turnaround",
+    "at": "Debt structure",
+    "why": "Debt structure — 67% of borrowings are short-term (₹71cr of ₹106cr, Mar-26), and debt/equity is 110% (U2 FAIL as well: two Stage 1 FAILs)…",
+    "upd": null
+   },
+   "w": {
+    "stage": "S2",
+    "sub": "S2-late",
+    "v": "HOLD-ONLY",
+    "close": 936.5,
+    "ma": 775.61,
+    "stop": 716.4,
+    "risk": 23.5,
+    "entry": null,
+    "asof": "2026-12-18",
+    "chart": true,
+    "ix": []
+   }
+  },
   "kmew": {
    "f": {
     "v": "EXCLUDED",
@@ -2360,6 +2447,57 @@
       "sub": "S2-early",
       "verdict": "HUNT HERE"
      },
+     {
+      "name": "NIFTY MICROCAP 250",
+      "kind": "broad",
+      "stage": "TRANS",
+      "sub": null,
+      "verdict": "BETWEEN STAGES"
+     },
+     {
+      "name": "NIFTY SMALLCAP 500",
+      "kind": "broad",
+      "stage": "S2",
+      "sub": "S2-early",
+      "verdict": "HUNT HERE"
+     },
+     {
+      "name": "NIFTY TOTAL MARKET",
+      "kind": "broad",
+      "stage": "S1",
+      "sub": null,
+      "verdict": "BASE · WATCH"
+     }
+    ]
+   }
+  },
+  "qpower": {
+   "f": {
+    "v": "EXCLUDED",
+    "at": "Price (D4)",
+    "rule": "Rung 5",
+    "why": "89x owners' earnings and ~12x book: price far above merit. Quality composite not HIGH on the evidence: D1.3 FAIL (growth funded by the IPO, a ₹570cr QIP and share swaps…",
+    "upd": null
+   },
+   "l": {
+    "v": "EXCLUDED",
+    "cat": "Fast grower",
+    "at": "Category test",
+    "why": "Growing ~62% (EPS ₹2.29 FY22 → ₹15.70 FY26) — far past the 25% ceiling, as with Atlanta Electricals; much of it bought (Mehru, Endoks, Sukrut, Winwin)…",
+    "upd": null
+   },
+   "w": {
+    "stage": "S2",
+    "sub": "S2-late",
+    "v": "HOLD-ONLY",
+    "close": 1743.9,
+    "ma": 1372.1,
+    "stop": 1293.5,
+    "risk": 25.8,
+    "entry": null,
+    "asof": "2026-12-18",
+    "chart": true,
+    "ix": [
      {
       "name": "NIFTY MICROCAP 250",
       "kind": "broad",
