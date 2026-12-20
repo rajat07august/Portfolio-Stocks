@@ -104,7 +104,7 @@ Screener P/E 15.6x, ROCE 24.5%, ROE 18.0%; 52-week range ₹471–907. FII holdi
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Inputs are steady to easing: PVC −1.9% over three months and 37% below its 52-week high (the one-month PVC figure on Tijori contradicts its own weekly and three-month numbers, so it is not used); DOP −8.7% in the month (−14.2% over three months). Polyurethane is the exception, +9.5% over three months and 3% off its high. the rupee is 1.1% stronger against the dollar in the month and 3.7% over three months, 2.3% weaker than a year ago, a headwind on export realisations. Cars +10.7% YoY in November.
+**Read (20-Dec-2026, mine, not management's):** Inputs are steady to easing: PVC −1.9% over three months and 37% below its 52-week high (the one-month PVC figure on Tijori contradicts its own weekly and three-month numbers, so it is not used; trade sources put Indian PVC about 5–8% lower over the month, ₹92–96/kg in mid-December against ₹100–107 in mid-November: BigMint, Nexizo, Hyderabad market); DOP −8.7% in the month (−14.2% over three months). Polyurethane is the exception, +9.5% over three months and 3% off its high. the rupee is 1.1% stronger against the dollar in the month and 3.7% over three months, 2.3% weaker than a year ago, a headwind on export realisations. Cars +10.7% YoY in November.
 
 **How cost moves reach profit:** Partial and lagged. Management described raw materials going 'up very sharply… then a fall… then again up' since March 2026, with shipping costs up 4x (profile Risk 4). No contractual pass-through is disclosed.
 
@@ -625,7 +625,7 @@ Values and probabilities unchanged; no filing in the window changed the inputs (
 
 **Risk 4 — 🟡 Raw material and freight volatility.** Petrochemical inputs *"went up very sharply… then a fall… then again up"*, and **shipping costs rose 4x** in Q1FY27 on the war situation. Management will not call the freight increase permanent, but nor can they call it temporary.
 
-> 📈 **Factor check 20-Dec-2026:** Steady to easing to 20-Dec (Tijori): PVC −1.9% over three months and DOP −14.2%; polyurethane +9.5% over three months is the exception. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Steady to easing to 20-Dec (Tijori): PVC −1.9% over three months (trade sources: about 5–8% lower over the month, ₹92–96/kg mid-December) and DOP −14.2%; polyurethane +9.5% over three months is the exception. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 5 — 🟡 Volume growth is ~2%.** The +24.5% revenue came almost entirely from price and mix. **The value/volume gap is deliberate and management says so — but a mix shift is finite, and at some point volume has to do the work.** *This is what the capacity additions are for; it is also why they matter.*
 

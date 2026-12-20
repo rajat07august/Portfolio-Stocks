@@ -94,7 +94,7 @@
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Metals fell further: copper −17.6% and aluminium −18.4% over three months (each about −3.6% in the month). Polymers cooled: LDPE, an XLPE proxy, −16.8% in the month after a strong run (+9.4% over three months); PVC −1.9% over three months. Raw materials were 75% of FY26 sales; power generation +21.6% YoY in October.
+**Read (20-Dec-2026, mine, not management's):** Metals fell further: copper −17.6% and aluminium −18.4% over three months (each about −3.6% in the month). Polymers cooled: LDPE, an XLPE proxy, −16.8% in the month after a strong run (+9.4% over three months); PVC −1.9% over three months and, per trade sources, about 5–8% lower over the month. Raw materials were 75% of FY26 sales; power generation +21.6% YoY in October.
 
 **How cost moves reach profit:** Partial. EPC contracts carry price-escalation clauses, key inputs are tied up when large orders are bid, and a hedging desk has run since Jan-2022 (CARE, Feb-2026). The share of the bill that is passed through is not disclosed.
 

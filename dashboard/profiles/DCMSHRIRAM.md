@@ -116,7 +116,7 @@ No company filing explains the fall. Reported P/E 11.3x on TTM; on the profile's
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Caustic bounced in the month — lye +12.5%, flakes +10.4% — but lye is still −24.8% over three months and 25% below its high, so the chlor-alkali price leg remains weaker than in Q2. PVC is −1.9% over three months and the PVC-over-EDC spread −0.6% (the one-month figures on Tijori for both contradict their own weekly and three-month numbers, so they are not used). Australian coal +8.3% over three months; world sugar −9.3% in November; fertiliser output −12.2% YoY in October.
+**Read (20-Dec-2026, mine, not management's):** Caustic bounced in the month — lye +12.5%, flakes +10.4% — but lye is still −24.8% over three months and 25% below its high, so the chlor-alkali price leg remains weaker than in Q2. PVC is −1.9% over three months and the PVC-over-EDC spread −0.6% (the one-month figures on Tijori for both contradict their own weekly and three-month numbers, so they are not used; trade sources put Indian PVC about 5–8% lower over the month, ₹92–96/kg in mid-December). Australian coal +8.3% over three months; world sugar −9.3% in November; fertiliser output −12.2% YoY in October.
 
 **How cost moves reach profit:** Mostly a price-taker on both sides: caustic is priced off chlor-alkali spreads, sugar off a government-set cane price, urea is regulated (profile §2).
 
