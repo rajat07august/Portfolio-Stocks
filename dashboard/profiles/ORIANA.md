@@ -3,11 +3,17 @@
 **Ticker:** ORIANA · NSE-SME: ORIANA · **Sector:** Power & Renewables (Solar EPC + Rooftop + Captive + Open Access + BESS + Green Ammonia) · **Conviction:** Medium-High (HELD 16-Jul-2026)
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 186** · market cap ₹ 1,895 Cr. · P/E 7.1x · ROCE (TTM) 29.9 % · ROE (TTM) 29.4 % · 52-wk ₹ 479 / 172 · **vs ₹294 at baseline (-36.7%)**
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 177** · market cap ₹ 1,794 Cr. · P/E 6.7x · ROCE (TTM) 29.9 % · ROE (TTM) 29.4 % · 52-wk ₹ 472 / 172 · **vs ₹294 at baseline (-39.8%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 16-Jul-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified on NSE) · (earlier: 🆕 🔴 Guarantees ₹1,640cr (mgmt) — ₹700cr watch trigger fired, flagged; H1 PAT mostly the Actis sale; main-board migration · (earlier: 🆕 🟡 Five CBG plants approved — ₹750cr more capex, no funding plan stated · (earlier: 🆕 ⚪ Four step-down SPVs incorporated · (earlier: 🆕 ⚪ CRISIL A−/Stable reaffirmed; new SPV Truere OPL New Energies · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚠️ Guarantee on the JV's ₹460cr facility raised from 74% to 100% (→ ~₹660cr of guarantees vs ~₹763cr net worth); RPT postal ballot · (earlier: 🟢🟢 THE FUNDING QUESTION IS BEING ANSWERED — the Actis divestment is executing: two first tranches received on subsidiaries with ~₹501cr of combined enterprise value, plus a promoter pledge release · (earlier: 🟢🟢 Two MSEDCL LOAs for 900 MW / 1800 MWh of BESS — ~₹3,870cr over 15 years, about 1.4x market cap; funding is now the whole question. Stock +13% to ₹308 · (earlier in window: ₹309cr of new EPC orders; ₹4,500cr green-hydrogen MoU; ~₹540cr of corporate guarantees approved (₹340cr on the ₹460cr SBI facility for the 234 MW floating-solar JV); 1:5 split effective; stock ₹272)))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 16-Jul-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified on NSE) · (earlier: 🆕 ⚪ No filings in the window (verified on NSE) · (earlier: 🆕 🔴 Guarantees ₹1,640cr (mgmt) — ₹700cr watch trigger fired, flagged; H1 PAT mostly the Actis sale; main-board migration · (earlier: 🆕 🟡 Five CBG plants approved — ₹750cr more capex, no funding plan stated · (earlier: 🆕 ⚪ Four step-down SPVs incorporated · (earlier: 🆕 ⚪ CRISIL A−/Stable reaffirmed; new SPV Truere OPL New Energies · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚠️ Guarantee on the JV's ₹460cr facility raised from 74% to 100% (→ ~₹660cr of guarantees vs ~₹763cr net worth); RPT postal ballot · (earlier: 🟢🟢 THE FUNDING QUESTION IS BEING ANSWERED — the Actis divestment is executing: two first tranches received on subsidiaries with ~₹501cr of combined enterprise value, plus a promoter pledge release · (earlier: 🟢🟢 Two MSEDCL LOAs for 900 MW / 1800 MWh of BESS — ~₹3,870cr over 15 years, about 1.4x market cap; funding is now the whole question. Stock +13% to ₹308 · (earlier in window: ₹309cr of new EPC orders; ₹4,500cr green-hydrogen MoU; ~₹540cr of corporate guarantees approved (₹340cr on the ₹460cr SBI facility for the 234 MW floating-solar JV); 1:5 split effective; stock ₹272))))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 13-Dec-2026 → 20-Dec-2026 — No filings in the window — verified on NSE**
+**No announcements on NSE's SME feed in the window** (`index=sme`, 13-Dec → 20-Dec; StockScans' SME filings lag, so NSE is the source for this name — CLAUDE.md §4B). SAST and PIT feeds: nothing new.
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: NSE announcements (SME — StockScans lags here, CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified on NSE**
 **No announcements on NSE's SME feed in the window** (`index=sme`, 10-Dec → 13-Dec; StockScans' SME filings lag, so NSE is the source for this name — CLAUDE.md §4B). SAST and PIT feeds: nothing new.
@@ -116,16 +122,16 @@ Memorandum recording the company's **intent** to invest ~₹4,500cr in an integr
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (13-Dec-2026, mine, not management's):** power generation +21.6% YoY in October. the rupee is 1.7% stronger against the dollar in the month and 3.4% over three months, 2.4% weaker than a year ago; imported modules, cells and batteries get cheaper.
+**Read (20-Dec-2026, mine, not management's):** power generation +21.6% YoY in October. the rupee is 1.1% stronger against the dollar in the month and 3.6% over three months, 2.3% weaker than a year ago; imported modules, cells and batteries get cheaper.
 
 **How cost moves reach profit:** Solar modules and battery cells are not tracked. EPC contracts are fixed-price (my inference).
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.42 ₹ per $) | Input cost | -1.7% | -3.4% | +2.4% | -4.6% | 🟢 tailwind | Yahoo Finance · 13-Dec-2026 |
+| USD/INR (92.31 ₹ per $) | Input cost | -1.1% | -3.6% | +2.3% | -4.7% | 🟢 tailwind | Yahoo Finance · 20-Dec-2026 |
 | Production - Electricity (YoY, Oct 26) | Demand driver | — | +15.3% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
@@ -135,7 +141,7 @@ Memorandum recording the company's **intent** to invest ~₹4,500cr in an integr
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
 
 </div>
 </details>

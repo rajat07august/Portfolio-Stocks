@@ -13,11 +13,17 @@
 > **Meanwhile the stock is up 17.5% since that refresh, to within 1.9% of its 52-week high.** ***Better quarter, worse price, weaker pipeline — and that combination is the downgrade.***
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 307** · market cap ₹ 17,260 Cr. · P/E 19.2x · ROCE (TTM) 33.9 % · ROE (TTM) 26.9 % · 52-wk ₹ 324 / 164 · **vs ₹262 at baseline (+17.2%)**
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 303** · market cap ₹ 17,052 Cr. · P/E 19.0x · ROCE (TTM) 33.9 % · ROE (TTM) 26.9 % · 52-wk ₹ 324 / 164 · **vs ₹262 at baseline (+15.6%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 31-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟢 Order book record ₹20,421cr (₹14,424cr in June); PAT ₹180cr standalone (+65% QoQ); Reg 17(1) fine again · (earlier: 🆕 ⚪ Q2 results + interim dividend 30-Oct · (earlier: ⚪ Routine filings only · (earlier: Nothing new; the Dangote execution schedule is still undisclosed · (earlier: 🟢🟢 US$450m+ Dangote contract for a 700,000 BPD greenfield refinery in KENYA — bigger than annual revenue; stock +15% to ₹306. Also ₹5.31 lakh fines from each exchange for board-composition non-compliance · (earlier in window: Ministry extends the CMD's additional charge as Director (Commercial) by three months from 30-Sep; new statutory auditors for FY27; stock +1.5%)))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 31-Aug-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟢 Order book record ₹20,421cr (₹14,424cr in June); PAT ₹180cr standalone (+65% QoQ); Reg 17(1) fine again · (earlier: 🆕 ⚪ Q2 results + interim dividend 30-Oct · (earlier: ⚪ Routine filings only · (earlier: Nothing new; the Dangote execution schedule is still undisclosed · (earlier: 🟢🟢 US$450m+ Dangote contract for a 700,000 BPD greenfield refinery in KENYA — bigger than annual revenue; stock +15% to ₹306. Also ₹5.31 lakh fines from each exchange for board-composition non-compliance · (earlier in window: Ministry extends the CMD's additional charge as Director (Commercial) by three months from 30-Sep; new statutory auditors for FY27; stock +1.5%))))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 13-Dec-2026 → 20-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 33 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 10-Dec-2026 → 13-Dec-2026 — Routine filings only**
 **Routine filings only:** extension of the C&MD's additional charge as Director (Commercial) for three months from 30-Dec (10-Dec; logged in the last sweep).
@@ -106,16 +112,16 @@ Screener P/E 19.1x, ROCE 30.4%, ROE 23.4%; market cap ₹14,970cr; promoter (Pre
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (13-Dec-2026, mine, not management's):** Brent front-month −8.6% in the month and −19.0% over three months, 28% below its 52-week high. Refinery throughput +3.4% YoY in October. EIL's order book, not oil prices, drives the P&L.
+**Read (20-Dec-2026, mine, not management's):** Brent front-month −2.1% in the month and −13.3% over three months, 24% below its 52-week high. Refinery throughput +3.4% YoY in October. EIL's order book, not oil prices, drives the P&L.
 
 **How cost moves reach profit:** Fee-based consultancy plus turnkey projects; commodity prices act on customers' capex, not its costs (my inference).
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Brent crude (84.77 $/bbl) | Proxy / context | -8.6% | -19.0% | +38.3% | -28.4% | ⚪ context | Yahoo Finance · 11-Dec-2026 |
+| Brent crude (90.02 $/bbl) | Proxy / context | -2.1% | -13.3% | +50.5% | -23.9% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
 | Production - Petroleum Refinery (YoY, Oct 26) | Proxy / context | — | +4.9% | +3.4% | — | ⚪ context | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
@@ -125,7 +131,7 @@ Screener P/E 19.1x, ROCE 30.4%, ROE 23.4%; market cap ₹14,970cr; promoter (Pre
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
 
 </div>
 </details>

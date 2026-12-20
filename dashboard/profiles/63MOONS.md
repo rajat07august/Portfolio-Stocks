@@ -30,11 +30,17 @@
 ---
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 970** · market cap ₹ 4,469 Cr. · P/E — · ROCE (TTM) -2.4 % · ROE (TTM) -2.7 % · 52-wk ₹ 1,037 / 467 · **vs ₹923 at baseline (+5.1%)**
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 913** · market cap ₹ 4,208 Cr. · P/E — · ROCE (TTM) -2.4 % · ROE (TTM) -2.7 % · 52-wk ₹ 1,037 / 467 · **vs ₹923 at baseline (-1.1%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 27-Oct-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🔴 ₹1,950cr NSEL settlement paid 23-Nov (~₹423/share); book value on the card is pre-payout · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟡 Q2 loss ₹28.7cr; SC upholds AT-1 order vs Yes Bank/RBI (write-off not yet reversed); audit qualified; receivables 3x))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 27-Oct-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 🟢 Pending dividends FY15–FY26 paid (~₹22/share) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🔴 ₹1,950cr NSEL settlement paid 23-Nov (~₹423/share); book value on the card is pre-payout · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟡 Q2 loss ₹28.7cr; SC upholds AT-1 order vs Yes Bank/RBI (write-off not yet reversed); audit qualified; receivables 3x)))))</span></summary>
 <div class="upd-body">
+
+**🟢 13-Dec-2026 → 20-Dec-2026 — All dividends held back since FY15 are paid out**
+**17-Dec: after the NSEL one-time settlement (23-Nov), the company paid every dividend pending since FY2014-15** — ₹22.2 a share in all *(my arithmetic)*, roughly ₹103cr *(my arithmetic, share count from market cap)*.
+> **Why it matters:** **A concrete sign that the OTS has unlocked the balance sheet.** Speculative stands; the qualified audit is the next thing to clear.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).

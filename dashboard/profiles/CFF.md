@@ -4,11 +4,17 @@
 **Thesis current as of: 18-Sep-2026 · Tracking since: 18-Sep-2026**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 1,346** · market cap ₹ 2,823 Cr. · P/E 72.0x · ROCE (TTM) 18.7 % · ROE (TTM) 14.7 % · 52-wk ₹ 1,445 / 445 · **vs ₹1,094 at baseline (+23.0%)**
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 1,322** · market cap ₹ 2,772 Cr. · P/E 70.7x · ROCE (TTM) 18.7 % · ROE (TTM) 14.7 % · 52-wk ₹ 1,445 / 488 · **vs ₹1,094 at baseline (+20.8%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 18-Sep-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🔴 Order book ₹493cr (down from ₹551cr); stock +44%, BSE price query · (earlier: 🆕 ⚪ Promoter inter-se gift (13.26%), total unchanged · (earlier: 🆕 🟢 51:49 ASW JV with TKMS ATLAS ELEKTRONIK; board 13-Nov · (earlier: 🆕 ⚪ Quiet — verified · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: Two trading-window closures only · (earlier: No filings since the profile was written))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 18-Sep-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🔴 Order book ₹493cr (down from ₹551cr); stock +44%, BSE price query · (earlier: 🆕 ⚪ Promoter inter-se gift (13.26%), total unchanged · (earlier: 🆕 🟢 51:49 ASW JV with TKMS ATLAS ELEKTRONIK; board 13-Nov · (earlier: 🆕 ⚪ Quiet — verified · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: Two trading-window closures only · (earlier: No filings since the profile was written)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 13-Dec-2026 → 20-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 33 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
@@ -90,10 +96,10 @@ Swept **BSE** (543920 — CFF is not NSE-listed): zero announcements.
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (13-Dec-2026, mine, not management's):** the rupee is 1.7% stronger against the dollar in the month and 3.4% over three months, 2.4% weaker than a year ago; context for a defence-marine supplier that imports euro-priced components.
+**Read (20-Dec-2026, mine, not management's):** the rupee is 1.1% stronger against the dollar in the month and 3.6% over three months, 2.3% weaker than a year ago; context for a defence-marine supplier that imports euro-priced components.
 
 **How cost moves reach profit:** 'The foreign currency exposure of the company is not hedged' (profile); the direction is not disclosed.
 
@@ -101,14 +107,14 @@ Swept **BSE** (543920 — CFF is not NSE-listed): zero announcements.
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.42 ₹ per $) | Proxy / context | -1.7% | -3.4% | +2.4% | -4.6% | ⚪ context | Yahoo Finance · 13-Dec-2026 |
+| USD/INR (92.31 ₹ per $) | Proxy / context | -1.1% | -3.6% | +2.3% | -4.7% | ⚪ context | Yahoo Finance · 20-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Unhedged foreign-currency exposure (profile).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
 
 </div>
 </details>

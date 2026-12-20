@@ -12,11 +12,17 @@
 > **✅ Concall gate: CLEARED and current.** The Q1FY27 call was held **29-Jul-2026** (InCred Equities-hosted; **Paras Savla, CMD** and **Rohan Shah, CFO**), transcript filed 3-Aug and in the repo — 26pp. **Reading it changed three conclusions** and is the source of the explicit FY27/FY28 PAT guidance below.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 614** · market cap ₹ 3,931 Cr. · P/E 18.2x · ROCE (TTM) 8.4 % · ROE (TTM) 10.9 % · 52-wk ₹ 825 / 330 · **vs ₹688 at baseline (-10.8%)**
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 622** · market cap ₹ 3,980 Cr. · P/E 18.5x · ROCE (TTM) 8.4 % · ROE (TTM) 10.9 % · 52-wk ₹ 825 / 330 · **vs ₹688 at baseline (-9.6%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2 call read: FY28 PAT ₹470–500cr guided; standalone +18.7% clears the trigger; Dolphin receivables now under ECL; Prabha loan still unaddressed · (earlier: 🆕 🟢 Q2: standalone ₹213cr (plateau broken), H1 PAT ₹170cr = 49% of the FY27 guide; Prabha repayment not addressed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: Only an analyst-meet schedule; Q2FY27 is the next real checkpoint · (earlier: Nothing new beyond a trading-window closure; Q2FY27 results season approaching. Stock ₹743 → ₹773 · (earlier in window: New ONGC gas-compression award (₹88.15cr, 3 years); new corporate deck adds 'defence-grade re-rating' framing and two government-scheme read-acrosses (not orders); stock +8%)))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 🟢 ₹208cr ONGC Cauvery award (3 years) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2 call read: FY28 PAT ₹470–500cr guided; standalone +18.7% clears the trigger; Dolphin receivables now under ECL; Prabha loan still unaddressed · (earlier: 🆕 🟢 Q2: standalone ₹213cr (plateau broken), H1 PAT ₹170cr = 49% of the FY27 guide; Prabha repayment not addressed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: Only an analyst-meet schedule; Q2FY27 is the next real checkpoint · (earlier: Nothing new beyond a trading-window closure; Q2FY27 results season approaching. Stock ₹743 → ₹773 · (earlier in window: New ONGC gas-compression award (₹88.15cr, 3 years); new corporate deck adds 'defence-grade re-rating' framing and two government-scheme read-acrosses (not orders); stock +8%))))))))))</span></summary>
 <div class="upd-body">
+
+**🟢 13-Dec-2026 → 20-Dec-2026 — ₹208cr three-year ONGC award at the Cauvery Asset**
+**15-Dec: Letter of Award from ONGC for gas compression, dehydration and dew-point depression across the Cauvery Asset (Karaikal) — three years, about ₹208cr.** Not related.
+> **Why it matters:** **Core-business, long-tenure work from the main customer** — about ₹69cr a year. Adds to the revolving order book.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
@@ -101,18 +107,18 @@ Screener P/E 11.5x, which is the profile's write-off-adjusted basis (on reported
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (13-Dec-2026, mine, not management's):** Brent front-month −8.6% in the month and −19.0% over three months, 28% below its 52-week high. Asian LNG (Japan) +9.1% over three months and at its high; India gas output −7.6% YoY in October. Deep's revenue is contract-driven (dayrates and O&M), so this is context more than a P&L line.
+**Read (20-Dec-2026, mine, not management's):** Brent front-month −2.1% in the month and −13.3% over three months, 24% below its 52-week high. Asian LNG (Japan) +9.1% over three months and at its high; Henry Hub gas +22.6% over three months; India gas output −7.6% YoY in October. Deep's revenue is contract-driven (dayrates and O&M), so this is context more than a P&L line.
 
 **How cost moves reach profit:** Service contracts with ONGC and others at fixed day-rates, so commodity prices act on demand and on the gas-sales contract, not on costs.
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Brent crude (84.77 $/bbl) | Demand driver | -8.6% | -19.0% | +38.3% | -28.4% | 🔴 headwind | Yahoo Finance · 11-Dec-2026 |
+| Brent crude (90.02 $/bbl) | Demand driver | -2.1% | -13.3% | +50.5% | -23.9% | 🔴 headwind | Yahoo Finance · 18-Dec-2026 |
 | Liquefied natural gas, Japan (monthly avg) (16.66 $/mmbtu) | Selling price | +2.8% | +9.1% | +49.4% | +0.0% | 🟢 tailwind | World Bank Pink Sheet · 2026M11 |
-| Natural gas (Henry Hub) (3.971 $/mmbtu) | Proxy / context | +23.5% | +40.3% | -6.1% | -46.8% | ⚪ context | Yahoo Finance · 11-Dec-2026 |
+| Natural gas (Henry Hub) (3.571 $/mmbtu) | Proxy / context | +5.9% | +22.6% | -8.6% | -52.1% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
 | Production - Natural Gas (YoY, Oct 26) | Demand driver | — | -5.7% | -7.6% | — | 🔴 headwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
@@ -125,7 +131,7 @@ Screener P/E 11.5x, which is the profile's write-off-adjusted basis (on reported
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -581,7 +587,7 @@ Values and probabilities unchanged; no filing in the window changed the inputs (
 
 **Risk 5 — 🟡 Free-market gas price exposure.** The PEC is priced at market (**US$8–15/MMBTU**). Deep carries **no exploration risk but full price risk**, and FY28's ₹150cr+ from this field assumes prices hold.
 
-> 📈 **Factor check 13-Dec-2026:** Brent front-month −19.0% over three months to 11-Dec (28% below its 52-week high). Asian LNG +9.1% over three months and at its high. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Brent front-month −13.3% over three months to 18-Dec (24% below its 52-week high). Asian LNG +9.1% over three months and at its high. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 6 — 🟡 ONGC concentration.** ONGC dominates the customer base and the order book. **Contract timing moves earnings**, and the two transformational tenders (Gamij, Geleki) are also ONGC.
 

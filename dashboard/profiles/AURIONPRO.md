@@ -9,11 +9,17 @@
 > **📌 What this update is.** The 28-Jul-2026 refresh downgraded the stock on the Q1FY27 *numbers* alone, and left one instruction in the file: *"Q1FY27 transcript — read as soon as it files. Highest-value pending input."* It filed on 3-Aug-2026. This profile is built on it. **The single most consequential thing on that call is not a number — it is that management has withdrawn guidance entirely** (§3.5, §5.5). The 28-Jul watch item asked whether the FY27 bands would be *revised down*; the answer is that they no longer exist.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 659** · market cap ₹ 3,642 Cr. · P/E 17.9x · ROCE (TTM) 12.9 % · ROE (TTM) 11.0 % · 52-wk ₹ 1,185 / 514 · **vs ₹696 at baseline (-5.3%)**
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 572** · market cap ₹ 3,162 Cr. · P/E 15.5x · ROCE (TTM) 12.9 % · ROE (TTM) 11.0 % · 52-wk ₹ 1,185 / 514 · **vs ₹696 at baseline (-17.8%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 ₹150cr Nagpur Metro AFC order · (earlier: 🆕 🟢 ~₹100cr follow-on hyperscaler data-centre order · (earlier: 🆕 ⚪ Nothing beyond the 5-Nov rewrite · (earlier: 🆕 🟡 Q2 call read: record ₹415cr is all hardware (equipment +₹103cr QoQ, software −₹46cr); H1 CFO −₹80cr, debt tripled; margin band back at 17–18%, first cash target 60–70% · (earlier: 🆕 🟡 Q2: revenue +16% to a record ₹415cr, EBITDA flat, PAT −11%; order book ₹2,050cr; 3 dormant WOS merging in · (earlier: 🆕 ⚪ Mastercard transit-payments partnership (no value); results 31-Oct · (earlier: 🟢 Matkahuolto (Finland) cEMV device win; Q2 call 2-Nov · (earlier: 🟢🟢 ₹150cr follow-on data-centre order from a global hyperscaler — the third in under a year, taking the relationship close to ₹300cr · (earlier: Nothing filed; the SEBI PIT show-cause notice remains open · (earlier in window: Integro Lending named category leader in five Chartis 2026 quadrants; FY26 annual report filed; no order or governance event; stock −1.4% at 18x))))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 22-Aug-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 🟢 US$7m iCashpro order (SE Asian bank, 5 years) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 ₹150cr Nagpur Metro AFC order · (earlier: 🆕 🟢 ~₹100cr follow-on hyperscaler data-centre order · (earlier: 🆕 ⚪ Nothing beyond the 5-Nov rewrite · (earlier: 🆕 🟡 Q2 call read: record ₹415cr is all hardware (equipment +₹103cr QoQ, software −₹46cr); H1 CFO −₹80cr, debt tripled; margin band back at 17–18%, first cash target 60–70% · (earlier: 🆕 🟡 Q2: revenue +16% to a record ₹415cr, EBITDA flat, PAT −11%; order book ₹2,050cr; 3 dormant WOS merging in · (earlier: 🆕 ⚪ Mastercard transit-payments partnership (no value); results 31-Oct · (earlier: 🟢 Matkahuolto (Finland) cEMV device win; Q2 call 2-Nov · (earlier: 🟢🟢 ₹150cr follow-on data-centre order from a global hyperscaler — the third in under a year, taking the relationship close to ₹300cr · (earlier: Nothing filed; the SEBI PIT show-cause notice remains open · (earlier in window: Integro Lending named category leader in five Chartis 2026 quadrants; FY26 annual report filed; no order or governance event; stock −1.4% at 18x)))))))))))</span></summary>
 <div class="upd-body">
+
+**🟢 13-Dec-2026 → 20-Dec-2026 — US$7m five-year order from a Southeast Asian bank**
+**14-Dec: about US$7m (ex-GST) from an unnamed leading regional Southeast Asian bank for the iCashpro transaction-banking platform** — licence, implementation and support over five years.
+> **Why it matters:** Banking-software order in the region the company is diversifying into; ~₹13cr a year. The Under Watch trigger is a margin/cash test.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
@@ -104,16 +110,16 @@ Screener P/E 18.1x, ROCE 16.3%, ROE 13.4%; market cap ₹3,789cr; promoter 26.86
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (13-Dec-2026, mine, not management's):** No traded input or demand series is tracked; the driver is banking-technology, transit-AFC and data-centre orders.
+**Read (20-Dec-2026, mine, not management's):** No traded input or demand series is tracked; the driver is banking-technology, transit-AFC and data-centre orders.
 
 **How cost moves reach profit:** No tracked price or macro series drives this business directly. Currency split is not disclosed in the profile.
 
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
 
 </div>
 </details>

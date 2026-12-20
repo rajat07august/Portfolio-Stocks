@@ -10,11 +10,17 @@
 > **📌 A structural event is in progress and shareholders vote on it tomorrow.** The **promoter holding company, ADI BPO Services Limited, is being amalgamated into MPS Limited** under Sections 230–232, with NCLT-convened meetings of equity shareholders and unsecured creditors on **22-August-2026**. **The swap ratio is calibrated to leave public shareholders untouched** — the arithmetic is checked in §5.5(b). **None of this was in the initiation.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 2,074** · market cap ₹ 3,548 Cr. · P/E 19.0x · ROCE (TTM) 36.0 % · ROE (TTM) 26.3 % · 52-wk ₹ 2,979 / 1,336 · **vs ₹2,898 at baseline (-28.4%)**
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 1,990** · market cap ₹ 3,405 Cr. · P/E 18.2x · ROCE (TTM) 36.0 % · ROE (TTM) 26.3 % · 52-wk ₹ 2,979 / 1,336 · **vs ₹2,898 at baseline (-31.3%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ New CTO (ex-Info Edge) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ ID re-appointment postal ballot · (earlier: 🆕 🟡 Q2: revenue +15%, EBITDA margin a record 34.3% — PAT −5% (gap not bridged in the deck) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine notice only · (earlier: ISO/IEC 42001 AI-management certification; amalgamation notice advertised · (earlier: NCLT Chennai passed the Second Motion order (16-Sep) in the ADI BPO amalgamation — shareholder and creditor approvals taken on record · (earlier in window: Promoter-holdco merger: shareholders and creditors approved the scheme (22-Aug), NCLT second-motion order taken on record (16-Sep); new company secretary; stock −8%)))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ New CTO (ex-Info Edge) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ ID re-appointment postal ballot · (earlier: 🆕 🟡 Q2: revenue +15%, EBITDA margin a record 34.3% — PAT −5% (gap not bridged in the deck) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine notice only · (earlier: ISO/IEC 42001 AI-management certification; amalgamation notice advertised · (earlier: NCLT Chennai passed the Second Motion order (16-Sep) in the ADI BPO amalgamation — shareholder and creditor approvals taken on record · (earlier in window: Promoter-holdco merger: shareholders and creditors approved the scheme (22-Aug), NCLT second-motion order taken on record (16-Sep); new company secretary; stock −8%))))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 13-Dec-2026 → 20-Dec-2026 — Routine filings only**
+**Routine filings only:** Singapore subsidiary MPS APAC incorporated, SGD 125,000 (15-Dec); independent director Divya Verma re-appointed, 99.99% for (14-Dec).
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified**
 **No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 21 other companies — a verified negative (§0A rule 6).
@@ -102,17 +108,17 @@ Screener P/E 24.9x (was 27.0x), ROCE 38.7%, ROE 29.7%; market cap ₹4,563cr; pr
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (13-Dec-2026, mine, not management's):** the rupee is 1.7% stronger against the dollar in the month and 3.4% over three months, 2.4% weaker than a year ago; sterling is 7.6% weaker over three months, a headwind on UK publishing revenue.
+**Read (20-Dec-2026, mine, not management's):** the rupee is 1.1% stronger against the dollar in the month and 3.6% over three months, 2.3% weaker than a year ago; sterling is 7.9% weaker over three months (−3.4% in the month), a headwind on UK publishing revenue.
 
 **How cost moves reach profit:** No commodity inputs.
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.42 ₹ per $) | FX (export revenue) | -1.7% | -3.4% | +2.4% | -4.6% | 🔴 headwind | Yahoo Finance · 13-Dec-2026 |
-| GBP/INR (119.4159 ₹ per £) | FX (export revenue) | -4.0% | -7.6% | -1.2% | -8.6% | 🔴 headwind | Yahoo Finance · 13-Dec-2026 |
+| USD/INR (92.31 ₹ per $) | FX (export revenue) | -1.1% | -3.6% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
+| GBP/INR (117.8891 ₹ per £) | FX (export revenue) | -3.4% | -7.9% | -2.4% | -9.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
 
 **Why each factor is here:**
 
@@ -120,7 +126,7 @@ Screener P/E 24.9x (was 27.0x), ROCE 38.7%, ROE 29.7%; market cap ₹4,563cr; pr
 - **GBP/INR**: Much of the rest is GBP (profile Risk 10).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
 
 </div>
 </details>

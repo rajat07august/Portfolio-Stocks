@@ -1,7 +1,7 @@
 {
  "asof": {
-  "fisher": "11-Dec-2026 (close)",
-  "lynch": "11-Dec-2026 (close)",
+  "fisher": "18-Dec-2026 (close)",
+  "lynch": "18-Dec-2026 (close)",
   "weinstein": "2026-12-19",
   "indices": "2026-12-18"
  },
@@ -106,8 +106,8 @@
     "rule": "G4",
     "why": "No concall record; FY26 arithmetic error survived a BSE-mandated re-filing.",
     "upd": {
-     "n": 1,
-     "last": "19-Sep"
+     "n": 2,
+     "last": "18-Dec-2026"
     }
    },
    "l": {
@@ -1114,8 +1114,8 @@
     "rule": "G4",
     "why": "Silent 31 months — 23 calls listed, 3 transcripts.",
     "upd": {
-     "n": 3,
-     "last": "9-Dec-2026"
+     "n": 4,
+     "last": "18-Dec-2026"
     }
    },
    "l": {
@@ -1688,8 +1688,8 @@
     "rule": "D1.3 + D1.7 + D1.4",
     "why": "WC +93%; 'margins are thin and have not expanded'.",
     "upd": {
-     "n": 3,
-     "last": "9-Dec-2026"
+     "n": 4,
+     "last": "18-Dec-2026"
     }
    },
    "l": {
@@ -1780,7 +1780,10 @@
     "at": "a veto gate",
     "rule": "G2",
     "why": "Property development — outside the circle by Fisher's own practice.",
-    "upd": null
+    "upd": {
+     "n": 1,
+     "last": "18-Dec-2026"
+    }
    },
    "l": {
     "v": "EXCLUDED",
@@ -2448,7 +2451,10 @@
     "at": "Price (D4)",
     "rule": "D1.7 + Rung 3",
     "why": "WC days 6→39; 65.3x on 14.1% ROCE.",
-    "upd": null
+    "upd": {
+     "n": 1,
+     "last": "18-Dec-2026"
+    }
    },
    "l": {
     "v": "EXCLUDED",
@@ -2753,8 +2759,8 @@
     "rule": "Rung 2 · Tier B",
     "why": "Backward integration with 1200 kV tower testing. Best delivery record in the screen — FY26 guidance raised twice, then beaten.",
     "upd": {
-     "n": 4,
-     "last": "4-Nov-2026"
+     "n": 5,
+     "last": "18-Dec-2026"
     }
    },
    "l": {
@@ -2867,7 +2873,10 @@
     "at": "a veto gate",
     "rule": "G4",
     "why": "No earnings call has ever been held (244 BSE + 196 NSE filings checked) — excluded on G4 exactly as HALDYN, AMIC, NITTA and MONARCH were…",
-    "upd": null
+    "upd": {
+     "n": 1,
+     "last": "18-Dec-2026"
+    }
    },
    "l": {
     "v": "EXCLUDED",

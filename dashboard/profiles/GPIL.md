@@ -8,11 +8,17 @@
 > **The operating thesis is current as of the Q1FY27 print (7-Aug) and the earnings call (10-Aug).** Two things have been added since: the **official transcript was filed 13-Aug and the machine transcription has now been verified against it** (§9 data-quality note 1 — one figure was wrong and is corrected below), and a **promoter-group transmission on 17-Aug** following a death in the family (§5.5(b)). Neither changes the thesis.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 213** · market cap ₹ 14,355 Cr. · P/E 18.0x · ROCE (TTM) 16.1 % · ROE (TTM) 12.2 % · 52-wk ₹ 320 / 189 · **vs ₹229 at baseline (-7.0%)**
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 209** · market cap ₹ 14,088 Cr. · P/E 17.6x · ROCE (TTM) 16.1 % · ROE (TTM) 12.2 % · 52-wk ₹ 320 / 189 · **vs ₹229 at baseline (-8.7%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ ₹27.6cr more for captive solar (total ₹53.6cr, 73 MWac) · (earlier: 🆕 🟢 Ari Dongri dumping approval — captive mining can normalise · (earlier: 🆕 🔴 Q2 margin 12%; mining guide cut to 2.5 MnT; permission arrived 19-Nov — MH → M · (earlier: 🆕 ⚪ Analyst-meet schedules only · (earlier: 🆕 🟡 ₹20cr Deccan Gold loan extended to Mar-27 instead of repaid; SMS capacity consent; Jammu Pigments tranche 3 · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 EC for the 20 GWh BESS plant; Godawari Energy Solutions incorporated; JPL stake sale tranche 2 (₹10cr) · (earlier: 🟡 Moving into battery storage: a new BESS/renewables EPC subsidiary and ₹50cr more into the BESS plant vehicle — diversification away from the iron-ore core · (earlier: AGM passed cleanly; Anand Rathi G200 Summit meetings disclosed no new information · (earlier in window: 2 MnT pellet plant back in operation on 29-Aug after ~46 days down; promoter transmission (17-Aug) formalised; stock +1.7%)))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ ₹27.6cr more for captive solar (total ₹53.6cr, 73 MWac) · (earlier: 🆕 🟢 Ari Dongri dumping approval — captive mining can normalise · (earlier: 🆕 🔴 Q2 margin 12%; mining guide cut to 2.5 MnT; permission arrived 19-Nov — MH → M · (earlier: 🆕 ⚪ Analyst-meet schedules only · (earlier: 🆕 🟡 ₹20cr Deccan Gold loan extended to Mar-27 instead of repaid; SMS capacity consent; Jammu Pigments tranche 3 · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 EC for the 20 GWh BESS plant; Godawari Energy Solutions incorporated; JPL stake sale tranche 2 (₹10cr) · (earlier: 🟡 Moving into battery storage: a new BESS/renewables EPC subsidiary and ₹50cr more into the BESS plant vehicle — diversification away from the iron-ore core · (earlier: AGM passed cleanly; Anand Rathi G200 Summit meetings disclosed no new information · (earlier in window: 2 MnT pellet plant back in operation on 29-Aug after ~46 days down; promoter transmission (17-Aug) formalised; stock +1.7%))))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 13-Dec-2026 → 20-Dec-2026 — Routine filings only**
+**Routine filings only:** ESOP allotment of 1,77,005 shares (19-Dec).
+> **Why it matters:** Routine; nothing on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 10-Dec-2026 → 13-Dec-2026 — ₹27.6cr more into a captive solar project (₹53.6cr in total for 73 MW)**
 **10-Dec board: a further ₹27.60cr in Solarcraft Power India 32 (a Blupine Energy subsidiary) to secure 40 MWac of captive solar power in Chhattisgarh**, on top of ₹26cr approved on 13-Nov for 33 MWac — **₹53.60cr in all**, mostly as compulsorily convertible debentures, by 31-Mar-2028. Not related.
@@ -98,10 +104,10 @@ Screener P/E 19.2x, ROCE 20.5%, ROE 15.3%; market cap ₹15,718cr; 52-week range
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (13-Dec-2026, mine, not management's):** Iron ore −5.9% over three months (flat in the month), which helps market-ore purchases; sponge iron +3.3% and at its high, billet +0.3%, long steel +6.1% over three months. Australian coal +8.3% over three months is the cost headwind.
+**Read (20-Dec-2026, mine, not management's):** Iron ore −5.9% over three months (flat in the month), which helps market-ore purchases; sponge iron +3.3% and at its high, billet +0.3%, long steel +6.1% over three months. Australian coal +8.3% over three months is the cost headwind.
 
 **How cost moves reach profit:** A price-taker on its products; iron ore comes from its own captive mine (profile §1).
 
@@ -125,12 +131,12 @@ Screener P/E 19.2x, ROCE 20.5%, ROE 15.3%; market cap ₹15,718cr; 52-week range
 - **Coal, Australian (monthly avg)**: Sponge iron is made with coal (my inference; the profile does not give the coal source).
 - **Liquefied natural gas, Japan (monthly avg)**: The 2 MnT pellet plant runs on gas and was shut 14-Jul to 29-Aug after GAIL curtailed supply (profile); Asian LNG is context, not its contract price.
 
-* [public page now shows 1M -7.894736842105263%: premium file is older]*
-* [public page now shows 1M 0.5807200929152149%: premium file is older]*
-* [public page now shows 1M 4.378283712784588%: premium file is older]*
+* [public page now shows 1M -7.5829383886255926%: premium file is older]*
+* [public page now shows 1M 1.1695906432748537%: premium file is older]*
+* [public page now shows 1M 3.1523642732049035%: premium file is older]*
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -729,7 +735,7 @@ Values unchanged.
 
 **Risk 7 — 🟡 Iron ore price collapse.** GPIL is long its own ore at ~₹2,900/t. A sustained fall in market ore prices compresses the integration advantage that is most of the moat.
 
-> 📈 **Factor check 13-Dec-2026:** Iron ore −5.9% over three months (World Bank, November); Australian coal +8.3%. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Iron ore −5.9% over three months (World Bank, November); Australian coal +8.3%. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 8 — 🟡 Coking coal inflation.** Management named **higher coal prices "amid the West Asia crisis"** as the second cause of the Q1FY27 cost gap.
 

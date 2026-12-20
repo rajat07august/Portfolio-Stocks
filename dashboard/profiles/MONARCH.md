@@ -5,11 +5,17 @@
 **⚠️ Monarch holds no earnings calls, files no investor presentations, and its FY26 Annual Report is still unfiled — every judgement below is inferred from statutory filings.**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 312** · market cap ₹ 2,474 Cr. · P/E 12.8x · ROCE (TTM) 22.6 % · ROE (TTM) 18.1 % · 52-wk ₹ 407 / 235 · **vs ₹379 at baseline (-17.7%)**
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 310** · market cap ₹ 2,456 Cr. · P/E 12.7x · ROCE (TTM) 22.6 % · ROE (TTM) 18.1 % · 52-wk ₹ 407 / 235 · **vs ₹379 at baseline (-18.2%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 12-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Split record date 11-Jan-2027 (÷5 from then) · (earlier: 🆕 ⚪ Split approved; record date pending (prices ÷5 when ex) · (earlier: 🆕 ⚪ Promoter entity bought ~0.06% · (earlier: 🆕 ⚪ Share-split postal ballot; AIF first close · (earlier: 🆕 🟢 Q2: revenue +48%, PAT +27%; 1:5 split approved (record date pending) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: AGM passed; no concalls, so filings are the only channel · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: No company event beyond the FY26 annual report; stock −3.4% to ₹366)))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 12-Aug-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Split record date 11-Jan-2027 (÷5 from then) · (earlier: 🆕 ⚪ Split approved; record date pending (prices ÷5 when ex) · (earlier: 🆕 ⚪ Promoter entity bought ~0.06% · (earlier: 🆕 ⚪ Share-split postal ballot; AIF first close · (earlier: 🆕 🟢 Q2: revenue +48%, PAT +27%; 1:5 split approved (record date pending) · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ Routine filings only · (earlier: AGM passed; no concalls, so filings are the only channel · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: No company event beyond the FY26 annual report; stock −3.4% to ₹366))))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 13-Dec-2026 → 20-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 33 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 10-Dec-2026 → 13-Dec-2026 — Split record date fixed: 11-Jan-2027**
 **11-Dec: record date Monday 11-Jan-2027 for the 1:5 split (₹10 → ₹2).**
@@ -87,16 +93,16 @@ Screener P/E 16.0x, ROCE 27.7%, ROE 20.5%; promoter 53.83% (stable); 52-week ran
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (13-Dec-2026, mine, not management's):** No traded input or demand series is tracked; the driver is market turnover.
+**Read (20-Dec-2026, mine, not management's):** No traded input or demand series is tracked; the driver is market turnover.
 
 **How cost moves reach profit:** No tracked price or macro series drives this business directly. The driver is capital-market activity (profile Risk 1).
 
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
 
 </div>
 </details>

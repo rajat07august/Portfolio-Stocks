@@ -12,11 +12,17 @@
 > **🎯 This name carries a live Under Watch trigger with four named conditions, set at the Q1FY27 review and testable at Q2FY27 (~Nov-2026). It is in §5.5(a).**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 410** · market cap ₹ 5,517 Cr. · P/E 13.2x · ROCE (TTM) 26.1 % · ROE (TTM) 17.1 % · 52-wk ₹ 624 / 401 · **vs ₹467 at baseline (-12.2%)**
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 407** · market cap ₹ 5,477 Cr. · P/E 13.1x · ROCE (TTM) 26.1 % · ROE (TTM) 17.1 % · 52-wk ₹ 624 / 398 · **vs ₹467 at baseline (-12.8%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 13-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 🟡 Ex-CHRO suit (₹25.5cr damages) and ₹60.7cr arbitration claim; company says nil impact · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Results ad only · (earlier: 🆕 🔴 MH → M: H1 intake ₹1,638cr vs the ₹3,500cr trigger; record Q2 revenue, net debt down to ₹143cr (0.2x); Burberry not addressed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 ₹1,747cr of orders (FY27 intake now ₹3,356cr); 🆕 49% of a 990 MW MSEDCL solar portfolio for ₹20cr — project cost ~₹3,900cr, structured for "financial control" · (earlier: 🟢 Tower capacity +12,000 MTPA (172,400 → 184,400) and ₹574cr of new orders — a second delivery item in two weeks · (earlier: 🟢 Conductor capacity +70%, 24,000 → 40,800 km/annum, Silvassa Phase 1 complete — delivering on the Jan/May-2025 intimations · (earlier in window: Quiet interval: no order or governance filing beyond the FY26 annual report and investor meets; stock −12% to ₹409, at its 52-week low)))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 13-Aug-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 🔴 MD & CEO Narang exits ('completion of tenure'); promoter Exec Chairman takes charge; no successor named · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 🟡 Ex-CHRO suit (₹25.5cr damages) and ₹60.7cr arbitration claim; company says nil impact · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Results ad only · (earlier: 🆕 🔴 MH → M: H1 intake ₹1,638cr vs the ₹3,500cr trigger; record Q2 revenue, net debt down to ₹143cr (0.2x); Burberry not addressed · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 ₹1,747cr of orders (FY27 intake now ₹3,356cr); 🆕 49% of a 990 MW MSEDCL solar portfolio for ₹20cr — project cost ~₹3,900cr, structured for "financial control" · (earlier: 🟢 Tower capacity +12,000 MTPA (172,400 → 184,400) and ₹574cr of new orders — a second delivery item in two weeks · (earlier: 🟢 Conductor capacity +70%, 24,000 → 40,800 km/annum, Silvassa Phase 1 complete — delivering on the Jan/May-2025 intimations · (earlier in window: Quiet interval: no order or governance filing beyond the FY26 annual report and investor meets; stock −12% to ₹409, at its 52-week low))))))))))</span></summary>
 <div class="upd-body">
+
+**🔴 13-Dec-2026 → 20-Dec-2026 — MD & CEO Randeep Narang leaves; the Executive Chairman takes charge**
+**14-Dec: Randeep Narang "will complete his tenure" as Managing Director & CEO at close of 14-Dec-2026; Executive Chairman Digambar Bagde (promoter) has taken over charge.** Two senior hires the same day: **R. N. Singh, President – Operations** (ex-NTPC, POWERGRID, DVC, DERC) and **Manish Jain, President – Commercial** (CA; ~25 years at Suzlon). Independent Director Ravita Punwani completed her second term. Narang (ex-KEC) led the company through the IPO and the FY26 beat; he was named, with Bagde, in the ex-CHRO's Bombay High Court suit disclosed on 27-Nov. **The filing gives no successor CEO and does not say whether the tenure was always due to end on this date.**
+> **Why it matters:** **The CEO who built the order book and the guidance credibility is gone, with no named successor, two weeks after a lawsuit that named him** — in a quarter where the profile's Q3 tests (nine-month intake ≥ ₹6,000cr, operating cash) are being run. No stated trigger covers a CEO exit; flagged for Rajat.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 10-Dec-2026 → 13-Dec-2026 — Routine filings only**
 **Routine filings only:** ESOP allotment (12-Dec).
@@ -97,20 +103,20 @@ Filings: FY26 annual report (2-Sep), final-dividend tax notice, Ms. Ranjana Mait
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (13-Dec-2026, mine, not management's):** Long steel −5.9% in the month (+6.1% over three months), zinc −3.6% and aluminium −14.2% over three months. With most contracts fixed-price, steel is the cost to watch, and it is now falling.
+**Read (20-Dec-2026, mine, not management's):** Long steel −5.9% in the month (+6.1% over three months), zinc −3.6% and aluminium −15.0% over three months. With most contracts fixed-price, steel is the cost to watch, and it is now falling.
 
 **How cost moves reach profit:** About 65% of contracts carry input risk on fixed prices (profile).
 
-**Sensitivity:** raw materials were **44.7% of sales in FY26** (FY25: 48.4%, Screener). A 10% move across the whole raw-material bill is worth about **447 bps of margin before any pass-through**. The tracked inputs averaged **-3.9% over three months**, which would be roughly **174 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **44.7% of sales in FY26** (FY25: 48.4%, Screener). A 10% move across the whole raw-material bill is worth about **447 bps of margin before any pass-through**. The tracked inputs averaged **-4.2% over three months**, which would be roughly **188 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
 | Steel Long | Input cost | -5.9% | +6.1% | +29.4% | -6.5% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
 | Zinc (monthly avg) (3,735.0 $/mt) | Input cost | -2.2% | -3.6% | +17.6% | -7.1% | 🟢 tailwind | World Bank Pink Sheet · 2026M11 |
-| Aluminium (COMEX) (2,901.0 $/t) | Input cost | -10.1% | -14.2% | +2.7% | -30.8% | 🟢 tailwind | Yahoo Finance · 11-Dec-2026 |
+| Aluminium (COMEX) (2,929.0 $/t) | Input cost | +0.3% | -15.0% | +3.7% | -30.2% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
 
 **Why each factor is here:**
 
@@ -118,10 +124,10 @@ Filings: FY26 annual report (2-Sep), final-dividend tax notice, Ms. Ranjana Mait
 - **Zinc (monthly avg)**: Galvanising (profile: 'steel, zinc and aluminium still swing the P&L').
 - **Aluminium (COMEX)**: Conductors (same).
 
-* [public page now shows 1M -7.894736842105263%: premium file is older]*
+* [public page now shows 1M -7.5829383886255926%: premium file is older]*
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -575,7 +581,7 @@ Values unchanged.
 
 **Risk 7 — 🟡 Commodity pass-through gap.** Only **~35% price-variation**; **65% fixed-price input risk** on steel, zinc and aluminium.
 
-> 📈 **Factor check 13-Dec-2026:** Long steel −5.9% in the month to 10-Dec (+6.1% over three months); zinc −3.6% and aluminium −14.2% over three months. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Long steel −5.9% in the month to 10-Dec (+6.1% over three months); zinc −3.6% and aluminium −15.0% over three months. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 8 — 🟡 International and country risk.** **Africa ~20% across 28 countries** — security (Mali kidnappings were raised by an analyst), currency and payment. **Mitigated by multilateral funding, not eliminated.**
 

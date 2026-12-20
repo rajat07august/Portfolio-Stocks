@@ -12,11 +12,17 @@
 > **Data note:** consolidated basis throughout. Standalone and consolidated are close for this company (unlike MPS), but consolidated is used everywhere.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 595** · market cap ₹ 12,447 Cr. · P/E 44.5x · ROCE (TTM) 18.0 % · ROE (TTM) 13.5 % · 52-wk ₹ 808 / 494 · **vs ₹786 at baseline (-24.3%)**
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 590** · market cap ₹ 12,347 Cr. · P/E 44.2x · ROCE (TTM) 18.0 % · ROE (TTM) 13.5 % · 52-wk ₹ 808 / 494 · **vs ₹786 at baseline (-24.9%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 🟢 Japan PMDA inspection of Unit-I completed · (earlier: 🆕 🟢 USFDA EIR — Valthera formulation plant cleared · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ 1:1 bonus allotted · (earlier: 🆕 🟡 Q2: revenue +25%, PAT +11%, margin 34% (37% ex new plant); 1:1 bonus ex 4-Nov (history adjusted) · (earlier: 🆕 ⚪ Q2 call 28-Oct · (earlier: ⚪ Routine filings only · (earlier: Postal ballot notice issued for the 1:1 bonus and the authorised-capital increase · (earlier: 🟢 1:1 bonus approved and authorised capital doubled; USFDA closed the Valthera formulation inspection with one minor non-GMP observation · (earlier in window: USFDA inspection of the Valthera formulation unit closes with one minor, non-GMP observation; Board to consider a bonus share issue on 23-Sep; stock −4.9%)))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Japan PMDA inspection of Unit-I completed · (earlier: 🆕 🟢 USFDA EIR — Valthera formulation plant cleared · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ 1:1 bonus allotted · (earlier: 🆕 🟡 Q2: revenue +25%, PAT +11%, margin 34% (37% ex new plant); 1:1 bonus ex 4-Nov (history adjusted) · (earlier: 🆕 ⚪ Q2 call 28-Oct · (earlier: ⚪ Routine filings only · (earlier: Postal ballot notice issued for the 1:1 bonus and the authorised-capital increase · (earlier: 🟢 1:1 bonus approved and authorised capital doubled; USFDA closed the Valthera formulation inspection with one minor non-GMP observation · (earlier in window: USFDA inspection of the Valthera formulation unit closes with one minor, non-GMP observation; Board to consider a bonus share issue on 23-Sep; stock −4.9%))))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 13-Dec-2026 → 20-Dec-2026 — No filings in the window — verified**
+**No filings in the window** on StockScans: two independent queries ("Limited" across all 62 main-board and BSE names, then the company's own name) both returned nothing for this name, while the same queries found filings for 33 other companies — a verified negative (§0A rule 6).
+> **Why it matters:** Nothing new on the business.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **🟢 10-Dec-2026 → 13-Dec-2026 — Japan's PMDA completes an inspection of the Dholka API plant**
 **11-Dec: Japan's PMDA inspected the Unit-I API plant at Dholka from 8 to 11 December; the company reports "successful completion".** No observations are stated either way.
@@ -103,10 +109,10 @@ Screener P/E 56.3x, ROCE 17.1%, ROE 12.5%; market cap ₹15,634cr; promoter 44.0
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (13-Dec-2026, mine, not management's):** the rupee is 1.7% stronger against the dollar in the month and 3.4% over three months, 2.4% weaker than a year ago; exports are about half of revenue.
+**Read (20-Dec-2026, mine, not management's):** the rupee is 1.1% stronger against the dollar in the month and 3.6% over three months, 2.3% weaker than a year ago; exports are about half of revenue.
 
 **How cost moves reach profit:** Fermentation inputs are not tracked.
 
@@ -114,14 +120,14 @@ Screener P/E 56.3x, ROCE 17.1%, ROE 12.5%; market cap ₹15,634cr; promoter 44.0
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.42 ₹ per $) | FX (export revenue) | -1.7% | -3.4% | +2.4% | -4.6% | 🔴 headwind | Yahoo Finance · 13-Dec-2026 |
+| USD/INR (92.31 ₹ per $) | FX (export revenue) | -1.1% | -3.6% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Exports ~47% of revenue (profile).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
 
 </div>
 </details>

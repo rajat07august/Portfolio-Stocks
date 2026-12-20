@@ -12,11 +12,17 @@
 > **⚠️ Screener ticker note.** The company is **`SSEGL` on Screener** (`screener.in/company/SSEGL/`); **`SATHLOKHAR` returns HTTP 404.** The initiation profile twice recorded *"Screener data limited for SME"* and wrote its Numbers and Valuation sections without a balance sheet, cash flow or peer set. **The data was always there.** *Same class of error as OBSC and DYNAMATIC.* **SSEGL reports standalone only** — there is no consolidated page.
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 336** · market cap ₹ 873 Cr. · P/E 7.8x · ROCE (TTM) 24.9 % · ROE (TTM) 26.9 % · 52-wk ₹ 480 / 283
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 333** · market cap ₹ 866 Cr. · P/E 7.7x · ROCE (TTM) 24.9 % · ROE (TTM) 26.9 % · 52-wk ₹ 480 / 283
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 13-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ No filings in the window (verified on NSE) · (earlier: 🆕 🟢 New PEB factory in commercial operation (27-Nov) · (earlier: 🆕 🟢 ₹158cr ReNew order; FY27 confirmed ₹1,372cr (₹502cr billed H1); SIPCOT land · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: revenue +100%, EBITDA margin 14.9%, PAT +111%; order book ₹1,139cr; PEB plant live · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: 🟢 ₹117.6cr of new orders AND the company discloses a ₹1,239cr confirmed FY27 order book with a ₹23,505cr bid pipeline · (earlier: Business update advertised in Business Standard; 1.7 lakh sq ft PEB factory inaugurated 30-Aug, PEB now ~35% of the order book · (earlier in window: PEB plant inaugurated on schedule; confirmed FY27 orders ₹1,139cr (from ₹1,102cr), ₹22,654cr bid pipeline, ~70% growth guidance reaffirmed; new Godrej order ₹44cr; stock +32%)))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 13-Aug-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Borrowing-limit and re-appointment resolutions passed · (earlier: 🆕 ⚪ No filings in the window (verified on NSE) · (earlier: 🆕 🟢 New PEB factory in commercial operation (27-Nov) · (earlier: 🆕 🟢 ₹158cr ReNew order; FY27 confirmed ₹1,372cr (₹502cr billed H1); SIPCOT land · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 🟢 Q2: revenue +100%, EBITDA margin 14.9%, PAT +111%; order book ₹1,139cr; PEB plant live · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: ⚪ No filings in the window (verified) · (earlier: 🟢 ₹117.6cr of new orders AND the company discloses a ₹1,239cr confirmed FY27 order book with a ₹23,505cr bid pipeline · (earlier: Business update advertised in Business Standard; 1.7 lakh sq ft PEB factory inaugurated 30-Aug, PEB now ~35% of the order book · (earlier in window: PEB plant inaugurated on schedule; confirmed FY27 orders ₹1,139cr (from ₹1,102cr), ₹22,654cr bid pipeline, ~70% growth guidance reaffirmed; new Godrej order ₹44cr; stock +32%))))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 13-Dec-2026 → 20-Dec-2026 — Shareholders pass higher borrowing powers and the founders' re-appointments**
+**14-Dec (NSE): five special resolutions passed (≥99.99% for)** — a higher borrowing limit (s.180(1)(c)), power to mortgage the undertaking (s.180(1)(a)) and the re-appointment of the CMD & CEO and two whole-time directors. **The new limit is not stated in the results filing.** Investor conference 18-Dec, no UPSI shared.
+> **Why it matters:** Routine enabling resolutions; the size of the borrowing headroom is worth reading in the notice.
+
+*Sweep: NSE announcements (SME — StockScans lags here, CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 10-Dec-2026 → 13-Dec-2026 — No filings in the window — verified on NSE**
 **No announcements on NSE's SME feed in the window** (`index=sme`, 10-Dec → 13-Dec; StockScans' SME filings lag, so NSE is the source for this name — CLAUDE.md §4B). SAST and PIT feeds: nothing new.
@@ -113,10 +119,10 @@ Market cap ₹1,073cr; ROCE 36.3%, ROE 30.3%; promoter 58.27% (after the Dec-202
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (13-Dec-2026, mine, not management's):** Flat steel +2.6% and long steel +6.1% over three months; long steel fell 5.9% in the month. Still a cost headwind for EPC on fixed-price work, but easing.
+**Read (20-Dec-2026, mine, not management's):** Flat steel +2.6% and long steel +6.1% over three months; long steel fell 5.9% in the month. Still a cost headwind for EPC on fixed-price work, but easing.
 
 **How cost moves reach profit:** Management said steel 'moderated from the elevated levels' and part of Q1FY27's +418 bps margin came from that (profile §4).
 
@@ -132,10 +138,10 @@ Market cap ₹1,073cr; ROCE 36.3%, ROE 30.3%; promoter 58.27% (after the Dec-202
 - **Steel Flat**: PEB and structural steel (profile §4).
 - **Steel Long**: Same (profile §4).
 
-* [public page now shows 1M -1.4084507042253522%: premium file is older]*
-* [public page now shows 1M -7.894736842105263%: premium file is older]*
+* [public page now shows 1M -1.7187500000000002%: premium file is older]*
+* [public page now shows 1M -7.5829383886255926%: premium file is older]*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -590,7 +596,7 @@ Values unchanged.
 
 **Risk 5 — 🟡 The margin gain is partly input-cost driven.** Q1FY27's +418bps came with steel *"moderated from the elevated levels."* **Escalation clauses cut both ways.** *My inference, not management's position.*
 
-> 📈 **Factor check 13-Dec-2026:** Flat steel +2.6% and long steel +6.1% over three months to 10-Dec; long steel −5.9% in the month — the headwind is easing. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Flat steel +2.6% and long steel +6.1% over three months to 10-Dec; long steel −5.9% in the month — the headwind is easing. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 6 — 🟡 PEB margin is not yet in the P&L.** **No owned capacity today**; production outsourced under job-work. Inauguration 30-Aug-2026, commercial production realistically **Nov–Dec 2026**, benefit *"1%-plus or 1.5%."* **Third-party PEB revenue should not be modelled at all.**
 

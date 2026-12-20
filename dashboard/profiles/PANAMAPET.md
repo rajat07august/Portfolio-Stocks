@@ -4,11 +4,17 @@
 **Thesis current as of: 19-Sep-2026 · Tracking since: 19-Sep-2026**
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 447** · market cap ₹ 2,705 Cr. · P/E 4.0x · ROCE (TTM) 40.5 % · ROE (TTM) 33.1 % · 52-wk ₹ 600 / 229 · **vs ₹470 at baseline (-4.9%)**
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 444** · market cap ₹ 2,684 Cr. · P/E 4.0x · ROCE (TTM) 40.5 % · ROE (TTM) 33.1 % · 52-wk ₹ 600 / 229 · **vs ₹470 at baseline (-5.5%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 19-Sep-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Buyback: 95,355 shares (~₹4.3cr) in two days · (earlier: 🆕 🟢 ₹105cr open-market buyback (≤₹570) — a stated use of the windfall cash · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟡 Q2: PAT ₹243cr (H1 ₹552cr vs ₹212cr in FY26), gross margin 31% → 27%; receivables +₹427cr in H1; no call · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 CARE A+ outlook Stable → Positive (12-Oct) · (earlier: Trading window closed; Q2FY27 is the windfall test · (earlier: Trading window closed ahead of Q2FY27 — the quarter that tests how much of the crude windfall held))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 19-Sep-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Buyback: 3,78,326 shares by 18-Dec · (earlier: 🆕 ⚪ Buyback: 95,355 shares (~₹4.3cr) in two days · (earlier: 🆕 🟢 ₹105cr open-market buyback (≤₹570) — a stated use of the windfall cash · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🆕 ⚪ Nothing new since 4-Nov (verified) · (earlier: 🆕 🟡 Q2: PAT ₹243cr (H1 ₹552cr vs ₹212cr in FY26), gross margin 31% → 27%; receivables +₹427cr in H1; no call · (earlier: 🆕 ⚪ No filings in the window (verified) · (earlier: 🟢 CARE A+ outlook Stable → Positive (12-Oct) · (earlier: Trading window closed; Q2FY27 is the windfall test · (earlier: Trading window closed ahead of Q2FY27 — the quarter that tests how much of the crude windfall held)))))))))</span></summary>
 <div class="upd-body">
+
+**⚪ 13-Dec-2026 → 20-Dec-2026 — Buyback: 3.78 lakh shares bought by 18-Dec**
+**Daily reports 14 → 18-Dec: cumulative 3,78,326 shares bought back** (18-Dec: 52,000 at ₹446.17) — ~21% of the 18.42 lakh-share maximum *(my arithmetic)*.
+> **Why it matters:** Execution of the 3-Dec decision.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 10-Dec-2026 → 13-Dec-2026 — Buyback under way: 95,355 shares bought in two days**
 **The open-market buyback started: 35,855 shares on 10-Dec (average ₹458.77) and 59,500 on 11-Dec (₹448.08) — 95,355 in all, about ₹4.3cr** *(my arithmetic)*, ~5% of the 18.42 lakh-share maximum.
@@ -95,10 +101,10 @@ The only filing since the profile was written is the SEBI PIT trading-window clo
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (13-Dec-2026, mine, not management's):** Brent front-month −8.6% in the month and −19.0% over three months, 28% below its 52-week high. The spread business gains on the way up and gives back on the way down; Q3 sits on a 19% three-month fall in crude, the inventory-loss direction. the rupee is 1.7% stronger against the dollar in the month and 3.4% over three months, 2.4% weaker than a year ago, which cheapens imported base oil.
+**Read (20-Dec-2026, mine, not management's):** Brent front-month −2.1% in the month and −13.3% over three months, 24% below its 52-week high. The spread business gains on the way up and gives back on the way down; Q3 sits on a 13% three-month fall in crude, the inventory-loss direction. the rupee is 1.1% stronger against the dollar in the month and 3.6% over three months, 2.3% weaker than a year ago, which cheapens imported base oil.
 
 **How cost moves reach profit:** A spread business on imported base oil held for about three months: rising crude first lifts margins (inventory gains), then compresses them on the way down (profile, explainer).
 
@@ -106,8 +112,8 @@ The only filing since the profile was written is the SEBI PIT trading-window clo
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Brent crude (84.77 $/bbl) | Proxy / context | -8.6% | -19.0% | +38.3% | -28.4% | ⚪ context | Yahoo Finance · 11-Dec-2026 |
-| USD/INR (92.42 ₹ per $) | Input cost | -1.7% | -3.4% | +2.4% | -4.6% | 🟢 tailwind | Yahoo Finance · 13-Dec-2026 |
+| Brent crude (90.02 $/bbl) | Proxy / context | -2.1% | -13.3% | +50.5% | -23.9% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
+| USD/INR (92.31 ₹ per $) | Input cost | -1.1% | -3.6% | +2.3% | -4.7% | 🟢 tailwind | Yahoo Finance · 20-Dec-2026 |
 
 **Why each factor is here:**
 
@@ -115,7 +121,7 @@ The only filing since the profile was written is the SEBI PIT trading-window clo
 - **USD/INR**: Most base oil is imported (profile §1).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -562,7 +568,7 @@ Values unchanged; the buyback reduces the share count by up to ~3% (not re-model
 
 **1. 🔴 The windfall reverses.** Three months of inventory is a double-edged sword. **A fast crude fall marks down stock just as the fixed-price half of the contract book lags.** The FY22 cycle faded over three years; a sharp Hormuz resolution could reverse this one within a quarter. The ~₹95cr of stock Panol built in Q1 is the immediate exposure.
 
-> 📈 **Factor check 13-Dec-2026:** Brent front-month −19.0% over three months to 11-Dec (−8.6% in the month): the inventory-loss direction for a spread business. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Brent front-month −13.3% over three months to 18-Dec (−2.1% in the month): the inventory-loss direction for a spread business. *(Numbers and sources: Input & factor check, at the top.)*
 
 > ⚠️ **BEGINNING? (4-Nov-2026):** gross margin 31.2% → 27.3% QoQ; Brent front-month ~$102 from ~$111.
 

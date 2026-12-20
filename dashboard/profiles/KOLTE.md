@@ -10,11 +10,17 @@
 > **📌 THE DEFINING FACT OF THIS PROFILE: Kolte-Patil has held no earnings call since August 2025 — four consecutive quarters.** It is not a gap in this repository; **the company formally notified the exchanges each time that it would not host one.** Every judgement below rests on filings and investor decks **without any management Q&A**, and no analyst has been able to ask about the ₹150cr GST matter, the volume decline, or the Mumbai economics. **On 19-Aug-2026 the reason it gave for the latest blackout — *"leadership transition"* — resolved itself into a named CEO.** See §5.5(b).
 
 <!-- SINCE-BASELINE:START -->
-**📍 Live market check — 11-Dec-2026 close (StockScans):** CMP **₹ 472** · market cap ₹ 4,189 Cr. · P/E 29.9x · ROCE (TTM) 10.5 % · ROE (TTM) 10.5 % · 52-wk ₹ 555 / 292 · **vs ₹469 at baseline (+0.6%)**
+**📍 Live market check — 18-Dec-2026 close (StockScans):** CMP **₹ 474** · market cap ₹ 4,200 Cr. · P/E 30.0x · ROCE (TTM) 10.5 % · ROE (TTM) 10.5 % · 52-wk ₹ 555 / 292 · **vs ₹469 at baseline (+1.1%)**
 
 <details class="upd" id="since-baseline">
-<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 13-Dec-2026</span> <span class="upd-sum">🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 🔴 MH → M (Under Watch): Q2 had NO earnings call — the fifth in a row (missed by the 4-Nov note); Q2 numbers now in §4; Group CEO had resigned Nov-2025 (profile corrected) · (earlier: 🆕 ⚪ Analyst meetings 12–13 Nov · (earlier: 🆕 🟢 Q2: record pre-sales ₹1,019cr (+52%), collections +33%; six Mumbai projects ~₹6,000cr GDV · (earlier: 🆕 ⚪ NSE volume-spurt query 23-Oct (stock +9.6%); reply pending · (earlier: 🟢 Record Q2 pre-sales ₹1,019cr (+52%); collections +33%; ₹6,000cr GDV signed in Mumbai · (earlier: CARE REAFFIRMS CARE AA- on the ₹250cr listed NCDs after reviewing FY26 and Q1FY27 · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: Strongest-ever launch: 600+ apartments and over ₹600cr of sales in 60 hours at 'Vyana at The Reserve', Pune; stock nonetheless −8%))))))))))</span></summary>
+<summary><span class="upd-date">🆕 Changes since baseline · 21-Aug-2026 → 20-Dec-2026</span> <span class="upd-sum">🆕 🟡 CFO resigned (interim CFO named); Kolte-Patil Planet bought out for ₹59.4cr → WOS · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 ⚪ Routine filings only · (earlier: 🆕 🔴 MH → M (Under Watch): Q2 had NO earnings call — the fifth in a row (missed by the 4-Nov note); Q2 numbers now in §4; Group CEO had resigned Nov-2025 (profile corrected) · (earlier: 🆕 ⚪ Analyst meetings 12–13 Nov · (earlier: 🆕 🟢 Q2: record pre-sales ₹1,019cr (+52%), collections +33%; six Mumbai projects ~₹6,000cr GDV · (earlier: 🆕 ⚪ NSE volume-spurt query 23-Oct (stock +9.6%); reply pending · (earlier: 🟢 Record Q2 pre-sales ₹1,019cr (+52%); collections +33%; ₹6,000cr GDV signed in Mumbai · (earlier: CARE REAFFIRMS CARE AA- on the ₹250cr listed NCDs after reviewing FY26 and Q1FY27 · (earlier: No material filings in the window — zero announcements on the feeds swept · (earlier in window: Strongest-ever launch: 600+ apartments and over ₹600cr of sales in 60 hours at 'Vyana at The Reserve', Pune; stock nonetheless −8%)))))))))))</span></summary>
 <div class="upd-body">
+
+**🟡 13-Dec-2026 → 20-Dec-2026 — CFO resigns; buys out partners in Kolte-Patil Planet for ₹59cr**
+**18-Dec: CFO Ravi Prakash Porwal resigned** "to pursue professional opportunities outside the organization" (leaves 16-Jan-2027); **Sunil Kumar Tibra** (SVP Finance, ex-Knowledge Realty Trust) is interim CFO. **The same board bought the remaining 50% of Class A, 90% of Class B and the Class C share of Kolte-Patil Planet Real Estate for ₹59.39cr cash — it becomes a wholly owned subsidiary.** Turnover ₹394cr (FY26), ₹435cr (FY25). Not a related party; the seller is not named.
+> **Why it matters:** **A CFO exit at a developer already under watch for skipping earnings calls** — and a new CEO arrived only in August. The buyout brings a project company with sizeable revenue fully in-house at a modest price. No named trigger; flagged.
+
+*Sweep: StockScans filings (CLAUDE.md §4B), 13-Dec-2026 → 20-Dec-2026 (unattended weekly run 20-Dec IST); market data StockScans 18-Dec-2026 close (ROCE/ROE trailing-twelve-month). Facts are from the filings named; anything marked as inference is mine. Windows PC session.*
 
 **⚪ 10-Dec-2026 → 13-Dec-2026 — Routine filings only**
 **Routine filings only:** investor-meet intimation (10-Dec).
@@ -110,16 +116,16 @@ Screener P/E 30.8x (distorted by earnings timing), ROCE −0.3%, ROE −4.4%; pr
 
 <!-- FACTORS:START -->
 <details class="upd" id="factor-check">
-<summary><span class="upd-date">📈 Input &amp; factor check · 13-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
+<summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (13-Dec-2026, mine, not management's):** No traded input or demand series is tracked; the driver is Pune housing sales.
+**Read (20-Dec-2026, mine, not management's):** No traded input or demand series is tracked; the driver is Pune housing sales.
 
 **How cost moves reach profit:** No tracked price or macro series drives this business directly. The drivers are launches, pre-sales and home-loan rates.
 
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 13-Dec-2026 10:18 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
 
 </div>
 </details>
