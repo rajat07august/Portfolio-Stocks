@@ -111,20 +111,20 @@ The stock gave back its post-results run and now trades at the Blackstone block 
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Polyethylene fell hard in the month — LDPE −17.1%, LLDPE −11.0%, HDPE −9.9% (Tijori, 10-Dec) — leaving LDPE +13.1% and HDPE −1.6% over three months. EPL passes landed cost through, so this unwinds the revenue inflation of Q2 rather than adding margin. The rupee is 3.6% stronger over three months, which cheapens imported resin. FMCG volume +6.6% YoY (Jun quarter).
+**Read (20-Dec-2026, mine, not management's):** Polyethylene fell again in the month — LDPE −16.8%, LLDPE −9.4%, HDPE −8.3% (Tijori, 20-Dec) — leaving LDPE +9.4% and HDPE −1.9% over three months, LDPE 18% below its high. EPL passes landed cost through, so this unwinds the revenue inflation of Q2 rather than adding margin. The rupee is 3.7% stronger over three months, which cheapens imported resin. FMCG volume +8.2% YoY (Sep quarter).
 
 **How cost moves reach profit:** Contractual landed-cost pricing: raw material, freight and currency are recovered from customers, with a lag (CEO, Q1FY27 call). The cost shows up as revenue inflation and margin dilution, not as lost rupees of profit.
 
-**Sensitivity:** raw materials were **40.2% of sales in FY26** (FY25: 41.2%, Screener). A 10% move across the whole raw-material bill is worth about **402 bps of margin before any pass-through**. The tracked inputs averaged **+3.9% over three months**, which would be roughly **157 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **40.2% of sales in FY26** (FY25: 41.2%, Screener). A 10% move across the whole raw-material bill is worth about **402 bps of margin before any pass-through**. The tracked inputs averaged **+2.2% over three months**, which would be roughly **88 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| LLDPE | Input cost | -11.0% | +0.3% | +34.0% | -11.1% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| LDPE | Input cost | -17.1% | +13.1% | +48.6% | -17.3% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| HDPE | Input cost | -9.9% | -1.6% | +36.0% | -12.3% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| USD/INR (92.31 ₹ per $) | Input cost | -1.1% | -3.6% | +2.3% | -4.7% | 🟢 tailwind | Yahoo Finance · 20-Dec-2026 |
-| Brent crude (90.02 $/bbl) | Proxy / context | -2.1% | -13.3% | +50.5% | -23.9% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
-| Volume Growth - FMCG (YoY, Jun 26) | Demand driver | — | +5.5% | +6.6% | — | 🟢 tailwind | Tijori macro (India) · Jun 26 |
+| LLDPE | Input cost | -9.4% | -0.8% | +34.1% | -11.0% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| LDPE | Input cost | -16.8% | +9.4% | +48.7% | -17.9% | 🔴 headwind | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| HDPE | Input cost | -8.3% | -1.9% | +37.4% | -11.9% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| USD/INR (92.295 ₹ per $) | Input cost | -1.1% | -3.7% | +2.3% | -4.7% | 🟢 tailwind | Yahoo Finance · 20-Dec-2026 |
+| Brent crude (87.8 $/bbl) | Proxy / context | -4.5% | -15.5% | +46.8% | -25.8% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
+| Volume Growth - FMCG (YoY, Sep 26) | Demand driver | — | +6.7% | +8.2% | — | 🟢 tailwind | Tijori macro (India) · Sep 26 |
 
 **Why each factor is here:**
 
@@ -133,14 +133,11 @@ The stock gave back its post-results run and now trades at the Blackstone block 
 - **HDPE**: As above: used in tube shoulders and caps (my inference).
 - **USD/INR**: Imported resin priced in dollars; recovered under landed-cost contracts (Q1FY27 call).
 - **Brent crude**: Context, not a direct purchase: crude is the root of the polymer chain; Q4FY26/Q1FY27 'Middle East cost inflation' was passed through (profile §3.5).
-- **Volume Growth - FMCG (YoY, Jun 26)**: Oral-care and beauty tubes follow FMCG volumes (profile §1; India only, while EPL is global).
+- **Volume Growth - FMCG (YoY, Sep 26)**: Oral-care and beauty tubes follow FMCG volumes (profile §1; India only, while EPL is global).
 
-* [public page now shows 1M -16.77461139896373%: premium file is older]*
-* [public page now shows 1M -8.273602293671917%: premium file is older]*
-* [public page now shows 1M -9.37420178799489%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -191,7 +188,7 @@ The useful analogy is not a packaging company at all — **it is a co-located co
 
 **Moat 3 — Contractual landed-cost pricing across the book.** Bakshi, Q1FY27: *"all our customer contracts are on a landed cost basis. So currency depreciation also gets recovered. Freight also saw sharp increase and we have been able to recover that from the customers."* **Q1FY27 is one quarter of hard evidence for this** — full cost inflation recovered, per the press release.
 
-> 📈 **Factor check 20-Dec-2026:** Polyethylene fell hard in the month to 10-Dec (Tijori) — LDPE −17.1%, LLDPE −11.0%, HDPE −9.9% — reversing part of the Q2 run. Landed-cost pass-through turns this into lower revenue, not lost margin. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Polyethylene fell again in the month to 20-Dec (Tijori) — LDPE −16.8%, LLDPE −9.4%, HDPE −8.3% — reversing more of the Q2 run. Landed-cost pass-through turns this into lower revenue, not lost margin. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Moat 4 — A margin record that was, until this quarter, best-in-class.** Seven straight quarters above 20% EBITDA, every region inside the guided band.
 

@@ -107,7 +107,7 @@ Screener P/E 19.2x, ROCE 20.5%, ROE 15.3%; market cap ₹15,718cr; 52-week range
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Iron ore −5.9% over three months (flat in the month), which helps market-ore purchases; sponge iron +3.3% and at its high, billet +0.3%, long steel +6.1% over three months. Australian coal +8.3% over three months is the cost headwind.
+**Read (20-Dec-2026, mine, not management's):** Iron ore −5.9% over three months (flat in the month), which helps market-ore purchases; sponge iron +1.4% and 2% off its high, billet −2.7%, long steel −4.1% over three months (−7.6% in the month) — the long-steel price leg has turned down. Australian coal +8.3% over three months is the cost headwind.
 
 **How cost moves reach profit:** A price-taker on its products; iron ore comes from its own captive mine (profile §1).
 
@@ -116,9 +116,9 @@ Screener P/E 19.2x, ROCE 20.5%, ROE 15.3%; market cap ₹15,718cr; 52-week range
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
 | Iron ore, cfr spot (monthly avg) (90.6 $/dmtu) | Selling price | -0.2% | -5.9% | -11.6% | -16.6% | 🔴 headwind | World Bank Pink Sheet · 2026M11 |
-| Sponge Iron | Selling price | +5.0% | +3.3% | +28.4% | -0.2% | 🟢 tailwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
-| Billet | Selling price | +1.4% | +0.3% | +18.4% | -5.8% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
-| Steel Long | Selling price | -5.9% | +6.1% | +29.4% | -6.5% | 🟢 tailwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Sponge Iron | Selling price | +3.2% | +1.4% | +28.6% | -1.7% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
+| Billet | Selling price | +1.2% | -2.7% | +15.8% | -5.6% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
+| Steel Long | Selling price | -7.6% | -4.1% | +23.2% | -10.0% | 🔴 headwind | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
 | Coal, Australian (monthly avg) (146.4 $/mt) | Input cost | -3.9% | +8.3% | +30.0% | -3.9% | 🔴 headwind | World Bank Pink Sheet · 2026M11 |
 | Liquefied natural gas, Japan (monthly avg) (16.66 $/mmbtu) | Proxy / context | +2.8% | +9.1% | +49.4% | +0.0% | ⚪ context | World Bank Pink Sheet · 2026M11 |
 
@@ -131,12 +131,9 @@ Screener P/E 19.2x, ROCE 20.5%, ROE 15.3%; market cap ₹15,718cr; 52-week range
 - **Coal, Australian (monthly avg)**: Sponge iron is made with coal (my inference; the profile does not give the coal source).
 - **Liquefied natural gas, Japan (monthly avg)**: The 2 MnT pellet plant runs on gas and was shut 14-Jul to 29-Aug after GAIL curtailed supply (profile); Asian LNG is context, not its contract price.
 
-* [public page now shows 1M -7.5829383886255926%: premium file is older]*
-* [public page now shows 1M 1.1695906432748537%: premium file is older]*
-* [public page now shows 1M 3.1523642732049035%: premium file is older]*
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -735,7 +732,7 @@ Values unchanged.
 
 **Risk 7 — 🟡 Iron ore price collapse.** GPIL is long its own ore at ~₹2,900/t. A sustained fall in market ore prices compresses the integration advantage that is most of the moat.
 
-> 📈 **Factor check 20-Dec-2026:** Iron ore −5.9% over three months (World Bank, November); Australian coal +8.3%. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Iron ore −5.9% over three months (World Bank, November); long steel −4.1% to 20-Dec (Tijori); Australian coal +8.3%. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 8 — 🟡 Coking coal inflation.** Management named **higher coal prices "amid the West Asia crisis"** as the second cause of the Q1FY27 cost gap.
 

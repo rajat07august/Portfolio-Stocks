@@ -97,15 +97,15 @@ ESOP allotment filings only. Price ₹2,212 → ₹2,148; Screener P/E 61.9x, RO
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Billet, its main input, is +0.3% over three months (+1.4% in the month). Trucks +3.5% YoY in November; tractors −15.5% (Sep).
+**Read (20-Dec-2026, mine, not management's):** Billet, its main input, is −2.7% over three months (+1.2% in the month). Trucks +3.5% YoY in November; tractors −15.5% (Sep).
 
 **How cost moves reach profit:** Management: contracts are 'around 75% pass-through', with the rest absorbed (profile Risk 4).
 
-**Sensitivity:** raw materials were **40.9% of sales in FY26** (FY25: 42.0%, Screener). A 10% move across the whole raw-material bill is worth about **409 bps of margin before any pass-through**. The tracked inputs averaged **+0.3% over three months**, which would be roughly **12 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **40.9% of sales in FY26** (FY25: 42.0%, Screener). A 10% move across the whole raw-material bill is worth about **409 bps of margin before any pass-through**. The tracked inputs averaged **-2.7% over three months**, which would be roughly **110 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Billet | Input cost | +1.4% | +0.3% | +18.4% | -5.8% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Billet | Input cost | +1.2% | -2.7% | +15.8% | -5.6% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
 | Commercial Vehicles - Retail Sales (YoY, Nov 26) | Demand driver | — | +14.5% | +3.5% | — | ⚪ flat | Tijori macro (India) · Nov 26 |
 | Tractor Sales (YoY, Sep 26) | Demand driver | — | +3.8% | -15.5% | — | 🔴 headwind | Tijori macro (India) · Sep 26 |
 
@@ -115,10 +115,9 @@ ESOP allotment filings only. Price ₹2,212 → ₹2,148; Screener P/E 61.9x, RO
 - **Commercial Vehicles - Retail Sales (YoY, Nov 26)**: Truck crankshafts and axle beams (profile §1).
 - **Tractor Sales (YoY, Sep 26)**: Tractor components; management called overseas tractor demand 'subdued' (profile §3.5).
 
-* [public page now shows 1M 1.1695906432748537%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>

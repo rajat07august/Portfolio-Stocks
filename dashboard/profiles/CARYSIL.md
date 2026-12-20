@@ -106,7 +106,7 @@ Screener P/E 29.9x, ROCE 18.0%, ROE 17.4%; market cap ₹3,218cr; promoter 41.34
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Methyl-methacrylate −7.9% in the month (−2.7% over three months), a tailwind for acrylic sinks; quartz is not tracked. the rupee is 1.1% stronger against the dollar in the month and 3.6% over three months, 2.3% weaker than a year ago.
+**Read (20-Dec-2026, mine, not management's):** Methyl-methacrylate −6.0% in the month (−4.8% over three months), a tailwind for acrylic sinks; quartz is not tracked. the rupee is 1.1% stronger against the dollar in the month and 3.7% over three months, 2.3% weaker than a year ago.
 
 **How cost moves reach profit:** Not disclosed. Pricing to IKEA and Lowe's is contractual (my inference).
 
@@ -114,17 +114,16 @@ Screener P/E 29.9x, ROCE 18.0%, ROE 17.4%; market cap ₹3,218cr; promoter 41.34
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Methyl-Methacrylate | Input cost | -7.9% | -2.7% | +46.2% | -29.9% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| USD/INR (92.31 ₹ per $) | FX (export revenue) | -1.1% | -3.6% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
+| Methyl-Methacrylate | Input cost | -6.0% | -4.8% | +42.9% | -30.6% | 🟢 tailwind | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| USD/INR (92.295 ₹ per $) | FX (export revenue) | -1.1% | -3.7% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
 
 **Why each factor is here:**
 
 - **Methyl-Methacrylate**: Quartz sinks are crushed quartz bound in acrylic resin (profile §1); MMA is the acrylic monomer (my inference).
 - **USD/INR**: Export-led: IKEA, Lowe's and other global retailers (profile §1).
 
-* [public page now shows 1M -6.0358890701468235%: premium file is older]*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>

@@ -94,19 +94,19 @@
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Metals fell further: copper −18.6% and aluminium −15.0% over three months (copper −4.9% in the month, aluminium flat). Polymers turned down in the month (PVC −4.2%; LDPE, an XLPE proxy, −17.1%) after a strong run. Raw materials were 75% of FY26 sales; power generation +21.6% YoY in October.
+**Read (20-Dec-2026, mine, not management's):** Metals fell further: copper −17.6% and aluminium −18.4% over three months (each about −3.6% in the month). Polymers cooled: LDPE, an XLPE proxy, −16.8% in the month after a strong run (+9.4% over three months); PVC −1.9% over three months. Raw materials were 75% of FY26 sales; power generation +21.6% YoY in October.
 
 **How cost moves reach profit:** Partial. EPC contracts carry price-escalation clauses, key inputs are tied up when large orders are bid, and a hedging desk has run since Jan-2022 (CARE, Feb-2026). The share of the bill that is passed through is not disclosed.
 
-**Sensitivity:** raw materials were **75.0% of sales in FY26** (FY25: 76.0%, Screener). A 10% move across the whole raw-material bill is worth about **750 bps of margin before any pass-through**. The tracked inputs averaged **-10.9% over three months**, which would be roughly **818 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **75.0% of sales in FY26** (FY25: 76.0%, Screener). A 10% move across the whole raw-material bill is worth about **750 bps of margin before any pass-through**. The tracked inputs averaged **-12.6% over three months**, which would be roughly **945 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Copper (COMEX) (5.383 $/lb) | Input cost | -4.9% | -18.6% | +0.3% | -20.9% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
-| Aluminium (COMEX) (2,929.0 $/t) | Input cost | +0.3% | -15.0% | +3.7% | -30.2% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
-| LDPE | Proxy / context | -17.1% | +13.1% | +48.6% | -17.3% | ⚪ context | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| PVC | Input cost | -4.2% | +1.0% | +48.1% | -37.3% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| USD/INR (92.31 ₹ per $) | FX (export revenue) | -1.1% | -3.6% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
+| Copper (COMEX) (5.45 $/lb) | Input cost | -3.7% | -17.6% | +1.6% | -19.9% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
+| Aluminium (COMEX) (2,814.0 $/t) | Input cost | -3.6% | -18.4% | -0.3% | -32.9% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
+| LDPE | Proxy / context | -16.8% | +9.4% | +48.7% | -17.9% | ⚪ context | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| PVC | Input cost | -37.2% | -1.9% | +52.0% | -37.2% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| USD/INR (92.295 ₹ per $) | FX (export revenue) | -1.1% | -3.7% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
 | Production - Electricity (YoY, Oct 26) | Demand driver | — | +15.3% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
@@ -118,11 +118,9 @@
 - **USD/INR**: Exports were 12.7% of Q1FY27 revenue, mostly USD (CARE); some working-capital debt is in foreign currency and imported machinery raised the capex (Feb-2026 filing).
 - **Production - Electricity (YoY, Oct 26)**: Over 75% of orders come from the power sector (CARE, Feb-2026).
 
-* [public page now shows 1M -16.77461139896373%: premium file is older]*
-* [public page now shows 1M -37.165775401069524%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>

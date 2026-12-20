@@ -116,7 +116,7 @@ No company filing explains the fall. Reported P/E 11.3x on TTM; on the profile's
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Caustic lye has collapsed — −15.8% in the month and −43.6% over three months, 44% below its high — while flakes are +6.1% in the month (+2.2% over three months). That is the chlor-alkali price leg weakening sharply into Q3. PVC is flat (+1.0%) and the PVC-over-EDC spread +2.7% over three months. Australian coal +8.3% over three months; fertiliser output −12.2% YoY in October.
+**Read (20-Dec-2026, mine, not management's):** Caustic bounced in the month — lye +12.5%, flakes +10.4% — but lye is still −24.8% over three months and 25% below its high, so the chlor-alkali price leg remains weaker than in Q2. PVC is −1.9% over three months and the PVC-over-EDC spread −0.6% (the one-month figures on Tijori for both contradict their own weekly and three-month numbers, so they are not used). Australian coal +8.3% over three months; world sugar −9.3% in November; fertiliser output −12.2% YoY in October.
 
 **How cost moves reach profit:** Mostly a price-taker on both sides: caustic is priced off chlor-alkali spreads, sugar off a government-set cane price, urea is regulated (profile §2).
 
@@ -124,12 +124,12 @@ No company filing explains the fall. Reported P/E 11.3x on TTM; on the profile's
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Caustic Soda Lye | Selling price | -15.8% | -43.6% | -10.0% | -44.2% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| Caustic Soda Flakes | Selling price | +6.1% | +2.2% | +13.9% | -15.0% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| PVC | Selling price | -4.2% | +1.0% | +48.1% | -37.3% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| PVC - Ethylene Dichloride | Margin spread | -8.4% | +2.7% | +47.5% | -51.8% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Caustic Soda Lye | Selling price | +12.5% | -24.8% | +22.1% | -24.8% | 🔴 headwind | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| Caustic Soda Flakes | Selling price | +10.4% | +1.1% | +11.2% | -16.5% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| PVC | Selling price | -37.2% | -1.9% | +52.0% | -37.2% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| PVC - Ethylene Dichloride | Margin spread | -49.4% | -0.6% | +57.2% | -50.0% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
 | Coal, Australian (monthly avg) (146.4 $/mt) | Input cost | -3.9% | +8.3% | +30.0% | -3.9% | 🔴 headwind | World Bank Pink Sheet · 2026M11 |
-| Ethanol | Selling price | -0.6% | +0.0% | -2.4% | -8.0% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
+| Ethanol | Selling price | +0.0% | +0.6% | +0.0% | -6.9% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
 | Sugar, world (monthly avg) (0.39 $/kg) | Proxy / context | -9.3% | +2.6% | +21.9% | -9.3% | ⚪ context | World Bank Pink Sheet · 2026M11 |
 | Production - Fertilizers (YoY, Oct 26) | Demand driver | — | -12.1% | -12.2% | — | 🔴 headwind | Tijori macro (India) · Oct 26 |
 
@@ -144,15 +144,11 @@ No company filing explains the fall. Reported P/E 11.3x on TTM; on the profile's
 - **Sugar, world (monthly avg)**: Context only: Indian sugar prices and cane costs are government-set, so the world price is not the company's realisation.
 - **Production - Fertilizers (YoY, Oct 26)**: Fertiliser business within Agri-Rural (profile Thread F).
 
-* [public page now shows 1M -37.165775401069524%: premium file is older]*
-* [public page now shows 1M 0.0%: premium file is older]*
-* [public page now shows 1M 10.44520547945206%: premium file is older]*
-* [public page now shows 1M 12.499999999999993%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 *Monthly average; lags spot by up to a month.*
-*Spread between two prices: % moves on a spread are huge and flip sign; read the direction, not the size. [public page now shows 1M -49.41901408450705%: premium file is older]*
+*Spread between two prices: % moves on a spread are huge and flip sign; read the direction, not the size.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -492,7 +488,7 @@ The 30-second snapshot:
 
 ### 🔴 The disclosure that appears nowhere in writing: ECU may be down ~16%
 
-> 📈 **Factor check 20-Dec-2026:** Caustic lye −43.6% over three months to 10-Dec (−15.8% in the month; 44% below its high) while flakes are +2.2% — the chlor-alkali price leg has weakened sharply into Q3. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Caustic lye −24.8% over three months to 20-Dec (25% below its high) despite a +12.5% bounce in the month; flakes +1.1% over three months — the chlor-alkali price leg is still weaker than in Q2. *(Numbers and sources: Input & factor check, at the top.)*
 
 Asked where caustic prices are heading, **Aditya Shriram (Deputy MD)**:
 > *"We normally don't make forward-looking statements, but… **current ECU is in the range of just below INR30,000.** So, we expect it to be in this range or higher. As for the **chlorine price, currently it is in the minus INR7,000 to minus INR8,000 range.**"*

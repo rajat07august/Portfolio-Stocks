@@ -101,13 +101,13 @@ Swept both NSE and BSE: zero announcements.
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** the rupee is 1.1% stronger against the dollar in the month and 3.6% over three months, 2.3% weaker than a year ago; the euro is 10.5% weaker over three months (−3.7% in the month), a translation headwind on European and Middle-East work.
+**Read (20-Dec-2026, mine, not management's):** the rupee is 1.1% stronger against the dollar in the month and 3.7% over three months, 2.3% weaker than a year ago; the euro is 10.5% weaker over three months (−3.7% in the month), a translation headwind on European and Middle-East work.
 
 **How cost moves reach profit:** Management counts forex gains inside EBITDA; the rupee's slide to ~₹95/$ has been carrying reported margin (profile §4).
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.31 ₹ per $) | FX (export revenue) | -1.1% | -3.6% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
+| USD/INR (92.295 ₹ per $) | FX (export revenue) | -1.1% | -3.7% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
 | EUR/INR (98.4394 ₹ per €) | FX (export revenue) | -3.7% | -10.5% | -6.8% | -12.5% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
 
 **Why each factor is here:**
@@ -116,7 +116,7 @@ Swept both NSE and BSE: zero announcements.
 - **EUR/INR**: European contracts (my inference; the profile gives no currency split).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>

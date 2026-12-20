@@ -108,16 +108,16 @@ Screener P/E 86.7x, ROCE 25.2%, ROE 18.1%; market cap ₹2,643cr; promoter 57.96
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Forging inputs are flat: billet +0.3% and scrap −5.0% over three months (+1.4% and +2.6% in the month). End markets are firm: cement output +15.4% and steel +7.3% YoY in October.
+**Read (20-Dec-2026, mine, not management's):** Forging inputs are soft: billet −2.7% and scrap −4.0% over three months (+1.2% and +3.3% in the month). End markets are firm: cement output +15.4% and steel +7.3% YoY in October.
 
 **How cost moves reach profit:** Not disclosed. Bespoke forgings are quoted per order (my inference); Phase 1 adds 48,000 MTPA of in-house ingot, so from FY27 it buys scrap and melts its own steel (profile §3).
 
-**Sensitivity:** raw materials were **51.0% of sales in FY26** (FY25: 64.0%, Screener). A 10% move across the whole raw-material bill is worth about **510 bps of margin before any pass-through**. The tracked inputs averaged **-2.4% over three months**, which would be roughly **122 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **51.0% of sales in FY26** (FY25: 64.0%, Screener). A 10% move across the whole raw-material bill is worth about **510 bps of margin before any pass-through**. The tracked inputs averaged **-3.4% over three months**, which would be roughly **173 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Billet | Input cost | +1.4% | +0.3% | +18.4% | -5.8% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
-| Scrap | Input cost | +2.6% | -5.0% | +11.3% | -9.0% | 🟢 tailwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Billet | Input cost | +1.2% | -2.7% | +15.8% | -5.6% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
+| Scrap | Input cost | +3.3% | -4.0% | +15.3% | -6.2% | 🟢 tailwind | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
 | Production - Cement (YoY, Oct 26) | Demand driver | — | +12.7% | +15.4% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 | Production - Steel (YoY, Oct 26) | Demand driver | — | +5.4% | +7.3% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
@@ -128,11 +128,9 @@ Screener P/E 86.7x, ROCE 25.2%, ROE 18.1%; market cap ₹2,643cr; promoter 57.96
 - **Production - Cement (YoY, Oct 26)**: End markets are steel, cement, sugar, power, oil & gas and hydel, all in capacity addition (profile §2).
 - **Production - Steel (YoY, Oct 26)**: Same end-market list (profile §2).
 
-* [public page now shows 1M 1.1695906432748537%: premium file is older]*
-* [public page now shows 1M 3.2994923857868024%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>

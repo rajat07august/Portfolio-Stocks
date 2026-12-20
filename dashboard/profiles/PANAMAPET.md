@@ -104,7 +104,7 @@ The only filing since the profile was written is the SEBI PIT trading-window clo
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Brent front-month −2.1% in the month and −13.3% over three months, 24% below its 52-week high. The spread business gains on the way up and gives back on the way down; Q3 sits on a 13% three-month fall in crude, the inventory-loss direction. the rupee is 1.1% stronger against the dollar in the month and 3.6% over three months, 2.3% weaker than a year ago, which cheapens imported base oil.
+**Read (20-Dec-2026, mine, not management's):** Brent front-month −4.5% in the month and −15.5% over three months, 26% below its 52-week high. The spread business gains on the way up and gives back on the way down; Q3 sits on a 15% three-month fall in crude, the inventory-loss direction. the rupee is 1.1% stronger against the dollar in the month and 3.7% over three months, 2.3% weaker than a year ago, which cheapens imported base oil.
 
 **How cost moves reach profit:** A spread business on imported base oil held for about three months: rising crude first lifts margins (inventory gains), then compresses them on the way down (profile, explainer).
 
@@ -112,8 +112,8 @@ The only filing since the profile was written is the SEBI PIT trading-window clo
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Brent crude (90.02 $/bbl) | Proxy / context | -2.1% | -13.3% | +50.5% | -23.9% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
-| USD/INR (92.31 ₹ per $) | Input cost | -1.1% | -3.6% | +2.3% | -4.7% | 🟢 tailwind | Yahoo Finance · 20-Dec-2026 |
+| Brent crude (87.8 $/bbl) | Proxy / context | -4.5% | -15.5% | +46.8% | -25.8% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
+| USD/INR (92.295 ₹ per $) | Input cost | -1.1% | -3.7% | +2.3% | -4.7% | 🟢 tailwind | Yahoo Finance · 20-Dec-2026 |
 
 **Why each factor is here:**
 
@@ -121,7 +121,7 @@ The only filing since the profile was written is the SEBI PIT trading-window clo
 - **USD/INR**: Most base oil is imported (profile §1).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -568,7 +568,7 @@ Values unchanged; the buyback reduces the share count by up to ~3% (not re-model
 
 **1. 🔴 The windfall reverses.** Three months of inventory is a double-edged sword. **A fast crude fall marks down stock just as the fixed-price half of the contract book lags.** The FY22 cycle faded over three years; a sharp Hormuz resolution could reverse this one within a quarter. The ~₹95cr of stock Panol built in Q1 is the immediate exposure.
 
-> 📈 **Factor check 20-Dec-2026:** Brent front-month −13.3% over three months to 18-Dec (−2.1% in the month): the inventory-loss direction for a spread business. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Brent front-month −15.5% over three months to 18-Dec (−4.5% in the month): the inventory-loss direction for a spread business. *(Numbers and sources: Input & factor check, at the top.)*
 
 > ⚠️ **BEGINNING? (4-Nov-2026):** gross margin 31.2% → 27.3% QoQ; Brent front-month ~$102 from ~$111.
 

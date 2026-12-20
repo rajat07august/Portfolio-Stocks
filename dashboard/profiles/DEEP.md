@@ -110,13 +110,13 @@ Screener P/E 11.5x, which is the profile's write-off-adjusted basis (on reported
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Brent front-month −2.1% in the month and −13.3% over three months, 24% below its 52-week high. Asian LNG (Japan) +9.1% over three months and at its high; Henry Hub gas +22.6% over three months; India gas output −7.6% YoY in October. Deep's revenue is contract-driven (dayrates and O&M), so this is context more than a P&L line.
+**Read (20-Dec-2026, mine, not management's):** Brent front-month −4.5% in the month and −15.5% over three months, 26% below its 52-week high. Asian LNG (Japan) +9.1% over three months and at its high; Henry Hub gas +22.6% over three months; India gas output −7.6% YoY in October. Deep's revenue is contract-driven (dayrates and O&M), so this is context more than a P&L line.
 
 **How cost moves reach profit:** Service contracts with ONGC and others at fixed day-rates, so commodity prices act on demand and on the gas-sales contract, not on costs.
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Brent crude (90.02 $/bbl) | Demand driver | -2.1% | -13.3% | +50.5% | -23.9% | 🔴 headwind | Yahoo Finance · 18-Dec-2026 |
+| Brent crude (87.8 $/bbl) | Demand driver | -4.5% | -15.5% | +46.8% | -25.8% | 🔴 headwind | Yahoo Finance · 18-Dec-2026 |
 | Liquefied natural gas, Japan (monthly avg) (16.66 $/mmbtu) | Selling price | +2.8% | +9.1% | +49.4% | +0.0% | 🟢 tailwind | World Bank Pink Sheet · 2026M11 |
 | Natural gas (Henry Hub) (3.571 $/mmbtu) | Proxy / context | +5.9% | +22.6% | -8.6% | -52.1% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
 | Production - Natural Gas (YoY, Oct 26) | Demand driver | — | -5.7% | -7.6% | — | 🔴 headwind | Tijori macro (India) · Oct 26 |
@@ -131,7 +131,7 @@ Screener P/E 11.5x, which is the profile's write-off-adjusted basis (on reported
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -587,7 +587,7 @@ Values and probabilities unchanged; no filing in the window changed the inputs (
 
 **Risk 5 — 🟡 Free-market gas price exposure.** The PEC is priced at market (**US$8–15/MMBTU**). Deep carries **no exploration risk but full price risk**, and FY28's ₹150cr+ from this field assumes prices hold.
 
-> 📈 **Factor check 20-Dec-2026:** Brent front-month −13.3% over three months to 18-Dec (24% below its 52-week high). Asian LNG +9.1% over three months and at its high. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Brent front-month −15.5% over three months to 18-Dec (26% below its 52-week high). Asian LNG +9.1% over three months and at its high. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 6 — 🟡 ONGC concentration.** ONGC dominates the customer base and the order book. **Contract timing moves earnings**, and the two transformational tenders (Gamij, Geleki) are also ONGC.
 

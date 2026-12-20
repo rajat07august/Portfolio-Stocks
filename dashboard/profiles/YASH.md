@@ -144,7 +144,7 @@ Screener P/E 81.3x, ROCE 28.6%, ROE 23.5%; market cap ₹3,166cr; promoter 54.79
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Copper −18.6% over three months; tracked inputs cover only part of the bill (basket off). power generation +21.6% YoY in October.
+**Read (20-Dec-2026, mine, not management's):** Copper −17.6% over three months; tracked inputs cover only part of the bill (basket off). power generation +21.6% YoY in October.
 
 **How cost moves reach profit:** Not disclosed; the profile lists raw-material inflation as a risk (Risk 8).
 
@@ -152,7 +152,7 @@ Screener P/E 81.3x, ROCE 28.6%, ROE 23.5%; market cap ₹3,166cr; promoter 54.79
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Copper (COMEX) (5.383 $/lb) | Input cost | -4.9% | -18.6% | +0.3% | -20.9% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
+| Copper (COMEX) (5.45 $/lb) | Input cost | -3.7% | -17.6% | +1.6% | -19.9% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
 | Production - Electricity (YoY, Oct 26) | Demand driver | — | +15.3% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
@@ -162,7 +162,7 @@ Screener P/E 81.3x, ROCE 28.6%, ROE 23.5%; market cap ₹3,166cr; promoter 54.79
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>

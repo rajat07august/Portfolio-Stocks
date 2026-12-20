@@ -122,26 +122,24 @@ Market cap ₹1,073cr; ROCE 36.3%, ROE 30.3%; promoter 58.27% (after the Dec-202
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Flat steel +2.6% and long steel +6.1% over three months; long steel fell 5.9% in the month. Still a cost headwind for EPC on fixed-price work, but easing.
+**Read (20-Dec-2026, mine, not management's):** Flat steel −1.6% and long steel −4.1% over three months; long steel fell 7.6% in the month. The steel cost headwind on fixed-price EPC work has turned into a mild tailwind.
 
 **How cost moves reach profit:** Management said steel 'moderated from the elevated levels' and part of Q1FY27's +418 bps margin came from that (profile §4).
 
-**Sensitivity:** raw materials were **47.2% of sales in FY26** (FY25: 48.8%, Screener). A 10% move across the whole raw-material bill is worth about **472 bps of margin before any pass-through**. The tracked inputs averaged **+4.3% over three months**, which would be roughly **203 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **47.2% of sales in FY26** (FY25: 48.8%, Screener). A 10% move across the whole raw-material bill is worth about **472 bps of margin before any pass-through**. The tracked inputs averaged **-2.8% over three months**, which would be roughly **132 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Steel Flat | Input cost | -0.9% | +2.6% | +38.5% | -2.2% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
-| Steel Long | Input cost | -5.9% | +6.1% | +29.4% | -6.5% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Steel Flat | Input cost | -1.7% | -1.6% | +33.5% | -2.8% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
+| Steel Long | Input cost | -7.6% | -4.1% | +23.2% | -10.0% | 🟢 tailwind | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
 
 **Why each factor is here:**
 
 - **Steel Flat**: PEB and structural steel (profile §4).
 - **Steel Long**: Same (profile §4).
 
-* [public page now shows 1M -1.7187500000000002%: premium file is older]*
-* [public page now shows 1M -7.5829383886255926%: premium file is older]*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -596,7 +594,7 @@ Values unchanged.
 
 **Risk 5 — 🟡 The margin gain is partly input-cost driven.** Q1FY27's +418bps came with steel *"moderated from the elevated levels."* **Escalation clauses cut both ways.** *My inference, not management's position.*
 
-> 📈 **Factor check 20-Dec-2026:** Flat steel +2.6% and long steel +6.1% over three months to 10-Dec; long steel −5.9% in the month — the headwind is easing. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Flat steel −1.6% and long steel −4.1% over three months to 20-Dec; long steel −7.6% in the month — the input-cost headwind has turned. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 6 — 🟡 PEB margin is not yet in the P&L.** **No owned capacity today**; production outsourced under job-work. Inauguration 30-Aug-2026, commercial production realistically **Nov–Dec 2026**, benefit *"1%-plus or 1.5%."* **Third-party PEB revenue should not be modelled at all.**
 

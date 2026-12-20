@@ -106,7 +106,7 @@ Swept both feeds: zero announcements.
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Brent front-month −2.1% in the month and −13.3% over three months, 24% below its 52-week high; phosphate rock −23.5% (World Bank, November) is a tailwind on SSP. Fertiliser output −12.2% YoY in October. Sulphur is not tracked (basket off).
+**Read (20-Dec-2026, mine, not management's):** Brent front-month −4.5% in the month and −15.5% over three months, 26% below its 52-week high; phosphate rock −23.5% (World Bank, November) is a tailwind on SSP. Fertiliser output −12.2% YoY in October. Sulphur is not tracked (basket off).
 
 **How cost moves reach profit:** Sulphur went from ~$250–300/t to ~$1,100/t in March 2026 (CMD, Q1FY27); pass-through is partial. Sulphur itself is not tracked by any source here.
 
@@ -114,7 +114,7 @@ Swept both feeds: zero announcements.
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Brent crude (90.02 $/bbl) | Proxy / context | -2.1% | -13.3% | +50.5% | -23.9% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
+| Brent crude (87.8 $/bbl) | Proxy / context | -4.5% | -15.5% | +46.8% | -25.8% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
 | Phosphate rock (monthly avg) (130.0 $/mt) | Input cost | -23.5% | -23.5% | -14.8% | -23.5% | 🟢 tailwind | World Bank Pink Sheet · 2026M11 |
 | Production - Fertilizers (YoY, Oct 26) | Demand driver | — | -12.1% | -12.2% | — | 🔴 headwind | Tijori macro (India) · Oct 26 |
 
@@ -127,7 +127,7 @@ Swept both feeds: zero announcements.
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -580,7 +580,7 @@ Values and probabilities unchanged; no filing in the window changed the inputs (
 
 **2. 🔴 Sulphur and ammonia stay at crisis prices and the finished-product market does not reprice.** Both segments are hit simultaneously. The integration does not hedge; it concentrates.
 
-> 📈 **Factor check 20-Dec-2026:** Brent −13.3% over three months to 18-Dec; phosphate rock −23.5% (World Bank, November). Sulphur is not tracked. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Brent −15.5% over three months to 18-Dec; phosphate rock −23.5% (World Bank, November). Sulphur is not tracked. *(Numbers and sources: Input & factor check, at the top.)*
 
 > 🟡 **EASING (5-Nov-2026):** CMD: *"Sulfur is starting to come down."* The acid complex still runs low. *"There was no inventory gain"*, he says.
 

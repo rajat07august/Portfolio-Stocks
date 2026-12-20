@@ -98,19 +98,19 @@ Filings: annual report (2-Sep), AGM notice, analyst-meet notice (9-Sep). Price �
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Aluminium −15.0% over three months is a tailwind; long steel +6.1% a mild headwind (−5.9% in the month). November vehicle retail rose YoY (two-wheelers +28.0%, cars +10.7%, trucks +3.5%); the rupee is 1.1% stronger against the dollar in the month and 3.6% over three months, 2.3% weaker than a year ago.
+**Read (20-Dec-2026, mine, not management's):** Aluminium −18.4% and long steel −4.1% over three months are both tailwinds (long steel −7.6% in the month). November vehicle retail rose YoY (two-wheelers +28.0%, cars +10.7%, trucks +3.5%); the rupee is 1.1% stronger against the dollar in the month and 3.7% over three months, 2.3% weaker than a year ago.
 
 **How cost moves reach profit:** Steel and aluminium pass-throughs are 'currently in process, not yet translated', with forex giving 'some cushion' (profile §4).
 
-**Sensitivity:** raw materials were **41.5% of sales in FY26** (FY25: 41.1%, Screener). A 10% move across the whole raw-material bill is worth about **416 bps of margin before any pass-through**. The tracked inputs averaged **-4.5% over three months**, which would be roughly **187 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **41.5% of sales in FY26** (FY25: 41.1%, Screener). A 10% move across the whole raw-material bill is worth about **416 bps of margin before any pass-through**. The tracked inputs averaged **-11.2% over three months**, which would be roughly **465 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Aluminium (COMEX) (2,929.0 $/t) | Input cost | +0.3% | -15.0% | +3.7% | -30.2% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
-| Steel Long | Input cost | -5.9% | +6.1% | +29.4% | -6.5% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Aluminium (COMEX) (2,814.0 $/t) | Input cost | -3.6% | -18.4% | -0.3% | -32.9% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
+| Steel Long | Input cost | -7.6% | -4.1% | +23.2% | -10.0% | 🟢 tailwind | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
 | Two Wheeler - Retail Sales (YoY, Nov 26) | Demand driver | — | +10.9% | +28.0% | — | 🟢 tailwind | Tijori macro (India) · Nov 26 |
 | Passenger Car - Retail Sales (YoY, Nov 26) | Demand driver | — | +9.5% | +10.7% | — | 🟢 tailwind | Tijori macro (India) · Nov 26 |
-| USD/INR (92.31 ₹ per $) | FX (export revenue) | -1.1% | -3.6% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
+| USD/INR (92.295 ₹ per $) | FX (export revenue) | -1.1% | -3.7% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
 
 **Why each factor is here:**
 
@@ -120,10 +120,9 @@ Filings: annual report (2-Sep), AGM notice, analyst-meet notice (9-Sep). Price �
 - **Passenger Car - Retail Sales (YoY, Nov 26)**: Passenger-vehicle components (profile §1).
 - **USD/INR**: ~40% international revenue (profile §4).
 
-* [public page now shows 1M -7.5829383886255926%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>

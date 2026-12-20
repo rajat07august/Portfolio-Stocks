@@ -131,16 +131,16 @@ Market cap ₹5,316cr; Screener P/E 32.5x (was 22.6x); ROCE 18.8%, ROE 15.8%; 52
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Steel and aluminium still diverge: flat steel +2.6% over three months and 2% off its high, aluminium −15.0% (flat in the month, +0.3%). Both pass through to OEMs with a lag. Trucks +3.5% YoY in November; tractors −15.5% (Sep).
+**Read (20-Dec-2026, mine, not management's):** Steel and aluminium both eased: flat steel −1.6% over three months (−1.7% in the month, 3% off its high), aluminium −18.4% (−3.6% in the month). Both pass through to OEMs with a lag. Trucks +3.5% YoY in November; tractors −15.5% (Sep).
 
 **How cost moves reach profit:** Steel and aluminium are passed through to OEMs with a lag, and in windmill machining the customer supplies the metal, so metal moves show up in revenue more than margin (profile §1, §4).
 
-**Sensitivity:** raw materials were **68.0% of sales in FY26** (FY25: 70.0%, Screener). A 10% move across the whole raw-material bill is worth about **680 bps of margin before any pass-through**. The tracked inputs averaged **-6.2% over three months**, which would be roughly **422 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **68.0% of sales in FY26** (FY25: 70.0%, Screener). A 10% move across the whole raw-material bill is worth about **680 bps of margin before any pass-through**. The tracked inputs averaged **-10.0% over three months**, which would be roughly **680 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Steel Flat | Input cost | -0.9% | +2.6% | +38.5% | -2.2% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
-| Aluminium (COMEX) (2,929.0 $/t) | Input cost | +0.3% | -15.0% | +3.7% | -30.2% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
+| Steel Flat | Input cost | -1.7% | -1.6% | +33.5% | -2.8% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
+| Aluminium (COMEX) (2,814.0 $/t) | Input cost | -3.6% | -18.4% | -0.3% | -32.9% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
 | Commercial Vehicles - Retail Sales (YoY, Nov 26) | Demand driver | — | +14.5% | +3.5% | — | ⚪ flat | Tijori macro (India) · Nov 26 |
 | Tractor Sales (YoY, Sep 26) | Demand driver | — | +3.8% | -15.5% | — | 🔴 headwind | Tijori macro (India) · Sep 26 |
 
@@ -151,10 +151,9 @@ Market cap ₹5,316cr; Screener P/E 32.5x (was 22.6x); ROCE 18.8%, ROE 15.8%; 52
 - **Commercial Vehicles - Retail Sales (YoY, Nov 26)**: Truck and bus wheels are the core OEM book (profile §1).
 - **Tractor Sales (YoY, Sep 26)**: Tractor wheels (profile §1).
 
-* [public page now shows 1M -1.7187500000000002%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>

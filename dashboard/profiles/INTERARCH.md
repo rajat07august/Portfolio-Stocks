@@ -119,26 +119,25 @@ Screener P/E 21.0x, ROCE 23.7%, ROE 16.8%; market cap ₹2,869cr; promoter 59.44
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Flat steel +2.6% over three months, 2% off its high: the main pre-engineered-building input, now steady. Credit to large industry +8.8% YoY (Sep).
+**Read (20-Dec-2026, mine, not management's):** Flat steel −1.6% over three months (−1.7% in the month), 3% off its high: the main pre-engineered-building input, now easing. Credit to large industry +16.4% YoY (Oct).
 
 **How cost moves reach profit:** Not disclosed in the profile. Pre-engineered buildings are quoted per project, so steel moves between bid and purchase hit margin (my inference).
 
-**Sensitivity:** raw materials were **60.0% of sales in FY26** (FY25: 61.0%, Screener). A 10% move across the whole raw-material bill is worth about **600 bps of margin before any pass-through**. The tracked inputs averaged **+2.6% over three months**, which would be roughly **156 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **60.0% of sales in FY26** (FY25: 61.0%, Screener). A 10% move across the whole raw-material bill is worth about **600 bps of margin before any pass-through**. The tracked inputs averaged **-1.6% over three months**, which would be roughly **96 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Steel Flat | Input cost | -0.9% | +2.6% | +38.5% | -2.2% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
-| Credit to Large Industry - Outstanding (YoY, Sep 26) | Demand driver | — | +15.0% | +8.8% | — | 🟢 tailwind | Tijori macro (India) · Sep 26 |
+| Steel Flat | Input cost | -1.7% | -1.6% | +33.5% | -2.8% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
+| Credit to Large Industry - Outstanding (YoY, Oct 26) | Demand driver | — | +13.9% | +16.4% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
 
 - **Steel Flat**: Pre-engineered buildings are made from steel plate and coil (profile §1).
-- **Credit to Large Industry - Outstanding (YoY, Sep 26)**: PEB demand follows industrial capex (my inference).
+- **Credit to Large Industry - Outstanding (YoY, Oct 26)**: PEB demand follows industrial capex (my inference).
 
-* [public page now shows 1M -1.7187500000000002%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>

@@ -104,19 +104,19 @@ Screener P/E 15.6x, ROCE 24.5%, ROE 18.0%; 52-week range ₹471–907. FII holdi
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Inputs are easing: PVC −4.2% in the month (+1.0% over three months), DOP −9.7% (−7.6%); polyurethane is the exception, +14.9% over three months and 2% off its high. the rupee is 1.1% stronger against the dollar in the month and 3.6% over three months, 2.3% weaker than a year ago, a headwind on export realisations. Cars +10.7% YoY in November.
+**Read (20-Dec-2026, mine, not management's):** Inputs are steady to easing: PVC −1.9% over three months and 37% below its 52-week high (the one-month PVC figure on Tijori contradicts its own weekly and three-month numbers, so it is not used); DOP −8.7% in the month (−14.2% over three months). Polyurethane is the exception, +9.5% over three months and 3% off its high. the rupee is 1.1% stronger against the dollar in the month and 3.7% over three months, 2.3% weaker than a year ago, a headwind on export realisations. Cars +10.7% YoY in November.
 
 **How cost moves reach profit:** Partial and lagged. Management described raw materials going 'up very sharply… then a fall… then again up' since March 2026, with shipping costs up 4x (profile Risk 4). No contractual pass-through is disclosed.
 
-**Sensitivity:** raw materials were **55.0% of sales in FY26** (FY25: 57.0%, Screener). A 10% move across the whole raw-material bill is worth about **550 bps of margin before any pass-through**. The tracked inputs averaged **+2.8% over three months**, which would be roughly **154 bps of pressure** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **55.0% of sales in FY26** (FY25: 57.0%, Screener). A 10% move across the whole raw-material bill is worth about **550 bps of margin before any pass-through**. The tracked inputs averaged **-2.2% over three months**, which would be roughly **121 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| PVC | Input cost | -4.2% | +1.0% | +48.1% | -37.3% | ⚪ flat | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| DOP ( Dioctyl Phthalate ) | Input cost | -9.7% | -7.6% | +55.7% | -17.3% | 🟢 tailwind | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| Polyurethane | Input cost | +2.5% | +14.9% | +52.1% | -1.9% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| Brent crude (90.02 $/bbl) | Proxy / context | -2.1% | -13.3% | +50.5% | -23.9% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
-| USD/INR (92.31 ₹ per $) | FX (export revenue) | -1.1% | -3.6% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
+| PVC | Input cost | -37.2% | -1.9% | +52.0% | -37.2% | ⚪ flat | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| DOP ( Dioctyl Phthalate ) | Input cost | -8.7% | -14.2% | +49.6% | -19.3% | 🟢 tailwind | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| Polyurethane | Input cost | +0.7% | +9.5% | +48.0% | -2.9% | 🔴 headwind | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| Brent crude (87.8 $/bbl) | Proxy / context | -4.5% | -15.5% | +46.8% | -25.8% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
+| USD/INR (92.295 ₹ per $) | FX (export revenue) | -1.1% | -3.7% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
 | Passenger Car - Retail Sales (YoY, Nov 26) | Demand driver | — | +9.5% | +10.7% | — | 🟢 tailwind | Tijori macro (India) · Nov 26 |
 
 **Why each factor is here:**
@@ -128,12 +128,9 @@ Screener P/E 15.6x, ROCE 24.5%, ROE 18.0%; 52-week range ₹471–907. FII holdi
 - **USD/INR**: ~42.5% of standalone revenue is USD-invoiced exports; FY26 carried a ₹30cr forex gain (profile Moat 5).
 - **Passenger Car - Retail Sales (YoY, Nov 26)**: Domestic auto OEM is one of its six verticals (profile §1).
 
-* [public page now shows 1M -37.165775401069524%: premium file is older]*
-* [public page now shows 1M -8.691910499139405%: premium file is older]*
-* [public page now shows 1M 0.7317073170731708%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -628,7 +625,7 @@ Values and probabilities unchanged; no filing in the window changed the inputs (
 
 **Risk 4 — 🟡 Raw material and freight volatility.** Petrochemical inputs *"went up very sharply… then a fall… then again up"*, and **shipping costs rose 4x** in Q1FY27 on the war situation. Management will not call the freight increase permanent, but nor can they call it temporary.
 
-> 📈 **Factor check 20-Dec-2026:** Easing to 10-Dec (Tijori): PVC −4.2% and DOP −9.7% in the month; polyurethane +14.9% over three months is the exception. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Steady to easing to 20-Dec (Tijori): PVC −1.9% over three months and DOP −14.2%; polyurethane +9.5% over three months is the exception. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 5 — 🟡 Volume growth is ~2%.** The +24.5% revenue came almost entirely from price and mix. **The value/volume gap is deliberate and management says so — but a mix shift is finite, and at some point volume has to do the work.** *This is what the capacity additions are for; it is also why they matter.*
 

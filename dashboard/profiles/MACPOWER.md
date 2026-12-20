@@ -110,7 +110,7 @@ Screener P/E 54.1x (was ~47x), ROCE 29.1%, ROE 21.3%; market cap ₹2,105cr; pro
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** the rupee is 1.1% stronger against the dollar in the month and 3.6% over three months, 2.3% weaker than a year ago; imported CNC controls get slightly cheaper. MSME credit +24.3% YoY (Oct): the customer base is still borrowing.
+**Read (20-Dec-2026, mine, not management's):** the rupee is 1.1% stronger against the dollar in the month and 3.7% over three months, 2.3% weaker than a year ago; imported CNC controls get slightly cheaper. MSME credit +24.3% YoY (Oct): the customer base is still borrowing.
 
 **How cost moves reach profit:** Machine prices were raised 4–6% from 1-Jun-2026 (profile §4); a 19,000-SKU component shelf with a one-year buffer on imported ball screws delays cost moves (profile §4).
 
@@ -118,7 +118,7 @@ Screener P/E 54.1x (was ~47x), ROCE 29.1%, ROE 21.3%; market cap ₹2,105cr; pro
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.31 ₹ per $) | Input cost | -1.1% | -3.6% | +2.3% | -4.7% | 🟢 tailwind | Yahoo Finance · 20-Dec-2026 |
+| USD/INR (92.295 ₹ per $) | Input cost | -1.1% | -3.7% | +2.3% | -4.7% | 🟢 tailwind | Yahoo Finance · 20-Dec-2026 |
 | Credit to MSME - Outstanding (YoY, Oct 26) | Demand driver | — | +26.0% | +24.3% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
@@ -128,7 +128,7 @@ Screener P/E 54.1x (was ~47x), ROCE 29.1%, ROE 21.3%; market cap ₹2,105cr; pro
 
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>

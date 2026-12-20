@@ -131,7 +131,7 @@ Screener P/E 61.4x, ROCE 10.7%, ROE 9.3%; market cap ₹5,032cr; promoter 65.13%
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Steel is context only (flat steel +2.6% over three months); part of the work is on customer-supplied material. Refinery throughput +3.4% YoY in October.
+**Read (20-Dec-2026, mine, not management's):** Steel is context only (flat steel −1.6% over three months); part of the work is on customer-supplied material. Refinery throughput +3.4% YoY in October.
 
 **How cost moves reach profit:** Reframed in the profile: 'the live margin variable is job-work mix, not steel price'. The alloy pipe is often the customer's (profile Risk 8).
 
@@ -139,7 +139,7 @@ Screener P/E 61.4x, ROCE 10.7%, ROE 9.3%; market cap ₹5,032cr; promoter 65.13%
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Steel Flat | Proxy / context | -0.9% | +2.6% | +38.5% | -2.2% | ⚪ context | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Steel Flat | Proxy / context | -1.7% | -1.6% | +33.5% | -2.8% | ⚪ context | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
 | Production - Petroleum Refinery (YoY, Oct 26) | Demand driver | — | +4.9% | +3.4% | — | ⚪ flat | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
@@ -147,10 +147,9 @@ Screener P/E 61.4x, ROCE 10.7%, ROE 9.3%; market cap ₹5,032cr; promoter 65.13%
 - **Steel Flat**: Context only: the profile says steel is not the margin driver (Risk 8).
 - **Production - Petroleum Refinery (YoY, Oct 26)**: Process piping for refineries and petrochemicals (profile §1).
 
-* [public page now shows 1M -1.7187500000000002%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>

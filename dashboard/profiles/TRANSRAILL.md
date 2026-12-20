@@ -106,17 +106,17 @@ Filings: FY26 annual report (2-Sep), final-dividend tax notice, Ms. Ranjana Mait
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Long steel −5.9% in the month (+6.1% over three months), zinc −3.6% and aluminium −15.0% over three months. With most contracts fixed-price, steel is the cost to watch, and it is now falling.
+**Read (20-Dec-2026, mine, not management's):** Long steel −7.6% in the month (−4.1% over three months, 10% off its high), zinc −3.6% and aluminium −18.4% over three months. With most contracts fixed-price, steel is the cost to watch, and it has turned down.
 
 **How cost moves reach profit:** About 65% of contracts carry input risk on fixed prices (profile).
 
-**Sensitivity:** raw materials were **44.7% of sales in FY26** (FY25: 48.4%, Screener). A 10% move across the whole raw-material bill is worth about **447 bps of margin before any pass-through**. The tracked inputs averaged **-4.2% over three months**, which would be roughly **188 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **44.7% of sales in FY26** (FY25: 48.4%, Screener). A 10% move across the whole raw-material bill is worth about **447 bps of margin before any pass-through**. The tracked inputs averaged **-8.7% over three months**, which would be roughly **389 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Steel Long | Input cost | -5.9% | +6.1% | +29.4% | -6.5% | 🔴 headwind | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
+| Steel Long | Input cost | -7.6% | -4.1% | +23.2% | -10.0% | 🟢 tailwind | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
 | Zinc (monthly avg) (3,735.0 $/mt) | Input cost | -2.2% | -3.6% | +17.6% | -7.1% | 🟢 tailwind | World Bank Pink Sheet · 2026M11 |
-| Aluminium (COMEX) (2,929.0 $/t) | Input cost | +0.3% | -15.0% | +3.7% | -30.2% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
+| Aluminium (COMEX) (2,814.0 $/t) | Input cost | -3.6% | -18.4% | -0.3% | -32.9% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
 
 **Why each factor is here:**
 
@@ -124,10 +124,9 @@ Filings: FY26 annual report (2-Sep), final-dividend tax notice, Ms. Ranjana Mait
 - **Zinc (monthly avg)**: Galvanising (profile: 'steel, zinc and aluminium still swing the P&L').
 - **Aluminium (COMEX)**: Conductors (same).
 
-* [public page now shows 1M -7.5829383886255926%: premium file is older]*
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -581,7 +580,7 @@ Values unchanged.
 
 **Risk 7 — 🟡 Commodity pass-through gap.** Only **~35% price-variation**; **65% fixed-price input risk** on steel, zinc and aluminium.
 
-> 📈 **Factor check 20-Dec-2026:** Long steel −5.9% in the month to 10-Dec (+6.1% over three months); zinc −3.6% and aluminium −15.0% over three months. *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** Long steel −7.6% in the month to 20-Dec (−4.1% over three months); zinc −3.6% and aluminium −18.4% over three months. *(Numbers and sources: Input & factor check, at the top.)*
 
 **Risk 8 — 🟡 International and country risk.** **Africa ~20% across 28 countries** — security (Mali kidnappings were raised by an analyst), currency and payment. **Mitigated by multilateral funding, not eliminated.**
 

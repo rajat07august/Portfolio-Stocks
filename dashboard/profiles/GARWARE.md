@@ -115,18 +115,18 @@ Screener P/E 40.3x, ROCE 18.1%, ROE 13.5%; 52-week range ₹2,691–7,990. Jun-2
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** PTA fell again, −18.5% in the month (−15.8% over three months); MEG −10.9% over three months. On these prices Q3 film input costs sit below Q2's peak (my inference). the rupee is 1.1% stronger against the dollar in the month and 3.6% over three months, 2.3% weaker than a year ago, a small headwind on exports.
+**Read (20-Dec-2026, mine, not management's):** PTA fell again, −9.7% in the month (−20.1% over three months); MEG −11.7% over three months though +3.2% in the month. On these prices Q3 film input costs sit below Q2's peak (my inference). the rupee is 1.1% stronger against the dollar in the month and 3.7% over three months, 2.3% weaker than a year ago, a small headwind on exports.
 
 **How cost moves reach profit:** Not disclosed. It sells branded films (window, paint-protection, sun-control) at premium prices, so polyester feedstock is a smaller lever than for a commodity film maker (my inference).
 
-**Sensitivity:** raw materials were **45.1% of sales in FY26** (FY25: 46.2%, Screener). A 10% move across the whole raw-material bill is worth about **451 bps of margin before any pass-through**. The tracked inputs averaged **-13.4% over three months**, which would be roughly **604 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
+**Sensitivity:** raw materials were **45.1% of sales in FY26** (FY25: 46.2%, Screener). A 10% move across the whole raw-material bill is worth about **451 bps of margin before any pass-through**. The tracked inputs averaged **-15.9% over three months**, which would be roughly **717 bps of relief** if the whole bill moved the same way. *That is an upper bound: it is a simple average (weights are not disclosed) and it ignores pass-through.*
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Purified terephthalic acid (PTA) | Input cost | -18.5% | -15.8% | +31.2% | -22.9% | 🟢 tailwind | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| Monoethylene glycol(MEG) | Input cost | +3.5% | -10.9% | +77.5% | -11.6% | 🟢 tailwind | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| Polyurethane | Proxy / context | +2.5% | +14.9% | +52.1% | -1.9% | ⚪ context | Tijori (indianpetrochem.com) · 10 Dec, 09:00 am IST |
-| USD/INR (92.31 ₹ per $) | FX (export revenue) | -1.1% | -3.6% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
+| Purified terephthalic acid (PTA) | Input cost | -9.7% | -20.1% | +26.6% | -25.6% | 🟢 tailwind | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| Monoethylene glycol(MEG) | Input cost | +3.2% | -11.7% | +68.3% | -13.9% | 🟢 tailwind | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| Polyurethane | Proxy / context | +0.7% | +9.5% | +48.0% | -2.9% | ⚪ context | Tijori (indianpetrochem.com) · 20 Dec, 09:00 am IST |
+| USD/INR (92.295 ₹ per $) | FX (export revenue) | -1.1% | -3.7% | +2.3% | -4.7% | 🔴 headwind | Yahoo Finance · 20-Dec-2026 |
 
 **Why each factor is here:**
 
@@ -135,11 +135,8 @@ Screener P/E 40.3x, ROCE 18.1%, ROE 13.5%; 52-week range ₹2,691–7,990. Jun-2
 - **Polyurethane**: Paint-protection film's key input is a bought-in urethane (TPU) film until Garware's own TPU line commissions in Q3FY27 (profile Force 3). Tijori has no TPU-film series; this is the nearest proxy.
 - **USD/INR**: ~75% of revenue is exports (profile Risk 3).
 
-* [public page now shows 1M -9.722222222222223%: premium file is older]*
-* [public page now shows 1M 0.7317073170731708%: premium file is older]*
-* [public page now shows 1M 3.2135076252723374%: premium file is older]*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>
@@ -594,7 +591,7 @@ Values unchanged.
 
 **⚠️ Risk 2 — Commodity BOPET price volatility.** *(No update. Speciality mix insulates but does not eliminate.)*
 
-> 📈 **Factor check 20-Dec-2026:** PTA fell again in the month to 10-Dec (−18.5%; −15.8% over three months); MEG −10.9% over three months. Q3 input costs are below Q2's peak (my inference). *(Numbers and sources: Input & factor check, at the top.)*
+> 📈 **Factor check 20-Dec-2026:** PTA fell again in the month to 20-Dec (−9.7%; −20.1% over three months); MEG −11.7% over three months. Q3 input costs are below Q2's peak (my inference). *(Numbers and sources: Input & factor check, at the top.)*
 
 > 🟢 **SIZED (5-Nov-2026):** management puts crude correlation at 10–12% for sun control, 5–7% for PPF; IPD (25% of revenue, 10–12% margin) passes through.
 

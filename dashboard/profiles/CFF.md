@@ -99,7 +99,7 @@ Swept **BSE** (543920 — CFF is not NSE-listed): zero announcements.
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** the rupee is 1.1% stronger against the dollar in the month and 3.6% over three months, 2.3% weaker than a year ago; context for a defence-marine supplier that imports euro-priced components.
+**Read (20-Dec-2026, mine, not management's):** the rupee is 1.1% stronger against the dollar in the month and 3.7% over three months, 2.3% weaker than a year ago; context for a defence-marine supplier that imports euro-priced components.
 
 **How cost moves reach profit:** 'The foreign currency exposure of the company is not hedged' (profile); the direction is not disclosed.
 
@@ -107,14 +107,14 @@ Swept **BSE** (543920 — CFF is not NSE-listed): zero announcements.
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| USD/INR (92.31 ₹ per $) | Proxy / context | -1.1% | -3.6% | +2.3% | -4.7% | ⚪ context | Yahoo Finance · 20-Dec-2026 |
+| USD/INR (92.295 ₹ per $) | Proxy / context | -1.1% | -3.7% | +2.3% | -4.7% | ⚪ context | Yahoo Finance · 20-Dec-2026 |
 
 **Why each factor is here:**
 
 - **USD/INR**: Unhedged foreign-currency exposure (profile).
 
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>

@@ -97,7 +97,7 @@ Swept both NSE and BSE: zero announcements.
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Rubber eased in the month — TSR20 −5.1%, RSS3 −5.3% — leaving TSR20 +8.0% over three months, 5% off its high. Brent front-month −2.1% in the month and −13.3% over three months, 24% below its 52-week high. Two-wheeler retail +28.0% YoY in November; tractors −15.5% (Sep).
+**Read (20-Dec-2026, mine, not management's):** Rubber eased in the month — TSR20 −5.1%, RSS3 −5.3% (World Bank, November) — leaving TSR20 +8.0% over three months, 5% off its high. Brent front-month −4.5% in the month and −15.5% over three months, 26% below its 52-week high. Two-wheeler retail +28.0% YoY in November; tractors −15.5% (Sep).
 
 **How cost moves reach profit:** No contractual pass-through; replacement prices are raised after the fact. The FY26 MD&A says FY27 opened with an 'unprecedented increase in raw material prices' (profile).
 
@@ -107,7 +107,7 @@ Swept both NSE and BSE: zero announcements.
 |---|---|---|---|---|---|---|---|
 | Rubber, RSS3 (monthly avg) (2.68 $/kg) | Input cost | -5.3% | -1.8% | +32.0% | -6.3% | ⚪ flat | World Bank Pink Sheet · 2026M11 |
 | Rubber, TSR20 (monthly avg) (2.42 $/kg) | Input cost | -5.1% | +8.0% | +41.5% | -5.1% | 🔴 headwind | World Bank Pink Sheet · 2026M11 |
-| Brent crude (90.02 $/bbl) | Proxy / context | -2.1% | -13.3% | +50.5% | -23.9% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
+| Brent crude (87.8 $/bbl) | Proxy / context | -4.5% | -15.5% | +46.8% | -25.8% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
 | Two Wheeler - Retail Sales (YoY, Nov 26) | Demand driver | — | +10.9% | +28.0% | — | 🟢 tailwind | Tijori macro (India) · Nov 26 |
 | Tractor Sales (YoY, Sep 26) | Demand driver | — | +3.8% | -15.5% | — | 🔴 headwind | Tijori macro (India) · Sep 26 |
 
@@ -122,7 +122,7 @@ Swept both NSE and BSE: zero announcements.
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 *Monthly average; lags spot by up to a month.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>

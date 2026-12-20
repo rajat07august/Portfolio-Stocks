@@ -99,7 +99,7 @@ Only a 15-Sep investor-meet notice. Price ₹1,902 → ₹1,666; Screener P/E 58
 <summary><span class="upd-date">📈 Input &amp; factor check · 20-Dec-2026</span> <span class="upd-sum">What the prices this business buys and sells have done lately, and what that means for margins.</span></summary>
 <div class="upd-body">
 
-**Read (20-Dec-2026, mine, not management's):** Copper −18.6% over three months (−4.9% in the month); CRGO is not tracked, so the basket line stays off. Revenue per MVA tracks copper, as management says. power generation +21.6% YoY in October.
+**Read (20-Dec-2026, mine, not management's):** Copper −17.6% over three months (−3.7% in the month); CRGO is not tracked, so the basket line stays off. Revenue per MVA tracks copper, as management says. power generation +21.6% YoY in October.
 
 **How cost moves reach profit:** CMD: 'Revenue per MVA is directly related to the commodity pricing… steel, copper, oil' (profile §4). Orders are priced at bid, so the lag matters.
 
@@ -107,9 +107,9 @@ Only a 15-Sep investor-meet notice. Price ₹1,902 → ₹1,666; Screener P/E 58
 
 | Factor | Role | 1M | 3M | 1Y | vs 52w high | Effect | Source · as of |
 |---|---|---|---|---|---|---|---|
-| Copper (COMEX) (5.383 $/lb) | Input cost | -4.9% | -18.6% | +0.3% | -20.9% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
-| Steel Flat | Proxy / context | -0.9% | +2.6% | +38.5% | -2.2% | ⚪ context | Tijori (indianpetrochem.com) · 10 Dec, 09:30 am IST |
-| Brent crude (90.02 $/bbl) | Proxy / context | -2.1% | -13.3% | +50.5% | -23.9% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
+| Copper (COMEX) (5.45 $/lb) | Input cost | -3.7% | -17.6% | +1.6% | -19.9% | 🟢 tailwind | Yahoo Finance · 18-Dec-2026 |
+| Steel Flat | Proxy / context | -1.7% | -1.6% | +33.5% | -2.8% | ⚪ context | Tijori (indianpetrochem.com) · 20 Dec, 09:30 am IST |
+| Brent crude (87.8 $/bbl) | Proxy / context | -4.5% | -15.5% | +46.8% | -25.8% | ⚪ context | Yahoo Finance · 18-Dec-2026 |
 | Production - Electricity (YoY, Oct 26) | Demand driver | — | +15.3% | +21.6% | — | 🟢 tailwind | Tijori macro (India) · Oct 26 |
 
 **Why each factor is here:**
@@ -119,10 +119,9 @@ Only a 15-Sep investor-meet notice. Price ₹1,902 → ₹1,666; Screener P/E 58
 - **Brent crude**: Transformer oil is a crude derivative (profile §4 'oil').
 - **Production - Electricity (YoY, Oct 26)**: Transformer demand follows grid expansion (profile §2).
 
-* [public page now shows 1M -1.7187500000000002%: premium file is older]*
 *India macro rows are growth rates, not prices: 1Y = latest month's YoY growth, 3M = average YoY of the last three readings.*
 
-*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 10:16 by `tools/factors/pull.py`.*
+*Effect is judged on the 3-month move (flat if under 3%); for India macro rows, on the latest YoY growth (tailwind above 5%, headwind below 0). Tijori figures are percentage moves only (no price levels) and come from a single industry source (indianpetrochem.com), so they are indicative until a company's own disclosure confirms them. Snapshot pulled 20-Dec-2026 22:30 by `tools/factors/pull.py`.*
 
 </div>
 </details>
