@@ -20,7 +20,7 @@
 
 ---
 
-## 🆕 21-Dec-2026 — FY26 annual report and ValuePickr, read
+## 🆕 21-Dec-2026 — FY26 annual report, ValuePickr and Substack, read
 
 **FY26 annual report (filed with the exchanges; auditor's CARO annex and notes read):**
 - **Loans, not just deposits.** In FY26 the standalone company lent **₹369.7cr to subsidiaries** (₹172.6cr outstanding at Mar-26, repayable on demand, interest paid regularly) and gave **₹144.2cr of "advances in the nature of loans" to 12 outside companies and one LLP** (₹97.3cr outstanding; my inference: these are the partner-plant deposits). Related-party loans were **71.9% of all loans granted**. **₹48cr of IPO money went to subsidiary Buildmex-Infra** for its working capital. The AGM sought **omnibus related-party approval of up to ₹450cr a year of lending/borrowing** plus ₹50cr of trade. *(CARO clause iii; Notes 8, 47–50; AGM notice p.298.)*
@@ -31,6 +31,14 @@
 - **Statutory:** professional-tax payments slightly delayed in a few cases; otherwise clean. Standalone cash loss ₹13.3cr in FY25, none in FY26.
 
 **ValuePickr:** **no dedicated thread.** One screener listing and one post from a member who bought after following the promoter's insider buying (Dec-2026). *Community scrutiny is effectively zero; the questions above have not been asked publicly.*
+
+**Substack (five posts read; the facts below were then checked in the filings):**
+- **🔴 The statutory auditor resigned over fees. Verified:** Price Waterhouse Chartered Accountants LLP resigned on **14-May-2026**, six days after signing the FY26 audit report (8-May), **"due to non-finalization of mutually acceptable audit fees"** (AGM notice) or "commercial feasibility" (directors' report). MSKC & Associates LLP was appointed the next day. *(First raised by The Footnote, Sep-2026, which reports that the company asked for a "significant cut in audit fees". That wording is the author's; the filing says only that the fees were not agreed.)* The CARO annex quoted above is PwC's.
+- **🔴 The ArisUnitern merger pays the CEO in Aris shares. Verified:** swap ratio **517 Aris shares for 10 ArisUnitern shares** (RBSA valuation, 18-Mar-2026). **67,86,000 new shares** (7.7% of the enlarged company) go to ArisUnitern's 26.25% minority: **CEO Srinivasan Gopalan 9.19%**, Navin Dhanuka 9.19%, Vineet Agarwal 3.94%, Saurav Ghosh 3.94%. *My arithmetic: the CEO receives ~23.7 lakh Aris shares (~2.7% of the company), about ₹50cr at ₹212. The ratio was fixed when Aris traded near ₹100 and the stock has since doubled. Promoter holding falls 39.68% → 36.64%.* The scheme says the directors and KMP holding ArisUnitern shares "do not have any other interest… otherwise than as shareholders".
+- **Board changes. Verified (FY26 AR):** **Siddharth Bhaskar Shah joined as Vice-Chairman (non-executive) on 1-Sep-2025**; CFO Amit Gala resigned in Jul-2025 (Bhavik Khara took over); a nominee director (Dec-2025) and an independent director (Jan-2026) resigned. *Substack (The Footnote, Zen Nivesh) identifies Shah as a **co-founder of PharmEasy (API Holdings)**; not checked in a filing.*
+- **Zen Nivesh (Dec-2026)** frames the business as three credit exposures (customers, manufacturing partners, subsidiaries) and argues the interest-free partner deposits are "in substance a lending operation". It notes that discounting them books part of their value as other income. *I have not confirmed how much of FY26's ₹9.9cr other income is deposit unwinding.*
+- **The Footnote** also reports an **Acuité BBB/Stable** rating (Feb-2026) and asphalt JV guarantees with no disclosed cap. *Not checked here.* The Capacite name for the ₹800cr contract appears in Substack too, but still not in a transcript.
+- Investometry and Earnings Unwrapped are summaries of management's calls (bullish; the authors hold the stock).
 
 ---
 
@@ -231,7 +239,7 @@ Two years of operating cash ≥ EBITDA with receivables falling as a share of re
 
 ## 9. 📢 Community Pulse
 
-⤴ *21-Dec-2026:* **ValuePickr searched: no thread**, two passing mentions (see the 21-Dec block). Substack not searched. The Q2 call (14 analysts, mostly family offices and small funds) was uniformly congratulatory; the only probing question was on the third-party guarantee.
+⤴ *21-Dec-2026:* **ValuePickr searched: no thread**, two passing mentions. **Substack: five posts read** (see the 21-Dec block). The Q2 call (14 analysts, mostly family offices and small funds) was uniformly congratulatory; the only probing question was on the third-party guarantee.
 
 ## Source Appendix
 
@@ -241,7 +249,8 @@ Two years of operating cash ≥ EBITDA with receivables falling as a share of re
 - **Peers:** Capacite Infraprojects, Kolte-Patil Developers, PSP Projects (StockScans ratios).
 - **FY26 annual report** (read 21-Dec-2026): CARO annex, Notes 8 and 47–50, receivables ageing, AGM notice RPT approvals.
 - **ValuePickr** (21-Dec-2026): no thread.
-- **Not done:** Substack; the Q2FY27 deck in detail; the names of the 12 companies and the LLP holding advances.
+- **Substack** (21-Dec-2026): The Footnote (vipbat), Zen Nivesh, Investometry, Earnings Unwrapped, RizingTV (paywalled).
+- **Not done:** the Q2FY27 deck in detail; the names of the 12 companies and the LLP holding advances.
 
 ### Data quality notes
 - Promoter founding history not researched.

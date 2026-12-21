@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 21-Dec-2026 — FY26 annual report and ValuePickr, read
+## 🆕 21-Dec-2026 — FY26 annual report, ValuePickr and Substack, read
 
 **FY26 annual report (Schedule III group split and notes read):**
 - **Ownership confirmed: Mehru 51%** (acquired 6-Mar-2025), **Endoks 51%** (step-down), Quality Power Engineering Projects 98%, S&S Transformers 100%; associates Sukrut 50%, Nebeskie Labs 27.4%, Inavitas Endoks 30%.
@@ -31,6 +31,13 @@
 - **Winwin is a restart, not a running plant** (a well-followed member citing industry sources, *unverified*): rated 18,000 MTPA but **"dispatchable capacity at no more than 12,000 MTPA"**; the factory **"has been idle for a long time"** and must be type-tested again; full use **"a good 1.5–2 years"** away; 30–40% margins "will not be easy". Insulator prices reportedly **₹224/kg (FY26) → ₹300–350/kg**. Another member puts the deal at 100% for ₹315cr with ₹47.7cr of SEZ land.
 - An Aug-2026 reverse-DCF at an ₹8,770cr EV needed ~₹1,357cr of year-5 PAT; the market cap is now ₹14,364cr.
 - Bulls cite no Chinese competition in India/Europe/US and the Hitachi/Japan supplier approvals (Jul-2026).
+
+**Substack (four posts; the most rigorous is Sayyam Daga's "Hormuz Electricals", 8-Nov-2026, which suggests only "a pilot position"):**
+- **🔴 Over half of receivables were 6–12 months overdue at Mar-26. Verified (FY26 AR, p.212–213):** ₹125.7cr in the 6-month-to-1-year bucket against ₹10.0cr a year earlier, out of ₹239.5cr of undisputed receivables; only ₹76.1cr was not yet due. **The provision is tiny** (₹0.15cr at FY25; Daga reports ₹0.99cr at FY26).
+- **🔴 A ₹10.7cr "work advance" to an Endoks director. Verified (AR p.231):** Onur Emre Terciyanli, key management personnel at Endoks, owed ₹10.72cr as a work advance at Mar-26 (nil a year earlier). No purpose is stated.
+- **Daga's other points (from the AR and calls; not all re-checked here):** Endoks' FY26 tax rate ~6.7%; ~₹24cr of other income was Turkish finance interest; **Mehru gave a ₹50cr guarantee for a former JV's loan with a late charge registration** (unverified); subsidiaries with ~79% of revenue are audited by other auditors (unverified); **H1FY27 operating cash ~6% of PAT; FCF −₹56.5cr in H1FY27**; Winwin consideration **up to ₹272.34cr** (₹123.84cr cash + 10.17 lakh shares), against ~₹315cr EV elsewhere and ₹390cr in the Q1 deck.
+- **Valuation:** Daga argues screeners show a PEG below 1 on ~80% two-year growth that was partly bought (Mehru), and that on the ~25% a year the price needs the PEG is **~2.8**. Gautam Chopra: the stock "already expects a successful transformation"; "Quality Power is not a monopoly".
+- The two bullish posts (Concept Pundits, Feb-2026; Ashish Deodhar, May-2026) predate FY26's annual report; Deodhar's "75–80% international revenue" conflicts with ~51% implied by the AR.
 
 ---
 
@@ -186,7 +193,7 @@ The whole grid-equipment group trades at very high multiples. Quality Power sits
 
 ## 9. 📢 Community Pulse
 
-⤴ *21-Dec-2026:* **ValuePickr scanned**: three threads (see the 21-Dec block). Substack not searched. The calls are heavily attended (Motilal Oswal, Asit C Mehta and ICICI Securities have hosted), and analysts keep pushing on minority share, forex and margin sustainability.
+⤴ *21-Dec-2026:* **ValuePickr scanned**: three threads. **Substack: four posts** (see the 21-Dec block). The calls are heavily attended (Motilal Oswal, Asit C Mehta and ICICI Securities have hosted), and analysts keep pushing on minority share, forex and margin sustainability.
 
 ## Source Appendix
 
@@ -196,5 +203,6 @@ The whole grid-equipment group trades at very high multiples. Quality Power sits
 - **Peers:** Hitachi Energy India, GE Vernova T&D India, Yash Highvoltage.
 - **FY26 annual report** (read 21-Dec-2026): Schedule III group split (p.240–241), subsidiary list, Form AOC-1 (Mehru), contingent liabilities, borrowings.
 - **ValuePickr** (21-Dec-2026): topics 221878, 190596, 220195.
-- **Not done:** the QIP placement document; Ind AS 29 detail by quarter; Substack.
+- **Substack** (21-Dec-2026): Sayyam Daga "Hormuz Electricals" (8-Nov-2026), Gautam Chopra (16-Sep-2026), Concept Pundits / Mayank Gupta (Feb-2026), Ashish Deodhar (May-2026).
+- **Not done:** the QIP placement document; Ind AS 29 detail by quarter; the Mehru ₹50cr guarantee and the other-auditors share (Substack claims, unverified).
 - **Cross-reference:** YASH (watchlist) is Quality Power's 50% partner in Sukrut Electric.

@@ -19,7 +19,7 @@
 
 ---
 
-## 🆕 21-Dec-2026 — FY26 annual report and ValuePickr, read
+## 🆕 21-Dec-2026 — FY26 annual report, ValuePickr and Substack, read
 
 **FY26 annual report (notes read):**
 - **Borrowings note settles the debt-structure question.** Consolidated Mar-26: working-capital loans repayable on demand **₹175.5cr**, term loans ₹149.5cr (of which ₹47.3cr due within a year): **callable debt is 54% of the total**, so Lynch's U3 still fails on the note reading (63% on the balance-sheet split). Net debt (standalone) fell ₹312cr → ₹291cr.
@@ -29,6 +29,11 @@
 - Board: Ajay Nanavati (Chairman), Shailendrajit Rai (MD), Pamela Rai and Junichi Suzuki (Enkei) non-executive; Sneha Shukla CS from Nov-2025.
 
 **ValuePickr:** the company thread (14 posts) has been **dormant since May-2022**. Recent mentions: a Sep-2026 note that Alicon earns "10–11%" margins against 18% at a castings peer (Swastika); a Dec-2025 portfolio post avoiding it for "a threat to its core product line" (EVs need no cylinder head); a 2021 post noting it is the **No. 2 supplier to two-wheeler makers that have in-house foundries**. *Thin, mostly sceptical coverage.*
+
+**Substack (Parth's Playbook, 29-Nov-2026, the only substantive post; the others are promotional or sector pieces):**
+- **Plants are nearly full. Verified on the Q2FY27 call:** *"Currently, we are having a 50,000 yearly tons capacity, and currently utilization is roughly around 82% to 84%"* (Rajiv Gupta), and the CEO calls 84–85% *"the most ideal capacity utilization"*. **So growth needs the new Pune plant (₹130cr; +12,000 t from April 2027; peak asset turnover 3x per the CFO).** ⤴ *This profile's earlier text did not carry the utilisation figure.*
+- The post argues the margin fall is mostly aluminium price (the same point as this profile) and sets a probability-weighted value of **~₹1,915**. Its EPS (~₹46 for FY27) and ROCE path (~15% by late 2027) are the author's estimates, and the scenario weights are paywalled. *My base case (FY28 PAT ~₹61cr, EPS ~₹37) is far lower; the gap is the margin assumption.*
+- Risks it names: aluminium cost, JLR EV delays, weak pricing power, buyable capability (a peer buying a die-casting unit for ₹163cr), Honda scooter share loss. **No governance points**: it does not mention the Atlas Castalloy purchases or key-management pay.
 
 ---
 
@@ -187,7 +192,7 @@ The new programmes are real: CV cylinder-head share nearly doubled, a large hybr
 
 ## 9. 📢 Community Pulse
 
-⤴ *21-Dec-2026:* **ValuePickr scanned**: thread dormant since 2022; recent mentions sceptical (see the 21-Dec block). Substack not searched. Sell-side presence on the calls: Nuvama, Sushil Finance, CDR India hosting.
+⤴ *21-Dec-2026:* **ValuePickr scanned**: thread dormant since 2022; recent mentions sceptical. **Substack: four posts** (see the 21-Dec block). Sell-side presence on the calls: Nuvama, Sushil Finance, CDR India hosting.
 
 ## Source Appendix
 
@@ -196,4 +201,5 @@ The new programmes are real: CV cylinder-head share nearly doubled, a large hybr
 - **Peers:** Craftsman Automation, Endurance Technologies, Rico Auto (StockScans ratios).
 - **FY26 annual report** (read 21-Dec-2026): borrowings notes, related-party note 44, net-debt reconciliation, geographic revenue.
 - **ValuePickr** (21-Dec-2026): topic 3927 and recent mentions.
-- **Not done:** Slovakia subsidiary standalone accounts; Substack; an exchange-filings sweep before initiation.
+- **Substack** (21-Dec-2026): Parth's Playbook (29-Nov-2026), Futurecaps, Ramkumar Vaidyanathan.
+- **Not done:** Slovakia subsidiary standalone accounts; an exchange-filings sweep before initiation.

@@ -182,12 +182,12 @@ The margin story is genuine and has held for four quarters, despite a disrupted 
 
 ## 9. 📢 Community Pulse
 
-⤴ *21-Dec-2026:* **ValuePickr searched: no thread** (see the 21-Dec block). Substack not searched. The calls are attended mostly by individual investors and small funds; one regular questioner (Saket Kapoor) presses on order book and capacity every quarter.
+⤴ *21-Dec-2026:* **ValuePickr searched: no thread. Substack searched: nothing on Kalyani Forge** (results are all Bharat Forge or Kalyani Steels). The calls are attended mostly by individual investors and small funds; one regular questioner (Saket Kapoor) presses on order book and capacity every quarter.
 
 ## Source Appendix
 
 - **Concalls (official, `Fetched Concalls/KALYANIFRG/`):** Q2FY27 (filed 10-Nov-2026), Q1FY27 (Aug-2026), Q4FY26 (Jun-2026), Q3FY26 (Feb-2026), Q2FY26 (Nov-2025), Q1FY26 (Aug-2025). Searched across all six for guidance, margin, receivables, exports and funding passages; Q2FY27 summary checked claim by claim against the transcript for the figures quoted.
 - **StockScans:** standalone statements FY21–FY26, quarterly Q3FY25–Q2FY27, ratios and shareholding (18-Dec-2026 close).
 - **FY26 annual report** (read 21-Dec-2026): governance report (penalties, rating, plants), related-party table, receivables and payables ageing.
-- **ValuePickr** (21-Dec-2026): no thread.
+- **ValuePickr / Substack** (21-Dec-2026): no coverage of this company.
 - **Not done:** BSE/NSE filings sweep before initiation; the reason for the gap between StockScans' ₹103cr and the filed ₹80.8cr receivables.
