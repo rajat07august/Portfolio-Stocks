@@ -20,6 +20,20 @@
 
 ---
 
+## 🆕 21-Dec-2026 — FY26 annual report and ValuePickr, read
+
+**FY26 annual report (filed with the exchanges; auditor's CARO annex and notes read):**
+- **Loans, not just deposits.** In FY26 the standalone company lent **₹369.7cr to subsidiaries** (₹172.6cr outstanding at Mar-26, repayable on demand, interest paid regularly) and gave **₹144.2cr of "advances in the nature of loans" to 12 outside companies and one LLP** (₹97.3cr outstanding; my inference: these are the partner-plant deposits). Related-party loans were **71.9% of all loans granted**. **₹48cr of IPO money went to subsidiary Buildmex-Infra** for its working capital. The AGM sought **omnibus related-party approval of up to ₹450cr a year of lending/borrowing** plus ₹50cr of trade. *(CARO clause iii; Notes 8, 47–50; AGM notice p.298.)*
+- **Receivables ageing (consolidated, Mar-26):** ₹432.4cr gross; **~₹58cr more than a year overdue**, of which ₹14.9cr is impaired. **₹28cr over two years overdue is still classed "considered good".** Trade-credit insurance covers ₹35cr.
+- **The partner model runs through part-owned subsidiaries with pre-agreed buy-outs:** Buildmex-Infra (call at **10× average five-year PAT**), JS Infra Core (call at **18× P/E**), Arisinfra Realty and Arisinfra Construction Materials (calls after 5 years, **written puts after 7**), ArisUnitern (₹20.4cr obligation for a further 6.25%, now being merged in). Thalia Steels (Dec-2026) follows the same tranche-at-a-PAT-multiple pattern. *My inference: partner economics are shared now and bought out later at multiples set in advance; the cost is not visible in today's EPS.*
+- **Contingent liabilities:** ₹12.3cr of bank guarantees plus a comfort letter to a lender, "not quantifiable"; **nil a year earlier.** The ₹84.25cr FD surety (Nov-2026) comes after the report.
+- **A small inconsistency:** the report says Aris acquired **20%** of Vishwa Hitay Foundation; the 10-Dec-2026 sale filing says **15%**.
+- **Statutory:** professional-tax payments slightly delayed in a few cases; otherwise clean. Standalone cash loss ₹13.3cr in FY25, none in FY26.
+
+**ValuePickr:** **no dedicated thread.** One screener listing and one post from a member who bought after following the promoter's insider buying (Dec-2026). *Community scrutiny is effectively zero; the questions above have not been asked publicly.*
+
+---
+
 ## 1. Business in Plain English
 
 Aris sells construction materials to builders and contractors in India's big cities (Mumbai, Pune, Chennai, Bengaluru, Hyderabad). It does this three ways.
@@ -217,7 +231,7 @@ Two years of operating cash ≥ EBITDA with receivables falling as a share of re
 
 ## 9. 📢 Community Pulse
 
-Not scanned for this initiation: a stated gap. ValuePickr and Substack coverage were not searched. The Q2 call (14 analysts, mostly family offices and small funds) was uniformly congratulatory; the only probing question was on the third-party guarantee.
+⤴ *21-Dec-2026:* **ValuePickr searched: no thread**, two passing mentions (see the 21-Dec block). Substack not searched. The Q2 call (14 analysts, mostly family offices and small funds) was uniformly congratulatory; the only probing question was on the third-party guarantee.
 
 ## Source Appendix
 
@@ -225,7 +239,9 @@ Not scanned for this initiation: a stated gap. ValuePickr and Substack coverage 
 - **StockScans:** consolidated statements FY22–FY26 and TTM, quarterly results, ratios and shareholding (18-Dec-2026 close), PIT/SAST/bulk-deal register.
 - **Filings read:** SAST Reg 29(2) forms (Sep, 18/20/28-Nov-2026), surety disclosure (27-Nov), Thalia Steels acquisition and guarantees (10-Dec), Vishwa Hitay Foundation divestment (10-Dec), NCLT meeting outcomes (25/26-Nov).
 - **Peers:** Capacite Infraprojects, Kolte-Patil Developers, PSP Projects (StockScans ratios).
-- **Not done:** ValuePickr, Substack, annual report FY26 notes (related parties, deposit counterparties, ECL ageing), the Q2FY27 deck in detail.
+- **FY26 annual report** (read 21-Dec-2026): CARO annex, Notes 8 and 47–50, receivables ageing, AGM notice RPT approvals.
+- **ValuePickr** (21-Dec-2026): no thread.
+- **Not done:** Substack; the Q2FY27 deck in detail; the names of the 12 companies and the LLP holding advances.
 
 ### Data quality notes
 - Promoter founding history not researched.

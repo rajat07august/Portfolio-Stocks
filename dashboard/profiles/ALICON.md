@@ -19,6 +19,19 @@
 
 ---
 
+## 🆕 21-Dec-2026 — FY26 annual report and ValuePickr, read
+
+**FY26 annual report (notes read):**
+- **Borrowings note settles the debt-structure question.** Consolidated Mar-26: working-capital loans repayable on demand **₹175.5cr**, term loans ₹149.5cr (of which ₹47.3cr due within a year): **callable debt is 54% of the total**, so Lynch's U3 still fails on the note reading (63% on the balance-sheet split). Net debt (standalone) fell ₹312cr → ₹291cr.
+- **🟡 Capex bought from a promoter company.** Plant and equipment purchased from **Atlas Castalloy** ("enterprise where the director has significant influence"; 0.61% shareholder in the promoter group) was **₹36.2cr in FY26 and ₹43.5cr in FY25**, roughly a quarter of each year's capex. Alicon also pays Atlas **₹4.0cr a year in rent**, bought ₹6.6cr of goods and was charged ₹6.3cr of expenses (₹22.7cr in FY25). **₹5cr has been receivable from Atlas at both year-ends.** The directors' report calls all related-party dealings "ordinary course… arm's length"; no valuation of the equipment is disclosed.
+- **Key-management pay ₹22.2cr in FY26 (₹23.6cr FY25), about 65% of the year's ₹34cr PAT**, including ₹5.3cr of share-based pay and ₹4.9cr of commission. *Part is the CEO transition (post-employment benefits jumped ₹0.5cr → ₹3.8cr).*
+- **Standalone exports fell a third:** ₹184cr → ₹124cr (FY25 → FY26), while domestic sales rose ₹1,347cr → ₹1,537cr.
+- Board: Ajay Nanavati (Chairman), Shailendrajit Rai (MD), Pamela Rai and Junichi Suzuki (Enkei) non-executive; Sneha Shukla CS from Nov-2025.
+
+**ValuePickr:** the company thread (14 posts) has been **dormant since May-2022**. Recent mentions: a Sep-2026 note that Alicon earns "10–11%" margins against 18% at a castings peer (Swastika); a Dec-2025 portfolio post avoiding it for "a threat to its core product line" (EVs need no cylinder head); a 2021 post noting it is the **No. 2 supplier to two-wheeler makers that have in-house foundries**. *Thin, mostly sceptical coverage.*
+
+---
+
 ## 1. Business in Plain English
 
 Alicon pours molten aluminium into moulds to make engine and vehicle parts, then machines them to finished tolerances. Its products include **cylinder heads** (its signature product), crankcases, transmission housings, two-wheeler engine parts, structural parts and e-axle housings. Customers are Indian and European vehicle makers. Revenue mix in H1FY27 was roughly **two-wheelers ~40%, passenger vehicles 36–38%, commercial vehicles ~18%, non-auto the rest; EVs 4–5% and hybrids 6–7%; machining content ~68%** (Q2FY27 call). It has plants in India and **Illichmann Castalloy in Slovakia** *(Indian plant locations not listed here: not verified for this page)*; a new Pune plant is due for mass production in **April 2027**.
@@ -174,11 +187,13 @@ The new programmes are real: CV cylinder-head share nearly doubled, a large hybr
 
 ## 9. 📢 Community Pulse
 
-Not scanned for this initiation (ValuePickr, Substack): a stated gap. Sell-side presence on the calls: Nuvama, Sushil Finance, CDR India hosting.
+⤴ *21-Dec-2026:* **ValuePickr scanned**: thread dormant since 2022; recent mentions sceptical (see the 21-Dec block). Substack not searched. Sell-side presence on the calls: Nuvama, Sushil Finance, CDR India hosting.
 
 ## Source Appendix
 
 - **Concalls (official transcripts, `Fetched Concalls/ALICON/`):** Q2FY27 (16-Nov-2026; opening remarks and first part of the Q&A read in full), Q1FY27 (14-Aug-2026), Q4FY26 (13-May-2026), Q3FY26 (16-Feb-2026), Q2FY26 (7-Nov-2025), Q1FY26 (8-Aug-2025). The earlier calls were searched for guidance, order book, margin and leadership passages.
 - **StockScans:** consolidated statements FY21–FY26 and TTM, quarterly results, ratios and shareholding (18-Dec-2026 close).
 - **Peers:** Craftsman Automation, Endurance Technologies, Rico Auto (StockScans ratios).
-- **Not done:** FY26 annual report (segment, related parties, Slovakia standalone), ValuePickr, Substack, an exchange filings sweep before initiation.
+- **FY26 annual report** (read 21-Dec-2026): borrowings notes, related-party note 44, net-debt reconciliation, geographic revenue.
+- **ValuePickr** (21-Dec-2026): topic 3927 and recent mentions.
+- **Not done:** Slovakia subsidiary standalone accounts; Substack; an exchange-filings sweep before initiation.

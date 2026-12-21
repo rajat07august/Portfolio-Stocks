@@ -19,6 +19,19 @@
 
 ---
 
+## 🆕 21-Dec-2026 — FY26 annual report and ValuePickr, read
+
+**FY26 annual report (notes and governance report read):**
+- **🔴 Six exchange fines in seven months** (NSE and BSE each): related-party disclosure under Reg 23(9) (Dec-2025 and Jun-2026), shareholding pattern Reg 31(1) (May-2026), governance report Reg 27(2) (May-2026), secretarial compliance Reg 24A(2) (twice, Jun-2026). **The amounts are small (₹5,900 to ₹56,640 each) and all paid, but it is a filing-discipline pattern, and the same report then says the company "complied with all the mandatory requirements".**
+- **Receivables were clean at Mar-26:** ₹80.8cr gross in the filed ageing, **68% not yet due, ₹1.4cr over six months, nothing material over a year.** So the jump to ₹141cr by Sep-26 is new and consistent with management's bank-changeover explanation. *StockScans shows ₹103cr of trade receivables at Mar-26; the filed ageing total is ₹80.8cr. The difference is not explained here.*
+- **Promoter pay is modest:** MD & CEO Viraj Kalyani ~₹57 lakh, Executive Chairperson Rohini G. Kalyani ~₹27 lakh. **Two CFOs in FY26** (Nilesh Bandale, then Jagdish Baheti).
+- **Credit rating CRISIL BBB/Stable.** Plants: Koregaon Bhima and Sanaswadi (Shirur, Pune). No subsidiaries. No preferential issue during FY26.
+- Register at Mar-26: promoters 58.76%, bodies corporate 17.20% (incl. BF Investment 15.66%), IEPF 3.67%.
+
+**ValuePickr:** **no thread.** The only mentions are a 2024 post flagging its first-ever investor presentation, and a one-post BF Investment thread (BF Investment holds 15.66%). *Effectively unscrutinised.*
+
+---
+
 ## 1. Business in Plain English
 
 Kalyani Forge heats steel billets and presses them into shape on forging presses up to 2,500 tonnes, then machines them into finished parts. Its products are **connecting rods, crankshaft-related parts, gears, wheel hubs, axle and driveline components**. Customers are car, truck, tractor and industrial-engine makers in India and abroad. Q2FY27 product mix: **engine parts 73%** (₹40cr), axle 11%, driveline 12%; trucks were **43% of sales**, up 75% YoY (MD, Q2FY27). It is a **₹235cr-a-year** company based in Pune, run by **Viraj Kalyani (MD)**.
@@ -169,10 +182,12 @@ The margin story is genuine and has held for four quarters, despite a disrupted 
 
 ## 9. 📢 Community Pulse
 
-Not scanned (ValuePickr, Substack): a stated gap. The calls are attended mostly by individual investors and small funds; one regular questioner (Saket Kapoor) presses on order book and capacity every quarter.
+⤴ *21-Dec-2026:* **ValuePickr searched: no thread** (see the 21-Dec block). Substack not searched. The calls are attended mostly by individual investors and small funds; one regular questioner (Saket Kapoor) presses on order book and capacity every quarter.
 
 ## Source Appendix
 
 - **Concalls (official, `Fetched Concalls/KALYANIFRG/`):** Q2FY27 (filed 10-Nov-2026), Q1FY27 (Aug-2026), Q4FY26 (Jun-2026), Q3FY26 (Feb-2026), Q2FY26 (Nov-2025), Q1FY26 (Aug-2025). Searched across all six for guidance, margin, receivables, exports and funding passages; Q2FY27 summary checked claim by claim against the transcript for the figures quoted.
 - **StockScans:** standalone statements FY21–FY26, quarterly Q3FY25–Q2FY27, ratios and shareholding (18-Dec-2026 close).
-- **Not done:** FY26 annual report (related parties, receivables ageing), BSE/NSE filings sweep, ValuePickr.
+- **FY26 annual report** (read 21-Dec-2026): governance report (penalties, rating, plants), related-party table, receivables and payables ageing.
+- **ValuePickr** (21-Dec-2026): no thread.
+- **Not done:** BSE/NSE filings sweep before initiation; the reason for the gap between StockScans' ₹103cr and the filed ₹80.8cr receivables.

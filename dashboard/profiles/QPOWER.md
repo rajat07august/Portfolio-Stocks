@@ -13,9 +13,24 @@
 | **Conviction** | **MEDIUM** |
 | **Weighted 2-yr return** | **≈ −14%** · base −20% / bull +38% / **bear −63%** + ~0.1% dividend |
 | **Concall gate** | 🟢 **GREEN: six official transcripts** (Q1FY26 Aug-2025 → Q2FY27 Nov-2026) |
-| **Basis** | **Consolidated**, with large minority interests (Endoks, Turkey: 51% owned; Mehru: majority-owned) |
+| **Basis** | **Consolidated**, with large minority interests (Endoks, Turkey: 51%; Mehru: 51%, both confirmed in the FY26 annual report) |
 
 > **⚠️ Three numbers mislead here.** **(1) Consolidated PAT is not owners' PAT.** TTM PAT ₹219cr consolidated vs **~₹151cr attributable** (EPS ₹19.55 × ~7.74cr pre-QIP shares; my arithmetic). An analyst on the Q2 call: *"in Q2 two-thirds of the profit is coming from Endoks and Mehru"*, which are partly owned. **(2) Other income is large:** ₹54cr (FY25), ₹60cr (FY26), ₹74cr TTM, **~28% of TTM PBT** (StockScans). It has included **hyperinflation accounting gains and losses from Turkey (Ind AS 29)** and forex: ~₹40cr of FY25's ₹53cr was hyperinflation-related (Q1FY26 call), and ₹16cr of forex sat in Q4FY26's (Q4FY26 call). **(3) "Order book ₹2,000cr+"** is ~99% fixed-price (Q2FY27), so input-cost spikes hit margin: standalone material cost went **35% → 45% of revenue in Q2FY27**.
+
+---
+
+## 🆕 21-Dec-2026 — FY26 annual report and ValuePickr, read
+
+**FY26 annual report (Schedule III group split and notes read):**
+- **Ownership confirmed: Mehru 51%** (acquired 6-Mar-2025), **Endoks 51%** (step-down), Quality Power Engineering Projects 98%, S&S Transformers 100%; associates Sukrut 50%, Nebeskie Labs 27.4%, Inavitas Endoks 30%.
+- **Where FY26 consolidated profit (₹185.5cr) came from:** **Endoks (Turkey) ₹94.7cr = 51%**, the listed parent ₹54.9cr = 29.6%, Mehru ₹29.7cr = 16.0%, others ~₹3cr. **Non-controlling interests took ₹64.2cr (34.6%).** *(FY25: Endoks was 65% of consolidated profit.)*
+- **Owners' FY26 profit ≈ ₹121cr** (my arithmetic: parent ₹54.9cr + 51% of Endoks ₹48.3cr + 51% of Mehru ₹15.2cr + QPEP ~₹2cr). **At ₹14,364cr that is ~120x FY26 owners' earnings (89x TTM).** The Sangli reactor business the market pays for earned ₹54.9cr.
+- **Contingent liabilities small:** bank guarantees ₹10.7cr, plus a corporate guarantee for a related party (Note 44B). Endoks' Turkish loans carry personal guarantees of its Turkish directors.
+
+**ValuePickr:** a dedicated thread (21 posts, last Aug-2026), a 2025 forensic thread (reserves fall = bonus issue; other income = currency), and a busy insulator-industry thread (120 posts). Points that matter:
+- **Winwin is a restart, not a running plant** (a well-followed member citing industry sources, *unverified*): rated 18,000 MTPA but **"dispatchable capacity at no more than 12,000 MTPA"**; the factory **"has been idle for a long time"** and must be type-tested again; full use **"a good 1.5–2 years"** away; 30–40% margins "will not be easy". Insulator prices reportedly **₹224/kg (FY26) → ₹300–350/kg**. Another member puts the deal at 100% for ₹315cr with ₹47.7cr of SEZ land.
+- An Aug-2026 reverse-DCF at an ₹8,770cr EV needed ~₹1,357cr of year-5 PAT; the market cap is now ₹14,364cr.
+- Bulls cite no Chinese competition in India/Europe/US and the Hitachi/Japan supplier approvals (Jul-2026).
 
 ---
 
@@ -171,7 +186,7 @@ The whole grid-equipment group trades at very high multiples. Quality Power sits
 
 ## 9. 📢 Community Pulse
 
-Not scanned (ValuePickr, Substack): a stated gap. The calls are heavily attended (Motilal Oswal, Asit C Mehta and ICICI Securities have hosted), and analysts keep pushing on minority share, forex and margin sustainability.
+⤴ *21-Dec-2026:* **ValuePickr scanned**: three threads (see the 21-Dec block). Substack not searched. The calls are heavily attended (Motilal Oswal, Asit C Mehta and ICICI Securities have hosted), and analysts keep pushing on minority share, forex and margin sustainability.
 
 ## Source Appendix
 
@@ -179,5 +194,7 @@ Not scanned (ValuePickr, Substack): a stated gap. The calls are heavily attended
 - **Filings read:** QIP closing (27-Nov), QIP press release with allottees (30-Nov), Winwin swap allotment (3-Dec-2026).
 - **StockScans:** consolidated statements FY22–FY26 and TTM, quarterly, ratios, shareholding (18-Dec-2026 close).
 - **Peers:** Hitachi Energy India, GE Vernova T&D India, Yash Highvoltage.
-- **Not done:** FY26 annual report (minority share by subsidiary, related parties, Ind AS 29 detail), the QIP placement document, ValuePickr, Substack.
+- **FY26 annual report** (read 21-Dec-2026): Schedule III group split (p.240–241), subsidiary list, Form AOC-1 (Mehru), contingent liabilities, borrowings.
+- **ValuePickr** (21-Dec-2026): topics 221878, 190596, 220195.
+- **Not done:** the QIP placement document; Ind AS 29 detail by quarter; Substack.
 - **Cross-reference:** YASH (watchlist) is Quality Power's 50% partner in Sukrut Electric.

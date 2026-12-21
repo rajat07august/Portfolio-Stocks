@@ -111,8 +111,11 @@
     "v": "EXCLUDED",
     "cat": "Cyclical",
     "at": "Debt structure",
-    "why": "Debt structure — 63% of borrowings are short-term (₹223cr of ₹354cr, Mar-26 balance-sheet split, the reading used for all debt-carrying names…",
-    "upd": null
+    "why": "Debt structure — 63% of borrowings are short-term on the Mar-26 balance-sheet split used for all debt-carrying names.",
+    "upd": {
+     "n": 1,
+     "last": "21-Dec-2026"
+    }
    },
    "w": {
     "stage": "S2",
